@@ -100,6 +100,32 @@
     }));
   }
 
+  // ---- "Bulamadınız mı?" bildirimi ----
+  // Sorgu yalnızca kullanıcı bağlantıya tıklarsa GitHub'a gider; sitede hiçbir şey kaydedilmez.
+  const ISSUE_URL = "https://github.com/kinefi/haklar/issues/new";
+
+  function reportMissUrl(query, page, language, prompt) {
+    const params = new URLSearchParams({
+      title: `Arama / Search: "${String(query).slice(0, 80)}"`,
+      labels: "search-gap",
+      body: `Query: ${query}\nLanguage: ${language}\nPage: ${page}\n\n${prompt}\n\n`
+    });
+    return `${ISSUE_URL}?${params}`;
+  }
+
+  /** Arama sonuçlarının altına "Aradığınızı bulamadınız mı? Bize bildirin" satırını yerleştirir (sorgu boşsa gizler). */
+  function renderReportMiss(container, query, page, language, strings) {
+    if (!container) return;
+    const trimmed = String(query || "").trim();
+    container.hidden = !trimmed;
+    if (!trimmed) { container.replaceChildren(); return; }
+    container.replaceChildren(
+      document.createTextNode(`${strings.reportMiss} `),
+      el("a", { href: reportMissUrl(trimmed, page, language, strings.reportPrompt), target: "_blank", rel: "noopener noreferrer", text: strings.reportLink }),
+      el("small", { text: ` · ${strings.reportNote}` })
+    );
+  }
+
   // ---- KV konu başlıkları ----
   // Konu bağlantısı: kaynak konu kimliği verdiyse sözleşmenin o bölümü (topic-id), yoksa sözleşmenin başı.
   function topicUrl(agreementUrl, topicId) {
@@ -176,8 +202,16 @@
     }
   }
 
+  // Çevrimdışı kullanım: sw.js sayfaları ve verileri önbelleğe alır (yalnızca https/localhost'ta çalışır).
+  if (typeof navigator !== "undefined" && "serviceWorker" in navigator && typeof window !== "undefined") {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register(new URL("sw.js", document.baseURI)).catch((error) =>
+        console.warn("Offline mode unavailable.", error));
+    });
+  }
+
   const api = {
-    LANGUAGES, DEFAULT_LANGUAGE, normalize, words, loadJson, topicUrl, renderTopicItems,
+    LANGUAGES, DEFAULT_LANGUAGE, normalize, words, loadJson, topicUrl, renderTopicItems, reportMissUrl, renderReportMiss,
     initialLanguage, rememberLanguage, renderLanguageSwitcher,
     el, externalLink, applyStrings, applySharedUi
   };

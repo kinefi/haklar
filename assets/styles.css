@@ -186,10 +186,16 @@
     .company-examples li { margin-top: 5px; }
     .company-examples p { margin: 3px 0 0; color: var(--muted); font-size: 13px; }
     /* Hak düşürücü süre uyarısı ve "önemli rakamlar" (content/kv-facts.json) */
+    .kv-facts-preview { margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: #f0f3eb; font-size: 14px; }
+    .kv-facts-preview ul { margin: 6px 0 0; padding-left: 18px; }
+    .search-result-card .kv-facts-preview a.kv-facts-more { margin-top: 6px; }
+    .report-miss { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
+    .report-miss a { font-weight: 800; }
     .deadline-warning { margin: 10px 0 0; padding: 8px 12px; border-left: 4px solid #c27a1a; border-radius: 8px; background: #fdf4e3; color: #6b3d0a; font-size: 13px; line-height: 1.45; }
     .kv-facts { margin-top: 14px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
     .kv-facts > summary { cursor: pointer; font-weight: 800; font-size: 14px; }
     .kv-facts-unreviewed { margin: 8px 0 0; color: #8a4b12; font-size: 13px; }
+    .kv-facts-stale { margin: 8px 0 0; color: #a3221b; font-size: 13px; font-weight: 600; }
     .kv-facts-list { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 8px 14px; margin: 10px 0 0; font-size: 14px; }
     .kv-facts-list dt { color: var(--muted); }
     .kv-facts-list dd { margin: 0; }
@@ -242,3 +248,8 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
     }
+
+.finder .finder-howto { margin: 10px 0 0; font-size: 14px; }
+.finder .finder-howto summary { cursor: pointer; font-weight: 600; }
+.finder .finder-howto ol { margin: 8px 0; padding-left: 22px; }
+.finder .finder-howto li { margin: 4px 0; }

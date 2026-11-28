@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#f5f4ee">
   <meta name="description" content="Avusturya'daki toplu sözleşmeleri sektörlere göre arayın.">
   <title>Toplu sözleşmeler · İşçi Haklarım</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/common.js" defer></script>
   <script src="assets/semantic.js" defer></script>
@@ -49,6 +51,16 @@
         <p class="finder-help" data-shared="typeHelp"></p>
         <p class="finder-status" id="finderStatus" aria-live="polite"></p>
         <p class="finder-tip" data-shared="finderTip"></p>
+        <details class="finder-howto">
+          <summary data-shared="finderHowTitle">Hangi sözleşmenin bana uygulandığını nasıl öğrenirim?</summary>
+          <ol>
+            <li data-shared="finderHow1"></li>
+            <li data-shared="finderHow2"></li>
+            <li data-shared="finderHow3"></li>
+            <li data-shared="finderHow4"></li>
+          </ol>
+          <p><a href="https://firmen.wko.at/" target="_blank" rel="noopener" data-shared="finderHowLink">WKO Firmen A-Z</a></p>
+        </details>
         <button type="button" class="concept-chip" id="finderReset" data-shared="finderReset" hidden>Seçimleri temizle</button>
       </section>
 
@@ -72,6 +84,7 @@
         </div>
         <div class="agreement-grid" id="allAgreements"></div>
         <p id="noResults" class="load-error" hidden></p>
+        <p id="reportMiss" class="report-miss" hidden></p>
       </section>
 
       <p class="disclaimer" data-catalog="disclaimer"></p>

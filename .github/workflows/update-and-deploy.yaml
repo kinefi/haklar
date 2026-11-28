@@ -53,6 +53,9 @@ jobs:
       - name: Run search tests
         run: node --test tests/*.test.mjs
 
+      - name: List key figures due for re-check
+        run: node scripts/check-kv-facts.mjs
+
       - name: Commit and push updated JSON files
         run: |
           git config user.name "github-actions[bot]"

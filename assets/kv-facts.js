@@ -79,7 +79,30 @@
     });
   }
 
-  const api = { factRows, entryFor, formatAmount, formatDate, fill };
+  // Bayatlık eşikleri: kontrol tarihi ~6 aydan eski ya da en yeni ücret/zam tarihi ~13 aydan eskiyse
+  // rakamlar büyük olasılıkla yenilenmiştir (KV'ler genelde yılda bir yenilenir).
+  const CHECK_MAX_DAYS = 183;
+  const PAY_MAX_DAYS = 395;
+  const PAY_FACTS = new Set(["min_pay_lowest", "min_pay_typical", "latest_raise", "apprentice_pay"]);
+  const DAY = 86400000;
+
+  function daysBetween(from, to) {
+    const start = new Date(`${from}T00:00:00Z`).getTime();
+    return Number.isNaN(start) ? Infinity : Math.floor((to.getTime() - start) / DAY);
+  }
+
+  /** { stale, reasons: ["checked"|"pay"], checkedDays, payDays }; today: Date (test için verilebilir). */
+  function staleness(entry, today = new Date()) {
+    const reasons = [];
+    const checkedDays = entry.checkedAt ? daysBetween(entry.checkedAt, today) : Infinity;
+    if (checkedDays > CHECK_MAX_DAYS) reasons.push("checked");
+    const payDates = entry.facts.filter((fact) => PAY_FACTS.has(fact.id) && fact.validFrom).map((fact) => fact.validFrom).sort();
+    const payDays = payDates.length ? daysBetween(payDates[payDates.length - 1], today) : null;
+    if (payDays !== null && payDays > PAY_MAX_DAYS) reasons.push("pay");
+    return { stale: reasons.length > 0, reasons, checkedDays, payDays };
+  }
+
+  const api = { factRows, entryFor, formatAmount, formatDate, fill, staleness, CHECK_MAX_DAYS, PAY_MAX_DAYS };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.haklarFacts = api;
 })();

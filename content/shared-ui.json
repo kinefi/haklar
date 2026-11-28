@@ -43,7 +43,17 @@
       "agriculture": "Tarım ve ormancılık",
       "security": "Güvenlik hizmetleri"
     },
-    "finderNav": "Hangi sözleşme?"
+    "finderNav": "Hangi sözleşme?",
+    "reportMiss": "Aradığınızı bulamadınız mı?",
+    "reportLink": "Bize bildirin",
+    "reportNote": "GitHub'da açılır (hesap gerekir). Kişisel bilgi yazmayın.",
+    "reportPrompt": "Ne arıyordunuz? Hangi kelimeyi kullandınız? (Lütfen ad, adres, işveren adı gibi kişisel bilgi yazmayın.)",
+    "finderHowTitle": "Hangi sözleşmenin bana uygulandığını nasıl öğrenirim?",
+    "finderHow1": "Dienstzettel'ine (iş belgesi) veya iş sözleşmene bak: işveren, uygulanan toplu sözleşmenin adını yazmak zorundadır.",
+    "finderHow2": "Belirleyici olan senin mesleğin değil, işverenin üye olduğu meslek örgütüdür. Örnek: otelde çalışan bir muhasebeci otel ve gastronomi sözleşmesine tabidir.",
+    "finderHow3": "İşvereni WKO firma rehberinde (Firmen A-Z) ara. Orada firmanın ruhsatlarını ve dolayısıyla sektörünü görürsün. Sonra yukarıda o sektörü seç.",
+    "finderHow4": "Hâlâ emin değil misin? İşyeri temsilcine, sendikaya veya Çalışanlar Odası'na (AK) sor. Danışmanlık ücretsizdir.",
+    "finderHowLink": "WKO firma rehberi"
   },
   "hr": {
     "volunteerNote": "Ova je aplikacija u potpunosti volonterski izrađena na temelju informacija iz različitih izvora. Ne preuzima nikakvu pravnu odgovornost; podaci mogu biti nepotpuni ili zastarjeli. Za pravna pitanja obratite se Arbeiterkammeru (AK) i svom sindikatu.",
@@ -89,7 +99,17 @@
       "agriculture": "Poljoprivreda i šumarstvo",
       "security": "Zaštitarske usluge"
     },
-    "finderNav": "Koji ugovor?"
+    "finderNav": "Koji ugovor?",
+    "reportMiss": "Niste pronašli što tražite?",
+    "reportLink": "Javite nam",
+    "reportNote": "Otvara se na GitHubu (potreban račun). Ne upisujte osobne podatke.",
+    "reportPrompt": "Što ste tražili? Koju ste riječ koristili? (Molimo ne upisujte osobne podatke poput imena, adrese ili poslodavca.)",
+    "finderHowTitle": "Kako saznati koji se kolektivni ugovor odnosi na mene?",
+    "finderHow1": "Pogledaj Dienstzettel (potvrdu o radnom odnosu) ili ugovor o radu: poslodavac mora navesti kolektivni ugovor koji se primjenjuje.",
+    "finderHow2": "Odlučuje strukovna udruga kojoj pripada tvoj poslodavac, a ne tvoje zanimanje. Primjer: knjigovođa koji radi u hotelu potpada pod ugovor za hotelijerstvo i ugostiteljstvo.",
+    "finderHow3": "Potraži poslodavca u WKO imeniku tvrtki (Firmen A-Z). Ondje se vide obrtne dozvole tvrtke, a time i njezina djelatnost. Zatim gore odaberi tu djelatnost.",
+    "finderHow4": "Još nisi siguran? Pitaj radničko vijeće, sindikat ili Radničku komoru (AK). Savjetovanje je besplatno.",
+    "finderHowLink": "WKO imenik tvrtki"
   },
   "sr": {
     "volunteerNote": "Ova aplikacija je u potpunosti volonterski napravljena na osnovu informacija iz različitih izvora. Ne preuzima nikakvu pravnu odgovornost; podaci mogu biti nepotpuni ili zastareli. Za pravna pitanja obratite se Arbeiterkammer-u (AK) i svom sindikatu.",
@@ -135,7 +155,17 @@
       "agriculture": "Poljoprivreda i šumarstvo",
       "security": "Obezbeđenje"
     },
-    "finderNav": "Koji ugovor?"
+    "finderNav": "Koji ugovor?",
+    "reportMiss": "Niste pronašli ono što tražite?",
+    "reportLink": "Javite nam",
+    "reportNote": "Otvara se na GitHubu (potreban nalog). Ne upisujte lične podatke.",
+    "reportPrompt": "Šta ste tražili? Koju ste reč koristili? (Molimo ne upisujte lične podatke kao što su ime, adresa ili poslodavac.)",
+    "finderHowTitle": "Kako da saznam koji se kolektivni ugovor odnosi na mene?",
+    "finderHow1": "Pogledaj Dienstzettel (potvrdu o radnom odnosu) ili ugovor o radu: poslodavac mora da navede kolektivni ugovor koji se primenjuje.",
+    "finderHow2": "Odlučuje strukovno udruženje kome pripada tvoj poslodavac, a ne tvoje zanimanje. Primer: knjigovođa koji radi u hotelu potpada pod ugovor za hotelijerstvo i ugostiteljstvo.",
+    "finderHow3": "Potraži poslodavca u WKO imeniku firmi (Firmen A-Z). Tamo se vide dozvole firme, a time i njena delatnost. Zatim gore izaberi tu delatnost.",
+    "finderHow4": "Još nisi siguran? Pitaj radnički savet, sindikat ili Radničku komoru (AK). Savetovanje je besplatno.",
+    "finderHowLink": "WKO imenik firmi"
   },
   "bs": {
     "volunteerNote": "Ova aplikacija je u potpunosti volonterski izrađena na osnovu informacija iz različitih izvora. Ne preuzima nikakvu pravnu odgovornost; podaci mogu biti nepotpuni ili zastarjeli. Za pravna pitanja obratite se Arbeiterkammeru (AK) i svom sindikatu.",
@@ -181,7 +211,17 @@
       "agriculture": "Poljoprivreda i šumarstvo",
       "security": "Zaštitarske usluge"
     },
-    "finderNav": "Koji ugovor?"
+    "finderNav": "Koji ugovor?",
+    "reportMiss": "Niste pronašli ono što tražite?",
+    "reportLink": "Javite nam",
+    "reportNote": "Otvara se na GitHubu (potreban račun). Ne upisujte lične podatke.",
+    "reportPrompt": "Šta ste tražili? Koju ste riječ koristili? (Molimo ne upisujte lične podatke kao što su ime, adresa ili poslodavac.)",
+    "finderHowTitle": "Kako da saznam koji se kolektivni ugovor odnosi na mene?",
+    "finderHow1": "Pogledaj Dienstzettel (potvrdu o radnom odnosu) ili ugovor o radu: poslodavac mora navesti kolektivni ugovor koji se primjenjuje.",
+    "finderHow2": "Odlučuje strukovno udruženje kojem pripada tvoj poslodavac, a ne tvoje zanimanje. Primjer: knjigovođa koji radi u hotelu potpada pod ugovor za hotelijerstvo i ugostiteljstvo.",
+    "finderHow3": "Potraži poslodavca u WKO imeniku firmi (Firmen A-Z). Tamo se vide dozvole firme, a time i njena djelatnost. Zatim gore odaberi tu djelatnost.",
+    "finderHow4": "Još nisi siguran? Pitaj radničko vijeće, sindikat ili Radničku komoru (AK). Savjetovanje je besplatno.",
+    "finderHowLink": "WKO imenik firmi"
   },
   "ro": {
     "volunteerNote": "Această aplicație a fost realizată integral în mod voluntar, pe baza unor informații din diverse surse. Nu își asumă nicio răspundere juridică; informațiile pot fi incomplete sau depășite. Pentru chestiuni juridice, vă rugăm să vă adresați Arbeiterkammer (AK) și sindicatului dumneavoastră.",
@@ -227,7 +267,17 @@
       "agriculture": "Agricultură și silvicultură",
       "security": "Servicii de pază"
     },
-    "finderNav": "Ce contract?"
+    "finderNav": "Ce contract?",
+    "reportMiss": "Nu ați găsit ce căutați?",
+    "reportLink": "Spuneți-ne",
+    "reportNote": "Se deschide pe GitHub (necesită cont). Nu scrieți date personale.",
+    "reportPrompt": "Ce căutați? Ce cuvânt ați folosit? (Vă rugăm să nu scrieți date personale, de ex. nume, adresă sau angajator.)",
+    "finderHowTitle": "Cum aflu ce contract colectiv mi se aplică?",
+    "finderHow1": "Verifică Dienstzettel-ul (fișa angajării) sau contractul de muncă: angajatorul trebuie să menționeze contractul colectiv aplicabil.",
+    "finderHow2": "Decide asociația profesională din care face parte angajatorul, nu meseria ta. Exemplu: un contabil care lucrează într-un hotel intră sub contractul pentru hoteluri și restaurante.",
+    "finderHow3": "Caută angajatorul în registrul de firme WKO (Firmen A-Z). Acolo vezi autorizațiile firmei și deci sectorul ei. Apoi alege acel sector mai sus.",
+    "finderHow4": "Încă nu ești sigur? Întreabă consiliul angajaților, sindicatul sau Camera Muncii (AK). Consilierea este gratuită.",
+    "finderHowLink": "Registrul de firme WKO"
   },
   "hu": {
     "volunteerNote": "Ezt az alkalmazást teljes egészében önkéntesen, különböző forrásokból származó információk összegyűjtésével készítették. Jogi felelősséget nem vállal; az információk hiányosak vagy elavultak lehetnek. Jogi kérdésekben kérjük, forduljon az Arbeiterkammerhez (AK) és a szakszervezetéhez.",
@@ -273,7 +323,17 @@
       "agriculture": "Mezőgazdaság és erdészet",
       "security": "Vagyonvédelem"
     },
-    "finderNav": "Melyik szerződés?"
+    "finderNav": "Melyik szerződés?",
+    "reportMiss": "Nem találta, amit keresett?",
+    "reportLink": "Jelezze nekünk",
+    "reportNote": "GitHubon nyílik meg (fiók szükséges). Ne írjon személyes adatot.",
+    "reportPrompt": "Mit keresett? Milyen szót használt? (Kérjük, ne írjon személyes adatot, pl. nevet, címet vagy munkáltatót.)",
+    "finderHowTitle": "Hogyan tudom meg, melyik kollektív szerződés vonatkozik rám?",
+    "finderHow1": "Nézd meg a Dienstzettelt (munkaviszony-igazolást) vagy a munkaszerződést: a munkáltatónak meg kell neveznie az alkalmazandó kollektív szerződést.",
+    "finderHow2": "Az dönt, hogy a munkáltató melyik szakmai szervezet tagja, nem a te foglalkozásod. Példa: egy szállodában dolgozó könyvelőre a szálloda- és vendéglátóipari szerződés vonatkozik.",
+    "finderHow3": "Keresd meg a munkáltatót a WKO cégjegyzékében (Firmen A-Z). Ott látod a cég iparengedélyeit, így az ágazatát is. Utána válaszd ki fent ezt az ágazatot.",
+    "finderHow4": "Még mindig bizonytalan vagy? Kérdezd az üzemi tanácsot, a szakszervezetet vagy a Munkavállalói Kamarát (AK). A tanácsadás ingyenes.",
+    "finderHowLink": "WKO cégjegyzék"
   },
   "sl": {
     "volunteerNote": "Ta aplikacija je v celoti nastala prostovoljno, na podlagi informacij iz različnih virov. Ne prevzema nobene pravne odgovornosti; informacije so lahko nepopolne ali zastarele. Za pravna vprašanja se obrnite na Arbeiterkammer (AK) in svoj sindikat.",
@@ -319,7 +379,17 @@
       "agriculture": "Kmetijstvo in gozdarstvo",
       "security": "Varovanje"
     },
-    "finderNav": "Katera pogodba?"
+    "finderNav": "Katera pogodba?",
+    "reportMiss": "Niste našli, kar iščete?",
+    "reportLink": "Sporočite nam",
+    "reportNote": "Odpre se na GitHubu (potreben račun). Ne vpisujte osebnih podatkov.",
+    "reportPrompt": "Kaj ste iskali? Katero besedo ste uporabili? (Prosimo, ne vpisujte osebnih podatkov, npr. imena, naslova ali delodajalca.)",
+    "finderHowTitle": "Kako ugotovim, katera kolektivna pogodba velja zame?",
+    "finderHow1": "Poglej Dienstzettel (potrdilo o zaposlitvi) ali pogodbo o zaposlitvi: delodajalec mora navesti kolektivno pogodbo, ki se uporablja.",
+    "finderHow2": "Odloča strokovno združenje, ki mu pripada delodajalec, ne tvoj poklic. Primer: računovodja, ki dela v hotelu, spada pod pogodbo za hotelirstvo in gostinstvo.",
+    "finderHow3": "Poišči delodajalca v imeniku podjetij WKO (Firmen A-Z). Tam vidiš obrtna dovoljenja podjetja in s tem njegovo panogo. Nato zgoraj izberi to panogo.",
+    "finderHow4": "Še vedno nisi prepričan? Vprašaj svet delavcev, sindikat ali Delavsko zbornico (AK). Svetovanje je brezplačno.",
+    "finderHowLink": "Imenik podjetij WKO"
   },
   "de": {
     "volunteerNote": "Diese Anwendung wurde ausschließlich ehrenamtlich aus verschiedenen Quellen zusammengestellt. Sie übernimmt keine rechtliche Haftung; die Angaben können unvollständig oder veraltet sein. Bitte klären Sie rechtliche Fragen mit der Arbeiterkammer (AK) und Ihrer Gewerkschaft.",
@@ -365,7 +435,17 @@
       "agriculture": "Land- und Forstwirtschaft",
       "security": "Bewachung"
     },
-    "finderNav": "Welcher KV?"
+    "finderNav": "Welcher KV?",
+    "reportMiss": "Nicht gefunden, was Sie suchen?",
+    "reportLink": "Sagen Sie es uns",
+    "reportNote": "Öffnet sich auf GitHub (Konto nötig). Bitte keine persönlichen Daten angeben.",
+    "reportPrompt": "Wonach haben Sie gesucht? Welches Wort haben Sie verwendet? (Bitte keine persönlichen Daten wie Name, Adresse oder Arbeitgeber angeben.)",
+    "finderHowTitle": "Wie finde ich heraus, welcher Kollektivvertrag für mich gilt?",
+    "finderHow1": "Sehen Sie im Dienstzettel oder Arbeitsvertrag nach: Der Arbeitgeber muss den anzuwendenden Kollektivvertrag angeben.",
+    "finderHow2": "Entscheidend ist die Fachorganisation, der Ihr Arbeitgeber angehört, nicht Ihr Beruf. Beispiel: Ein Buchhalter in einem Hotel fällt unter den Kollektivvertrag für das Hotel- und Gastgewerbe.",
+    "finderHow3": "Suchen Sie Ihren Arbeitgeber im WKO Firmen A-Z. Dort sehen Sie seine Gewerbeberechtigungen und damit die Branche. Wählen Sie diese Branche oben aus.",
+    "finderHow4": "Noch unsicher? Fragen Sie den Betriebsrat, die Gewerkschaft oder die Arbeiterkammer (AK). Die Beratung ist kostenlos.",
+    "finderHowLink": "WKO Firmen A-Z"
   },
   "en": {
     "volunteerNote": "This app was put together entirely by volunteers from various sources. It accepts no legal responsibility, and the information may be incomplete or out of date. For legal matters, please consult the Arbeiterkammer (AK) and your trade union.",
@@ -411,6 +491,16 @@
       "agriculture": "Agriculture and forestry",
       "security": "Security services"
     },
-    "finderNav": "Which agreement?"
+    "finderNav": "Which agreement?",
+    "reportMiss": "Didn't find what you need?",
+    "reportLink": "Tell us",
+    "reportNote": "Opens on GitHub (account needed). Please don't include personal details.",
+    "reportPrompt": "What were you looking for? Which word did you use? (Please don't include personal details such as your name, address or employer.)",
+    "finderHowTitle": "How do I find out which agreement is mine?",
+    "finderHow1": "Check your employment record (Dienstzettel) or contract: the employer must name the collective agreement that applies.",
+    "finderHow2": "It is decided by the trade association your employer belongs to, not by your job. Example: an accountant working in a hotel falls under the hotel and catering agreement.",
+    "finderHow3": "Look up your employer in the WKO company directory (Firmen A-Z). It shows the company's trade licences, which tell you its sector. Then choose that sector above.",
+    "finderHow4": "Still unsure? Ask your works council, your union or the Chamber of Labour (AK). Advice there is free.",
+    "finderHowLink": "WKO company directory"
   }
 }

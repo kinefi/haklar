@@ -64,10 +64,36 @@
     return agreementTextCache.get(agreement);
   }
 
+  // Meslek adı eşleşmesi (content/job-aliases.json) bir başlık eşleşmesinden güçlüdür: "kamyon şoförü"
+  // genel "taşımacılık" kavramını (taksi, otobüs, kurye...) değil doğrudan Güterbeförderung'u işaret eder.
+  const ALIAS_BONUS = 12;
+
+  /** job-aliases.json -> Map(groupId -> [" normalize edilmiş ifade "]) */
+  function prepareAliases(data) {
+    const map = new Map();
+    for (const [groupId, byLanguage] of Object.entries(data?.groups || {})) {
+      const phrases = new Set();
+      for (const list of Object.values(byLanguage)) {
+        for (const phrase of list) {
+          const normalized = words(phrase);
+          if (normalized) phrases.add(` ${normalized} `);
+        }
+      }
+      map.set(groupId, [...phrases]);
+    }
+    return map;
+  }
+
+  /** Sorguda geçen meslek ifadeleri (katalog sayfası da kullanır). */
+  function aliasMatches(aliases, groupId, paddedQuery) {
+    return (aliases?.get(groupId) || []).filter((phrase) => paddedQuery.includes(phrase));
+  }
+
   /** content/collective-agreements.json kayıtlarını başlık ve konu etiketlerine göre puanlar. */
-  function scoreAgreement(agreement, context, semantic) {
+  function scoreAgreement(agreement, context, semantic, aliases = null) {
     const { title, topics, topicConcepts } = agreementText(agreement, semantic);
     let score = 0;
+    if (aliases && aliasMatches(aliases, agreement.groupId, ` ${words(context.normalizedQuery)} `).length) score += ALIAS_BONUS;
     for (const token of context.tokens) {
       if (includesToken(title, token)) score += 4;
       if (includesToken(topics, token)) score += 1.5;
@@ -93,7 +119,8 @@
       url: agreement.url,
       meta: {
         groupId: agreement.groupId, popularOrder: agreement.popularOrder,
-        topics: agreement.topics || [], topicIds: agreement.topicIds
+        topics: agreement.topics || [], topicIds: agreement.topicIds,
+        employmentTypes: agreement.employmentTypes || []
       },
       score: Number(score.toFixed(2))
     };
@@ -106,7 +133,7 @@
    *                semantic: { expandQuery, countConceptHits, topicConcepts }, agreements: collective-agreements.json "agreements"
    */
   function rank(index, query, options) {
-    const { language = null, topK = 8, sourceTypes = null, semantic, agreements = [] } = options;
+    const { language = null, topK = 8, sourceTypes = null, semantic, agreements = [], aliases = null } = options;
     const context = semantic.expandQuery(query);
     if (!context.normalizedQuery) return [];
 
@@ -119,7 +146,7 @@
     }
     if (!sourceTypes || sourceTypes.includes("kv_catalog")) {
       for (const agreement of agreements) {
-        const score = scoreAgreement(agreement, context, semantic);
+        const score = scoreAgreement(agreement, context, semantic, aliases);
         if (score >= MIN_SCORE) scored.push({ chunk: agreementResult(agreement, score), score });
       }
     }
@@ -128,35 +155,47 @@
       || (a.chunk.meta?.popularOrder ?? 9999) - (b.chunk.meta?.popularOrder ?? 9999));
 
     // Aynı sözleşme/şirket için tek kayıt (KV'nin çok sayıda varyantı var).
-    const seen = new Set();
+    // Birleştirilen varyantların çalışan türleri (işçi/memur) korunur; yoksa "önemli rakamlar"
+    // yalnızca ilk varyantın türüyle eşleşir (ör. Güterbeförderung: Angestellte öne geçince işçi rakamları kaybolurdu).
+    const byKey = new Map();
     const results = [];
     for (const { chunk, score } of scored) {
       const key = `${chunk.sourceType}|${chunk.meta?.groupId || chunk.meta?.companyId || chunk.title}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
+      const existing = byKey.get(key);
+      if (existing) {
+        for (const type of chunk.meta?.employmentTypes || []) {
+          if (!existing.meta.employmentTypes.includes(type)) existing.meta.employmentTypes.push(type);
+        }
+        continue;
+      }
+      if (results.length >= topK) continue;
       const { tf, ...rest } = chunk; // eslint-disable-line no-unused-vars
-      results.push({ ...rest, score: Number(score.toFixed(2)) });
-      if (results.length >= topK) break;
+      const result = { ...rest, meta: { ...rest.meta, employmentTypes: [...(rest.meta?.employmentTypes || [])] }, score: Number(score.toFixed(2)) };
+      byKey.set(key, result);
+      results.push(result);
     }
     return results;
   }
 
-  const api = { rank, isVisibleForLanguage };
+  const api = { rank, isVisibleForLanguage, prepareAliases, aliasMatches };
 
   if (typeof module !== "undefined" && module.exports) {
     module.exports = api;
   } else {
+    let preparedAliases = null;
     const loadSearchIndex = (url = "content/search-index.json") => common.loadJson(url);
     window.haklarSearch = {
       loadSearchIndex,
       isVisibleForLanguage,
       async retrieve(query, options = {}) {
-        const [index, catalog] = await Promise.all([
+        const [index, catalog, aliasData] = await Promise.all([
           loadSearchIndex(options.indexUrl),
           common.loadJson("content/collective-agreements.json"),
+          common.loadJson("content/job-aliases.json").catch(() => null),
           window.haklarSemantic.ready
         ]);
-        return rank(index, query, { ...options, agreements: catalog.agreements, semantic: window.haklarSemantic });
+        preparedAliases ??= prepareAliases(aliasData);
+        return rank(index, query, { ...options, agreements: catalog.agreements, semantic: window.haklarSemantic, aliases: preparedAliases });
       }
     };
   }

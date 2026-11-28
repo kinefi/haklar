@@ -13,6 +13,7 @@ let catalog;
 let translations;
 let employerData;
 let shared;
+let jobAliases = new Map(); // groupId -> [" normalize edilmiş meslek adı "] (content/job-aliases.json)
 let kvFacts = null;     // content/kv-facts.json (isteğe bağlı; yüklenemezse bölüm gösterilmez)
 let kvFactsUi = null;   // content/kv-facts-ui.json
 let currentLanguage = "tr";
@@ -75,6 +76,7 @@ function makeFactsSection(agreement, locale) {
   return el("details", { class: "kv-facts" },
     el("summary", { text: `${ui.title} · ${ui.checked} ${window.haklarFacts.formatDate(entry.checkedAt, locale)}` }),
     entry.reviewed ? null : el("p", { class: "kv-facts-unreviewed", text: ui.unreviewed }),
+    window.haklarFacts.staleness(entry).stale ? el("p", { class: "kv-facts-stale", text: ui.stale }) : null,
     list,
     el("p", { class: "kv-facts-disclaimer", text: ui.disclaimer }));
 }
@@ -301,8 +303,11 @@ function renderAgreements() {
   activeContext = queryContext;
   const filtering = Boolean(queryContext) || profileActive();
 
+  const paddedQuery = queryContext ? ` ${window.haklar.words(rawQuery)} ` : "";
   let scored = catalog.agreements.map((agreement) => {
     if (!queryContext) return { agreement, score: 1 };
+    // Meslek adıyla arama ("temizlikçi", "truck driver"): ilgili sözleşme en üste.
+    const aliasHit = (jobAliases.get(agreement.groupId) || []).some((phrase) => paddedQuery.includes(phrase));
     const searchable = [
       agreement.title,
       ...agreement.topics,
@@ -316,7 +321,7 @@ function renderAgreements() {
     ].join(" ");
     return {
       agreement,
-      score: window.haklarSemantic.scoreDocument(searchable, queryContext)
+      score: window.haklarSemantic.scoreDocument(searchable, queryContext) + (aliasHit ? 1000 : 0)
     };
   });
 
@@ -347,6 +352,7 @@ function renderAgreements() {
     : employerData.ui[currentLanguage].searchHint;
   noResults.textContent = ui.noResults;
   noResults.hidden = !filtering || filtered.length !== 0;
+  window.haklar.renderReportMiss(document.querySelector("#reportMiss"), searchInput.value, "catalog", currentLanguage, shared[currentLanguage]);
   popularContainer.replaceChildren();
 
   if (filtering) {
@@ -395,6 +401,10 @@ async function init() {
       loadJson("content/employer-kv.json"),
       loadJson("content/shared-ui.json")
     ]);
+    const aliasData = await loadJson("content/job-aliases.json").catch(() => null);
+    for (const [groupId, byLanguage] of Object.entries(aliasData?.groups || {})) {
+      jobAliases.set(groupId, Object.values(byLanguage).flat().map((phrase) => ` ${window.haklar.words(phrase)} `));
+    }
   } catch (error) {
     catalogError.textContent = "Katalog verileri yüklenemedi. Sayfayı yenileyin.";
     catalogError.hidden = false;

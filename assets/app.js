@@ -18,6 +18,7 @@
   const conceptHintEl = document.querySelector("#conceptHint");
   const suggestionsEl = document.querySelector("#searchSuggestions");
   const noCardResultsEl = document.querySelector("#noCardResults");
+  const reportMissEl = document.querySelector("#reportMiss");
   const searchResultsEl = document.querySelector("#searchResultsSection");
 
   const state = {
@@ -27,7 +28,8 @@
     taxBundle: null,     // vergi dilimleri (yüklenemezse null)
     cardMeta: {},        // content/card-meta.json -> reviewed
     shared: {},          // content/shared-ui.json içinden seçili dil
-    context: null        // son arama bağlamı (konu vurgusu için)
+    context: null,       // son arama bağlamı (konu vurgusu için)
+    kvFacts: null        // { data: kv-facts.json, ui: kv-facts-ui.json }, ilk aramada yüklenir
   };
   let renderRequest = 0;
   let searchRequest = 0;
@@ -123,8 +125,39 @@
       el("h4", {}, item.title || "—", isGermanSource ? el("span", { class: "lang-badge", lang: "de", text: "DE" }) : null),
       item.section ? el("span", { class: "search-result-meta", text: item.section }) : null,
       resultBody(item),
+      keyFiguresPreview(item),
       link
     );
+  }
+
+  // Önemli rakamları olan sözleşmelerde 3 başlık rakam + katalogdaki tam listeye bağlantı.
+  const PREVIEW_FACTS = ["min_pay_lowest", "latest_raise", "claim_deadline"];
+  function keyFiguresPreview(item) {
+    const facts = state.kvFacts;
+    const ui = facts?.ui?.[state.language];
+    if (!item.meta?.groupId || !facts?.data || !ui || !window.haklarFacts) return null;
+    const entry = window.haklarFacts.entryFor(facts.data, { groupId: item.meta.groupId, employmentTypes: item.meta.employmentTypes });
+    if (!entry) return null;
+    const rows = window.haklarFacts.factRows(entry, state.language, ui, LANGUAGES[state.language].locale)
+      .filter((row) => PREVIEW_FACTS.includes(row.id));
+    if (!rows.length) return null;
+    const href = `collective-agreements.html?q=${encodeURIComponent(item.title)}`;
+    return el("div", { class: "kv-facts-preview" },
+      el("strong", { text: ui.title }),
+      el("ul", {}, ...rows.map((row) => el("li", {}, `${row.name}: `, el("b", { text: row.value })))),
+      window.haklarFacts.staleness(entry).stale ? el("p", { class: "kv-facts-stale", text: ui.stale }) : null,
+      entry.reviewed ? null : el("p", { class: "kv-facts-unreviewed", text: ui.unreviewed }),
+      el("a", { href, class: "kv-facts-more", text: `${ui.allFigures} →` }));
+  }
+
+  async function loadKvFacts() {
+    if (state.kvFacts) return;
+    state.kvFacts = {};
+    const [data, ui] = await Promise.all([
+      loadJson("content/kv-facts.json").catch(() => null),
+      loadJson("content/kv-facts-ui.json").catch(() => null)
+    ]);
+    state.kvFacts = { data, ui };
   }
 
   function externalLinkSameTab(url, label) {
@@ -209,6 +242,7 @@
     let searchResults = [];
     if (context && rawQuery.length >= 2) {
       try {
+        await loadKvFacts();
         searchResults = await window.haklarSearch.retrieve(rawQuery, { language, topK: SEARCH_TOP_K });
       } catch (error) {
         console.error("KV search failed.", error);
@@ -230,6 +264,7 @@
     searchStatusEl.textContent = context ? `${matched.length} / ${content.cards.length}` : "";
     noCardResultsEl.textContent = content.noResults;
     noCardResultsEl.hidden = !context || matched.length > 0 || searchResults.length > 0;
+    window.haklar.renderReportMiss(reportMissEl, context ? rawQuery : "", "home", language, state.shared);
   }
 
   function scheduleSearch() {

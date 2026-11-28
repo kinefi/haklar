@@ -1,0 +1,14 @@
+{
+  "name": "Haklar · İşçi olarak haklarım",
+  "short_name": "Haklar",
+  "description": "Avusturya'da çalışanlar için çok dilli işçi hakları ve toplu sözleşme rehberi.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ee",
+  "theme_color": "#245c43",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

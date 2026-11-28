@@ -10,7 +10,8 @@ Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, H
 - Mobil uyumlu, büyük ve anlaşılır konu kartları
 - A–Z grup kayıtlarını mevcut sözleşme varyantlarına genişleten ayrı, aranabilir toplu sözleşme sayfası
 - Büyük şirketlerin ilgili KV başlıkları altında kaynak bağlantılı örnekleri
-- Toplu sözleşmelerde "Hangi sözleşme benim için geçerli?" sihirbazı (sektör, işçi türü, eyalet); 
+- Toplu sözleşmelerde "Hangi sözleşme benim için geçerli?" sihirbazı (sektör, işçi türü, eyalet) ve "sözleşmemi nasıl bulurum?" rehberi (Dienstzettel, WKO Firmen A-Z, AK)
+- Meslek adıyla arama: "kamyon şoförü", "temizlikçi", "care worker" gibi sorgular doğrudan ilgili sözleşmeyi bulur (`content/job-aliases.json`)
 - Toplu sözleşmelerde bölüm kısayolları; tam liste yalnızca arama yapılınca gösterilir
 - Maaş/vergi sayfası: KV ücret baremini bulma yönergesi ve RIS §33'e dayalı 2026 gelir vergisi dilimleri
 - Toplu sözleşme verisini kollektivvertrag.at A–Z dizininden yenileyen betik
@@ -19,7 +20,9 @@ Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, H
 - Dil içeriklerinin ve ortak kart simgelerinin `content/` altındaki JSON dosyalarında saklanması
 - Diller arası kavram sözlüğü (62 kavram): "annelik" aratınca Mutterschutz, Wochengeld ve Karenz bulunur; Almanca karşılıklar arama kutusunun altında ipucu olarak gösterilir
 - KV konu başlıkları kavramlara bağlanır ve 9 dilde gösterilir (Almanca asıl başlık ipucu olarak); hak düşürücü süresi olan sözleşmelerde uyarı
-- Seçili sözleşmelerde kaynaklı "önemli rakamlar" (asgari ücret, son zam, fazla mesai zammı, hak düşürücü süre, ücretli mazeret izni…)
+- Seçili sözleşmelerde kaynaklı "önemli rakamlar" (asgari ücret, son zam, fazla mesai zammı, hak düşürücü süre, ücretli mazeret izni…); ana sayfa arama sonuçlarında kısa önizleme; eskiyen rakamlar için uyarı
+- Aradığını bulamayan kullanıcı için "bize bildirin" bağlantısı (sorguyla önceden doldurulmuş GitHub issue, `search-gap` etiketi)
+- Çevrimdışı kullanım: bir kez açılan site internet olmadan da çalışır ve telefona uygulama gibi eklenebilir (`sw.js`, `manifest.webmanifest`)
 - Arama yalnızca seçili dildeki kayıtları döndürür (toplu sözleşmeler kaynağı gereği Almanca olduğundan her dilde görünür)
 - Harici JavaScript paketi, derleme adımı veya kullanıcı verisi toplanması olmadan çalışma
 
@@ -82,6 +85,25 @@ Kaynak, konu başlıklarıyla birlikte konu kimliği veriyorsa betik bunları `t
 
 GitHub Actions (`.github/workflows/update-and-deploy.yaml`) her pazartesi ve her `main` gönderiminde verileri yeniler, testleri çalıştırır ve **aynı işte** yeni verilerle yayınlar.
 
+## Önemli rakamları güncel tutma
+
+`content/kv-facts.json` her kayıtta `checkedAt` (son kontrol) ve her rakamda kaynak URL'si taşır. Son kontrol 6 aydan (183 gün) eskiyse ya da en yeni ücret/zam tarihi 13 aydan (395 gün) eskiyse sayfada "rakamlar eskimiş olabilir" uyarısı çıkar. Kontrol zamanı gelen kayıtları listelemek için:
+
+```bash
+node scripts/check-kv-facts.mjs            # GitHub Actions'ta uyarı olarak da görünür
+node scripts/check-kv-facts.mjs --strict   # bayat kayıt varsa hata verir
+```
+
+Bir gönüllü rakamları kaynakla karşılaştırınca `checkedAt`'i günceller, `reviewed: true` ve `reviewedAt` yazar.
+
+## Meslek adları
+
+`content/job-aliases.json` meslek adlarını (7 dil anahtarı: de, tr, sh, ro, hu, sl, en) sözleşme gruplarına (`groupId`) bağlar. Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme en üste çıkar. Yalnızca o sektöre özgü kelimeler ekleyin; testler (`tests/search.test.mjs`) her `groupId`'nin katalogda var olduğunu ve örnek sorguları denetler.
+
+## Çevrimdışı kullanım
+
+`sw.js` sayfaları, betikleri ve `content/` altındaki JSON'ları (~1,2 MB) önbelleğe alır. "Önce ağ" stratejisi kullanır: çevrimiçi kullanıcı her zaman güncel veriyi görür, ağ yoksa son kopya açılır. `assets/` veya `content/` altına yeni bir dosya eklerseniz `sw.js` içindeki `PRECACHE` listesine de ekleyin (`tests/offline.test.mjs` eksik dosyayı yakalar).
+
 ## Önizleme
 
 JSON içeriklerini yerel sunucudan yüklemek için proje klasöründe şu komutu çalıştırın:
@@ -94,7 +116,7 @@ Tarayıcıda <http://localhost:8000> adresini açın. Sunucuyu durdurmak için t
 
 ## Yayınlama
 
-Site [GitHub Pages](https://kinefi.github.io/haklar) üzerinden yayınlanır. Depoda **Settings → Pages** bölümünde `main` dalını ve `/ (root)` klasörünü seçin. Ana rehber `index.html`, toplu sözleşme kataloğu `collective-agreements.html` sayfasındadır; maaş/vergi bilgisi ana rehberdeki "Vergi" kartının içindedir.
+Site [GitHub Pages](https://kinefi.github.io/haklar) üzerinden yayınlanır. Depoda **Settings → Pages → Build and deployment → Source** olarak **GitHub Actions** seçilmelidir (yayını iş akışı yapar; "Deploy from a branch" seçiliyse iş akışının yayın adımı çalışmaz). Ana rehber `index.html`, toplu sözleşme kataloğu `collective-agreements.html` sayfasındadır; maaş/vergi bilgisi ana rehberdeki "Vergi" kartının içindedir.
 
 ## Bilgilendirme
 

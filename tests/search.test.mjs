@@ -134,3 +134,56 @@ test("yeni kavramlar: günlük ifadeler doğru kavrama gider", () => {
     assert.ok(semantic.expandQuery(q).concepts.some((c) => c.id === id), `${q} -> ${id}`);
   }
 });
+
+test("arayüz metinleri: 'bulamadım' bildirimi ve sözleşme bulma rehberi 9 dilde", async () => {
+  const { readFileSync } = await import("node:fs");
+  const shared = JSON.parse(readFileSync(new URL("../content/shared-ui.json", import.meta.url), "utf8"));
+  const keys = ["reportMiss", "reportLink", "reportNote", "reportPrompt",
+    "finderHowTitle", "finderHow1", "finderHow2", "finderHow3", "finderHow4", "finderHowLink"];
+  for (const lang of ["tr", "hr", "sr", "bs", "ro", "hu", "sl", "de", "en"]) {
+    for (const key of keys) assert.ok(shared[lang]?.[key], `${lang}.${key}`);
+  }
+});
+
+test("reportMissUrl: GitHub issue bağlantısı sorguyu ve etiketi taşır", async () => {
+  const { createRequire } = await import("node:module");
+  const require = createRequire(import.meta.url);
+  const common = require("../assets/common.js");
+  const url = new URL(common.reportMissUrl("düğün izni", "catalog", "tr", "Ne arıyordun?"));
+  assert.equal(url.origin + url.pathname, "https://github.com/kinefi/haklar/issues/new");
+  assert.equal(url.searchParams.get("labels"), "search-gap");
+  assert.match(url.searchParams.get("title"), /düğün izni/);
+  assert.match(url.searchParams.get("body"), /catalog/);
+});
+
+test("birleştirilen KV varyantları tüm çalışan türlerini taşır (önemli rakamlar için)", () => {
+  const results = rank({ chunks: [] }, "Güterbeförderungsgewerbe", { semantic, agreements, topK: 5 });
+  const hit = results.find((r) => r.meta?.groupId === "gueterbefoerderungsgewerbe");
+  assert.ok(hit, "Güterbeförderung bulunmalı");
+  assert.deepEqual([...hit.meta.employmentTypes].sort(), ["ang", "arb"]);
+});
+
+test("meslek adıyla arama doğru sözleşmeyi öne çıkarır (job-aliases.json)", () => {
+  const { prepareAliases } = require("../assets/search-retriever.js");
+  const aliases = prepareAliases(read("content/job-aliases.json"));
+  const ids = new Set(agreements.map((a) => a.groupId));
+  for (const groupId of aliases.keys()) assert.ok(ids.has(groupId), `bilinmeyen groupId: ${groupId}`);
+  const cases = {
+    "Lkw Fahrer Lohn": "gueterbefoerderungsgewerbe",
+    "kamyon şoförü maaş": "gueterbefoerderungsgewerbe",
+    "vozač kamiona plata": "gueterbefoerderungsgewerbe",
+    "taksi şoförü izin": "personenbefoerderungsgewerbe-pkw-taxi",
+    "otobüs şoförü": "private-autobusbetriebe",
+    "temizlikçi maaşı": "denkmal-fassaden-gebaeudereiniger",
+    "čistačica plata": "denkmal-fassaden-gebaeudereiniger",
+    "hasta bakıcı maaş": "sozialwirtschaft-oesterreich-swoe",
+    "garson bahşiş": "hotel-gastgewerbe",
+    "kasiyer fazla mesai": "handelsangestellte",
+    "inşaat işçisi yağmur": "bauindustrie-baugewerbe",
+    "cleaner salary": "denkmal-fassaden-gebaeudereiniger"
+  };
+  for (const [query, expected] of Object.entries(cases)) {
+    const top = rank({ chunks: [] }, query, { semantic, agreements, aliases, topK: 3 })[0];
+    assert.equal(top?.meta?.groupId, expected, `${query} -> ${top?.title}`);
+  }
+});

@@ -5,7 +5,7 @@ import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
 
 const require = createRequire(import.meta.url);
-const { factRows, entryFor, formatAmount } = require("../assets/kv-facts.js");
+const { factRows, entryFor, formatAmount, staleness } = require("../assets/kv-facts.js");
 const read = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), "utf8"));
 
 const facts = read("content/kv-facts.json");
@@ -78,4 +78,13 @@ test("her groupId katalogda var ve çalışan türüne göre doğru varyanta ba�
   }
   const angOnly = { groupId: "bauindustrie-baugewerbe", employmentTypes: ["ang"] };
   assert.equal(entryFor(facts, angOnly), null, "Bau rakamları yalnızca işçiler (Arbeiter) için");
+});
+
+test("bayatlık: kontrol tarihi ve ücret tarihi eşikleri", () => {
+  const entry = { checkedAt: "2026-01-01", facts: [{ id: "min_pay_lowest", validFrom: "2025-12-01" }, { id: "claim_deadline" }] };
+  assert.deepEqual(staleness(entry, new Date("2026-03-01T00:00:00Z")).reasons, []);
+  assert.deepEqual(staleness(entry, new Date("2026-08-01T00:00:00Z")).reasons, ["checked"]);
+  assert.deepEqual(staleness({ ...entry, checkedAt: "2027-01-10" }, new Date("2027-02-01T00:00:00Z")).reasons, ["pay"]);
+  assert.equal(staleness({ facts: [] }, new Date()).stale, true, "checkedAt yoksa bayat sayılır");
+  for (const lang of LANGUAGES) assert.ok(ui[lang].stale, `${lang}: stale metni`);
 });

@@ -3,6 +3,26 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
+## [1.8.0] - 2026-11-28
+
+### Added
+- **Meslek adıyla arama** (`content/job-aliases.json`): 10 sözleşme grubu için 7 dilde ~300 meslek ifadesi. "kamyon şoförü", "vozač kamiona", "temizlikçi", "hasta bakıcı", "garson", "kasiyer", "inşaat işçisi", "cleaner" gibi sorgular ana sayfada ve katalogda ilgili sözleşmeyi ilk sıraya getirir. Önceden "Lkw Fahrer Lohn" ilk sırada taksi ve asgari ücret tarifelerini gösteriyordu.
+- **"Sözleşmemi nasıl bulurum?" rehberi** (sihirbazın altında, 9 dilde): Dienstzettel'e bakma, meslek değil işverenin meslek örgütünün belirleyici olduğu, WKO Firmen A-Z'de işvereni arama, AK/sendika/işyeri temsilcisi.
+- **"Bulamadım" bildirimi:** iki sayfadaki aramaların altında sorguyla önceden doldurulmuş GitHub issue bağlantısı (`search-gap` etiketi) — sözlük boşlukları gerçek sorgulardan toplanabilir.
+- **Ana sayfa sonuçlarında önemli rakamlar önizlemesi** (en düşük ücret, son zam, hak düşürücü süre) ve kataloga bağlantı.
+- **Önemli rakamlar 3 → 5 sözleşme:** Güterbeförderungsgewerbe (işçiler) ve Sozialwirtschaft Österreich (SWÖ).
+- **Eskime uyarısı:** son kontrol 6 aydan veya en yeni ücret tarihi 13 aydan eskiyse 9 dilde uyarı; `scripts/check-kv-facts.mjs` kontrol zamanı gelen kayıtları listeler (CI'da uyarı olarak).
+- **Çevrimdışı kullanım (PWA):** service worker, web manifest ve simge; site bir kez açıldıktan sonra internet olmadan çalışır ve ana ekrana eklenebilir. Eksik `favicon.ico` 404'ü giderildi.
+- Testler 29 → 37 (meslek adları, eskime, çevrimdışı önbellek listesi, bildirim bağlantısı ve 9 dilde metinler).
+
+### Fixed
+- Ana sayfa aramasında aynı sözleşmenin işçi ve memur varyantları birleştirilirken yalnızca ilkinin çalışan türü kalıyordu; bu yüzden ör. Güterbeförderung için işçi rakamları gösterilmiyordu.
+- README: GitHub Pages kaynağı "GitHub Actions" olmalı (eski metin "main dalı / root" diyordu).
+
+### Notes
+- Gebäudereinigung 2026 ücret tablosuna resmi kaynakta ulaşılamadı (yalnızca 2025); bu yüzden temizlik sözleşmesine rakam eklenmedi.
+- Yeni rakamlar ve meslek adları (özellikle ro/hu/sl) henüz gönüllü kontrolünden geçmedi.
+
 ## [1.7.0] - 2026-11-28
 
 ### Fixed
