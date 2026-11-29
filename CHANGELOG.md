@@ -3,6 +3,20 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
+## [1.11.0] - 2026-11-29
+
+### Changed
+- **Üretilen veri artık depoda değil:** `content/collective-agreements.json`, `search-index.json` ve `topic-concepts.json` her yayında yeniden üretilir ve yalnızca GitHub Pages'e yüklenir; büyük, okunamayan diff'ler ve haftalık bot commit'leri kalktı. Depoya yalnızca vergi dilimleri yazılır. Yerelde test ya da sunucudan önce: `scripts/build-data.sh` (katalog yoksa yayındaki kopyayı indirir; `--refresh` kaynaktan çeker).
+- **Yedek katalog:** iş akışı önce yayındaki kataloğu indirir; okunamayan sözleşme sayfalarında eski kayıtlar oradan korunur. Kaynak tümden çökerse site yayındaki katalogla yine yayımlanır, iş en sonda hata verir.
+- Katalog dosyası küçültülmüş JSON olarak yazılır (512 KB → ~380 KB indirme).
+- Statik sayfaların adres kökü artık `configure-pages` çıktısından gelir.
+- Aylık arama boşluğu raporu verileri yayındaki siteden indirir.
+- İş akışları: setup-python v7 (Python 3.12), configure-pages v6, upload-pages-artifact v5.
+
+### Fixed
+- **Bölüm bağlantıları:** kaynaktaki konu kimlikleri UUID (alan `id`); bağlantılar `topic-id=<uuid>` olarak açılır (test eklendi).
+- Eşlenmemiş 6 konu başlığı (Regelungen/Sonderregelungen im Arbeitsverhältnis, Sanitäter, Lizenzverlust, gazeteci telif hakları) `topic-overrides.json` ile eşlendi; kapsama %100.
+
 ## [1.10.1] - 2026-11-29
 
 ### Fixed
@@ -11,7 +25,7 @@ Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını te
 ### Changed
 - **Bölüm derin bağlantıları:** katalog betiği artık 573/585 sözleşmede bölüm kimliklerini buluyor. Kimlik tam metin bölümü biçimindeyse ("873642_20260101") bağlantı `volltext?anchor=…&doc-set-id=…` sayfasına, değilse `topic-id` parametresine gider; uygulama ve statik sayfalar aynı kuralı kullanır. Betik hangi alanın kullanıldığını ve örnek kimlikleri günlüğe yazar.
 
- - 2026-11-29
+## [1.10.0] - 2026-11-29
 
 ### Added
 - **Yeni ücret tablosu uyarısı** (`scripts/check-kv-updates.mjs`, `.github/workflows/kv-updates.yaml`, her pazartesi): önemli rakamları olan her sözleşme için WKO'da bir sonraki yılın ücret sayfası ya da (isteğe bağlı `watch` adresinde) daha yeni "gültig ab" tarihli tablo varsa `kv-update` etiketli issue açar. Rakamları değiştirmez.
@@ -27,14 +41,14 @@ Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını te
 ### Notes
 - Ordensspitäler Österreich ücret tablosuna (1.3.2026) açık bir kaynaktan ulaşılamadı; yalnızca arama terimleri eklendi.
 
- - 2026-11-29
+## [1.9.1] - 2026-11-29
 
 ### Added
 - **17. sözleşme: industrielle Wäschereien, Chemischputzereien und Färbereien** (işçiler, Vorarlberg hariç): 1.7.2026 ücretleri (Grup V 11,42 €/s, Grup III 11,75 €/s; 11,55 € altındakiler 31.12.2026'ya kadar yükseltilecek), zam %2,5.
 - **Şirket örneği: SALESIANER MIETTEX** (Graz dahil): şirketin kendi raporuna göre çamaşırhane çalışanları bu sözleşmeye, şoförler Güterbeförderung sözleşmesine tabi.
 - **Çamaşırhane ve kuru temizleme meslek adları** 7 dilde ("çamaşırhane işçisi", "radnica u praonici", "mosodai dolgozó", "laundry worker", "kuru temizleme"…). Önceden "Salesianer" ya da "çamaşırhane" aramaları sonuç vermiyordu.
 
- - 2026-11-29
+## [1.9.0] - 2026-11-29
 
 ### Added
 - **Önemli rakamlar 5 → 16 sözleşme** (en yaygın sözleşmeler): temizlik (Denkmal-, Fassaden-, Gebäudereiniger), geçici iş/kiralık işçi (Arbeitskräfteüberlassung, § 10 AÜG notuyla), güvenlik (Bewachungsgewerbe), metal işleri zanaat (Metallgewerbe), ticaret işçileri (Handelsarbeiter), IT, Gewerbe/Handwerk memurları, metal sanayi, elektrik/elektronik sanayi, nakliye-depo (Spedition), kuaförler. Hepsi WKO/sendika kaynaklı, kontrol tarihi 28–29.11.2026.

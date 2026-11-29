@@ -82,8 +82,8 @@ test("topicLabels: Türkçe çeviri kavram etiketlerinden, Almancada asıl başl
   assert.deepEqual(engine.topicLabels("Kündigung und Verfall von Ansprüchen", "tr"),
     ["İşten çıkış ve fesih", "Hak düşürücü süreler (talep son tarihi)"]);
   assert.deepEqual(engine.topicLabels("Kündigung und Verfall von Ansprüchen", "de"), ["Kündigung und Verfall von Ansprüchen"]);
-  assert.deepEqual(engine.topicLabels("Urheberrecht und Werknutzung für Journalisten", "tr"),
-    ["Urheberrecht und Werknutzung für Journalisten"], "eşlenemeyen başlık Almanca kalır");
+  assert.deepEqual(engine.topicLabels("Xylophonbau und Klangholzpflege", "tr"),
+    ["Xylophonbau und Klangholzpflege"], "eşlenemeyen başlık Almanca kalır");
 });
 
 test("en uzun eşleşme: bileşik sözcük kısa terimin kavramını tetiklemez", () => {

@@ -47,11 +47,11 @@ Yeni bir terim eklemek için ilgili dilin listesine yazmanız yeterlidir. Eşle�
 
 **Önemli rakamlar:** `content/kv-facts.json` (rakamlar + kaynak URL'si) ve `content/kv-facts-ui.json` (9 dilde metinler). Sözleşme metni kopyalanmaz; yalnızca rakamlar ve kendi cümlelerimiz. Bir gönüllü kaynağı kontrol edince ilgili kayıtta `"reviewed": true` yapın; o zamana kadar sayfada "henüz kontrol edilmedi" notu görünür.
 
-Sözlüğü veya içeriği değiştirdikten sonra:
+**Üretilen veri depoda tutulmaz.** `content/collective-agreements.json`, `content/search-index.json` ve `content/topic-concepts.json` her yayında GitHub Actions'ta yeniden üretilir ve yalnızca GitHub Pages'e yüklenir (`.gitignore`'da). Yerelde ilk kez ve sözlüğü veya içeriği değiştirdikten sonra:
 
 ```bash
-node scripts/build-topic-map.mjs          # KV konu haritası
-python3 scripts/build-search-index.py     # şirket notları + vergi indeksi
+scripts/build-data.sh                     # katalog yoksa yayındaki kopyayı indirir, indeks + konu haritasını kurar
+scripts/build-data.sh --refresh           # kataloğu kollektivvertrag.at'ten yeniden çeker
 node --test tests/*.test.mjs              # altın sorgular dahil tüm testler
 ```
 

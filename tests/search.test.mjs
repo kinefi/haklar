@@ -227,5 +227,9 @@ test("topicUrl builds full-text section links and topic-id links", () => {
   assert.equal(topicUrl(base, "873642_20260101"),
     "https://www.kollektivvertrag.at/volltext?anchor=873642_20260101&doc-set-id=SI-2256_de&slice-id=873642_20260101");
   assert.match(topicUrl(base, "7"), /topic-id=7$/);
+  // Kaynak konu kimlikleri UUID (2026-11 çalıştırması): varsayılan topic-id=1 yerine geçer.
+  const uuid = "299a1a18-a1ae-4984-b062-a89cc04a2307";
+  assert.equal(new URL(topicUrl(base, uuid)).searchParams.get("topic-id"), uuid);
+  assert.equal(new URL(topicUrl(base, uuid)).searchParams.getAll("topic-id").length, 1);
   assert.equal(topicUrl(base, undefined), base);
 });

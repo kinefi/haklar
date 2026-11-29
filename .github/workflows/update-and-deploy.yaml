@@ -1,5 +1,7 @@
 name: Update KV Catalog, Tax Brackets & Search Index & Deploy
 
+# Üretilen veri (collective-agreements.json, search-index.json, topic-concepts.json) depoda tutulmaz:
+# her çalıştırmada yeniden üretilir ve yalnızca Pages yapıtına girer. Depoya yalnızca vergi dilimleri yazılır.
 on:
   push:
     branches:
@@ -20,6 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      catalog: ${{ steps.catalog.outcome }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -34,8 +38,27 @@ jobs:
         with:
           node-version: "26"
 
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      # Okunamayan sözleşme sayfaları için yedek: güncelleyici eski kayıtları bu dosyadan alır.
+      - name: Restore last published catalog
+        run: |
+          curl -fsSL "${{ steps.pages.outputs.base_url }}/content/collective-agreements.json" \
+            -o content/collective-agreements.json \
+            || { rm -f content/collective-agreements.json; echo "::notice::No published catalog yet; starting fresh."; }
+
+      # Kaynak sorunlu olsa da site yayımlanır (yayındaki katalogla); iş en sonda kırmızıya döner ki biri baksın.
       - name: Update collective agreements catalog
+        id: catalog
+        continue-on-error: true
         run: python3 scripts/update-kv-catalog.py
+
+      - name: Check catalog is present
+        run: |
+          test -s content/collective-agreements.json \
+            || { echo "::error::No collective-agreements.json (source failed and nothing published yet)"; exit 1; }
 
       - name: Update Austrian Income Tax Brackets
         run: python3 scripts/update-tax-brackets.py
@@ -51,23 +74,20 @@ jobs:
       - name: List key figures due for re-check
         run: node scripts/check-kv-facts.mjs
 
-      - name: Commit and push updated JSON files
+      - name: Commit and push tax brackets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/collective-agreements.json content/income-tax-current.json content/search-index.json content/topic-concepts.json
+          git add content/income-tax-current.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(data): update KV catalog, tax brackets and search index [skip ci]"
+            git commit -m "chore(data): update tax brackets [skip ci]"
             git push
           else
             echo "No changes to commit."
           fi
 
       - name: Build static topic pages
-        run: node scripts/build-static-pages.mjs
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v6
+        run: node scripts/build-static-pages.mjs --base "${{ steps.pages.outputs.base_url }}/"
 
       - name: Stage site files
         run: |
@@ -99,3 +119,9 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages
+
+      - name: Report catalog update failure
+        if: needs.update-and-build.outputs.catalog == 'failure'
+        run: |
+          echo "::error::The KV catalog update failed; the site was deployed with the last published catalog. See the 'Update collective agreements catalog' step."
+          exit 1

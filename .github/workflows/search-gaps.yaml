@@ -17,7 +17,14 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 26
+          node-version: "26"
+      # Üretilen veri depoda yok: yayındaki (kullanıcıların aradığı) kopyalar indirilir.
+      - name: Download published search data
+        run: |
+          site="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+          for f in collective-agreements.json search-index.json topic-concepts.json; do
+            curl -fsSL "$site/content/$f" -o "content/$f"
+          done
       - name: Collect open search-gap issues
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

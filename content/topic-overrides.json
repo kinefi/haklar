@@ -9,6 +9,26 @@
     ],
     "Sozialfonds für Reinigungskräfte": [
       "allowances"
+    ],
+    "Regelungen zum Arbeitsverhältnis": [
+      "contract_start",
+      "duties_discipline"
+    ],
+    "Sonderregelungen im Arbeitsverhältnis": [
+      "contract_start",
+      "duties_discipline"
+    ],
+    "Sonderregelungen für Sanitäter": [
+      "care_social"
+    ],
+    "Unterstützung bei Lizenzverlust": [
+      "allowances"
+    ],
+    "Urheberrecht und Nutzungsrechte für Journalisten": [
+      "wages"
+    ],
+    "Urheberrecht und Werknutzung für Journalisten": [
+      "wages"
     ]
   }
 }

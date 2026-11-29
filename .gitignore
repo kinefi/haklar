@@ -182,3 +182,8 @@ pyrightconfig.json
 /sitemap.xml
 /robots.txt
 /_site/
+
+# Her yayında yeniden üretilir, yalnızca GitHub Pages'e yüklenir (yerelde: scripts/build-data.sh)
+/content/collective-agreements.json
+/content/search-index.json
+/content/topic-concepts.json

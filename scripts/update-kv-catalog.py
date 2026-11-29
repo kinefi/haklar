@@ -222,7 +222,8 @@ def main():
         "agreements": results,
         "failures": failures,
     }
-    OUTPUT.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Küçük tutulur: dosya depoda değil, yalnızca yayında; tarayıcı her hafta indirir.
+    OUTPUT.write_text(json.dumps(document, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(
         f"Wrote {len(results)} agreement variants from {len(entries)} catalogue listings "
         f"to {OUTPUT.relative_to(ROOT)}; {len(unavailable)} listings no longer exist."
