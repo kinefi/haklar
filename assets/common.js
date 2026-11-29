@@ -140,7 +140,17 @@
     if (topicId === undefined || topicId === null || !agreementUrl) return agreementUrl;
     try {
       const url = new URL(agreementUrl);
-      url.searchParams.set("topic-id", topicId);
+      const id = String(topicId);
+      const docSet = url.searchParams.get("variant-id");
+      // Tam metin bölüm kimliği ("873642_20260101" gibi) → volltext sayfasında o bölüm.
+      if (/^\d+_\d{8}$/.test(id) && docSet) {
+        const target = new URL("/volltext", url.origin);
+        target.searchParams.set("anchor", id);
+        target.searchParams.set("doc-set-id", docSet);
+        target.searchParams.set("slice-id", id);
+        return target.toString();
+      }
+      url.searchParams.set("topic-id", id);
       return url.toString();
     } catch (error) {
       return agreementUrl;

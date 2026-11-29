@@ -80,6 +80,7 @@ def fetch(url):
 # Konu nesnelerinde kimlik alanı bulunamazsa hangi alanların olduğu burada toplanır ve iş günlüğüne yazılır
 # (bölüm derin bağlantıları için doğru alanı bulmak amacıyla).
 TOPIC_KEY_SAMPLES = set()
+TOPIC_ID_KEYS = {}
 
 
 def topic_id(topic):
@@ -87,6 +88,7 @@ def topic_id(topic):
     for key in ("id", "topicId", "topic-id", "topicID", "key", "anchor", "number", "nr"):
         value = topic.get(key)
         if value not in (None, ""):
+            TOPIC_ID_KEYS[key] = TOPIC_ID_KEYS.get(key, 0) + 1
             return str(value)
     return None
 
@@ -226,7 +228,10 @@ def main():
         f"to {OUTPUT.relative_to(ROOT)}; {len(unavailable)} listings no longer exist."
     )
     with_ids = sum(1 for record in results if record.get("topicIds"))
-    print(f"Topic ids found for {with_ids} of {len(results)} variants.")
+    print(f"Topic ids found for {with_ids} of {len(results)} variants (fields: {TOPIC_ID_KEYS}).")
+    sample = next((record for record in results if record.get("topicIds")), None)
+    if sample:
+        print(f"Example topic ids ({sample['groupId']}): {sample['topicIds'][:3]}")
     for keys in sorted(TOPIC_KEY_SAMPLES)[:5]:
         print(f"::notice title=KV topic fields without id::{', '.join(keys)}", file=sys.stderr)
     # Birkaç geçici hata yayını durdurmasın: eski kayıtlar korunur, sayfada uyarı gösterilir.

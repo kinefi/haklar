@@ -3,7 +3,15 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
-## [1.10.0] - 2026-11-29
+## [1.10.1] - 2026-11-29
+
+### Fixed
+- **Yayın:** "No artifacts named github-pages" hatası. Güncelleme/derleme ve yayın artık iki ayrı iş (`update-and-build` → `deploy`, `needs` ile), actions/deploy-pages'in önerdiği yapı. Yayın işi yalnızca `pages`, `id-token` ve `actions: read` yetkisine sahip.
+
+### Changed
+- **Bölüm derin bağlantıları:** katalog betiği artık 573/585 sözleşmede bölüm kimliklerini buluyor. Kimlik tam metin bölümü biçimindeyse ("873642_20260101") bağlantı `volltext?anchor=…&doc-set-id=…` sayfasına, değilse `topic-id` parametresine gider; uygulama ve statik sayfalar aynı kuralı kullanır. Betik hangi alanın kullanıldığını ve örnek kimlikleri günlüğe yazar.
+
+ - 2026-11-29
 
 ### Added
 - **Yeni ücret tablosu uyarısı** (`scripts/check-kv-updates.mjs`, `.github/workflows/kv-updates.yaml`, her pazartesi): önemli rakamları olan her sözleşme için WKO'da bir sonraki yılın ücret sayfası ya da (isteğe bağlı `watch` adresinde) daha yeni "gültig ab" tarihli tablo varsa `kv-update` etiketli issue açar. Rakamları değiştirmez.

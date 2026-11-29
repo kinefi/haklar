@@ -40,13 +40,9 @@ const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "
 const fill = (template, values) => template.replace(/\{(\w+)\}/g, (_, key) => values[key] ?? "");
 const UNIONS = { gpa: "Gewerkschaft GPA", "pro-ge": "PRO-GE", vida: "vida", gbh: "GBH", younion: "younion", "göd": "GÖD", gpf: "GPF" };
 
-function topicUrl(agreement, index) {
-  const id = agreement.topicIds?.[index];
-  if (id === undefined || id === null) return agreement.url;
-  const url = new URL(agreement.url);
-  url.searchParams.set("topic-id", id);
-  return url.toString();
-}
+const { topicUrl: sharedTopicUrl } = require("../assets/common.js");
+// Uygulamayla aynı bağlantı kuralı (assets/common.js).
+const topicUrl = (agreement, index) => sharedTopicUrl(agreement.url, agreement.topicIds?.[index]);
 
 /** kavram -> [{ agreement, sections: [{ label, url }] }]; aynı groupId + çalışan türü bir kez. */
 function agreementsByConcept() {

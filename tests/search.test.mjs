@@ -220,3 +220,12 @@ test("alsoGroups: bir meslek adı birden çok bölgesel sözleşmeyi öne çıka
   const warehouse = rank({ chunks: [] }, "depo işçisi", { semantic, agreements, aliases, topK: 3 }).map((r) => r.meta.groupId);
   assert.ok(warehouse.includes("speditions-lagereibetriebe") && warehouse.includes("handelsarbeiter"), warehouse.join(", "));
 });
+
+test("topicUrl builds full-text section links and topic-id links", () => {
+  const { topicUrl } = require("../assets/common.js");
+  const base = "https://www.kollektivvertrag.at/kv?variant-group-id=hotel-gastgewerbe&variant-id=SI-2256_de&topic-id=1";
+  assert.equal(topicUrl(base, "873642_20260101"),
+    "https://www.kollektivvertrag.at/volltext?anchor=873642_20260101&doc-set-id=SI-2256_de&slice-id=873642_20260101");
+  assert.match(topicUrl(base, "7"), /topic-id=7$/);
+  assert.equal(topicUrl(base, undefined), base);
+});

@@ -9,9 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 # Aynı anda tek çalışma; yarıda kalan bir yayını iptal etmemek için cancel-in-progress kapalı.
 concurrency:
@@ -19,11 +17,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  update-and-deploy:
+  # 1. iş: verileri günceller, commit'ler, siteyi hazırlayıp "github-pages" artifact'ı olarak yükler.
+  update-and-build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -93,6 +91,20 @@ jobs:
         with:
           path: _site
 
+  # 2. iş: artifact'ı yayınlar. actions/deploy-pages belgelerindeki önerilen yapı (ayrı iş, needs ile).
+  # Yükleme ve yayın aynı işteyken deploy-pages artifact'ı bulamıyordu ("Found 0 artifact(s)").
+  # Artifact güncellenmiş dosyaları içerdiği için ayrı iş eski commit'i yayınlamaz.
+  deploy:
+    needs: update-and-build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      actions: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
