@@ -89,11 +89,11 @@ test("bayatlık: kontrol tarihi ve ücret tarihi eşikleri", () => {
   for (const lang of LANGUAGES) assert.ok(ui[lang].stale, `${lang}: stale metni`);
 });
 
-test("önemli rakamlar en az 16 sözleşmede ve her groupId katalogda var", () => {
+test("önemli rakamlar en az 17 sözleşmede ve her groupId katalogda var", () => {
   const catalog = JSON.parse(readFileSync(new URL("../content/collective-agreements.json", import.meta.url), "utf8"));
   const ids = new Set(catalog.agreements.map((a) => a.groupId));
   const groups = new Set(facts.agreements.map((e) => e.groupId));
-  assert.ok(groups.size >= 16, `yalnızca ${groups.size}`);
+  assert.ok(groups.size >= 17, `yalnızca ${groups.size}`);
   for (const id of groups) assert.ok(ids.has(id), `bilinmeyen groupId: ${id}`);
   for (const entry of facts.agreements) for (const fact of entry.facts) assert.match(fact.source?.url || "", /^https:\/\//, `${entry.groupId}.${fact.id}`);
 });

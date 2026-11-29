@@ -1082,6 +1082,63 @@
           "confidence": "high"
         }
       ]
+    },
+    {
+      "groupId": "ind-waeschereien-chemischputzereien-u-faerbereien",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 11.42,
+          "unit": "eur_hour",
+          "group": "Lohngruppe V A (Sortieren, Pressen, Maschinbügeln)",
+          "validFrom": "2026-07-01",
+          "note": {
+            "de": "Gilt in ganz Österreich außer Vorarlberg. Löhne unter 11,55 € (Gruppe V, Ladner/in zweite Kraft, Portier/in) sind bis 31.12.2026 auf 11,55 € anzuheben.",
+            "en": "Applies throughout Austria except Vorarlberg. Rates below EUR 11.55 (group V, second shop assistant, porter) must be raised to EUR 11.55 by 31 Dec 2026."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2026",
+            "label": "WKO · Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien ab 1.7.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 11.75,
+          "unit": "eur_hour",
+          "group": "Lohngruppe III A (Maschinwaschen, Handwaschen, Zentrifugieren)",
+          "validFrom": "2026-07-01",
+          "note": {
+            "de": "Gruppe IV (Bügeln, Ausfertigen, Nähen, Expedieren): 11,59 €; Gruppe I (Waschmeister/in): 12,21 €; Fahrer/in: 11,98 €.",
+            "en": "Group IV (ironing, finishing, sewing, dispatch): EUR 11.59; group I (laundry master): EUR 12.21; driver: EUR 11.98."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2026",
+            "label": "WKO · Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien ab 1.7.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 2.5,
+          "unit": "percent",
+          "validFrom": "2026-07-01",
+          "note": {
+            "de": "Erhöhung der tatsächlich bezahlten Stundenlöhne (IST-Löhne); nächste Runde üblicherweise zum 1. Juli.",
+            "en": "Increase of actual hourly wages; the next round usually takes effect on 1 July."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2026",
+            "label": "WKO · Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien ab 1.7.2026"
+          },
+          "confidence": "high"
+        }
+      ]
     }
   ]
 }

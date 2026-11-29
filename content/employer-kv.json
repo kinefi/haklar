@@ -168,6 +168,29 @@
           "url": "https://www.evi.gv.at/b/pi/bpc-7q4"
         }
       ]
+    },
+    {
+      "id": "salesianer-miettex",
+      "groupId": "ind-waeschereien-chemischputzereien-u-faerbereien",
+      "name": "SALESIANER MIETTEX · Wäscherei (u. a. Graz)",
+      "agreement": "Industrielle Wäschereien, Chemischputzereien und Färbereien (Arbeiter/innen)",
+      "notes": {
+        "tr": "Salesianer'in kendi raporuna göre çamaşırhane çalışanları 'industrielle Wäschereien' KV'sine, araç filosundaki şoförler Güterbeförderung KV'sine tabi. Rapor 2019 tarihli; sana uygulanan KV'yi Dienstzettel'den doğrula.",
+        "hr": "Prema Salesianerovom izvješću, zaposlenici praonice potpadaju pod KV 'industrielle Wäschereien', a vozači voznog parka pod KV Güterbeförderung. Izvješće je iz 2019.; provjerite u Dienstzettelu koji se ugovor primjenjuje na vas.",
+        "sr": "Prema Salesianerovom izveštaju, zaposleni u perionici potpadaju pod KV 'industrielle Wäschereien', a vozači voznog parka pod KV Güterbeförderung. Izveštaj je iz 2019.; proverite u Dienstzettelu koji se ugovor primenjuje na vas.",
+        "bs": "Prema Salesianerovom izvještaju, zaposlenici praonice potpadaju pod KV 'industrielle Wäschereien', a vozači voznog parka pod KV Güterbeförderung. Izvještaj je iz 2019.; provjerite u Dienstzettelu koji se ugovor primjenjuje na vas.",
+        "ro": "Potrivit raportului Salesianer, angajații din spălătorie intră sub KV 'industrielle Wäschereien', iar șoferii sub KV Güterbeförderung. Raportul este din 2019; verificați în Dienstzettel ce contract vi se aplică.",
+        "hu": "A Salesianer saját jelentése szerint a mosodai dolgozókra az 'industrielle Wäschereien' KV, a gépkocsivezetőkre a Güterbeförderung KV vonatkozik. A jelentés 2019-es; ellenőrizze a Dienstzettelben, melyik vonatkozik Önre.",
+        "sl": "Po Salesianerjevem poročilu za zaposlene v pralnici velja KV 'industrielle Wäschereien', za voznike pa KV Güterbeförderung. Poročilo je iz leta 2019; v Dienstzettlu preverite, katera pogodba velja za vas.",
+        "de": "Laut SALESIANER-Bericht unterliegen die Beschäftigten der Wäscherei dem KV „industrielle Wäschereien“, die Beschäftigten im Fuhrpark dem KV Güterbeförderung. Der Bericht stammt von 2019; prüfen Sie im Dienstzettel, welcher KV für Sie gilt.",
+        "en": "According to SALESIANER's own report, laundry staff fall under the 'industrial laundries' agreement and fleet drivers under the goods transport agreement. The report dates from 2019; check your Dienstzettel to confirm which agreement applies to you."
+      },
+      "sources": [
+        {
+          "label": "SALESIANER: Nachhaltigkeitsbericht 2019 (S. Mitarbeiter)",
+          "url": "https://www.salesianer.at/files/Inhalte/AT/PDFs/SALESIANER-Nachhaltigkeitsbericht-2019-DE.pdf"
+        }
+      ]
     }
   ]
 }

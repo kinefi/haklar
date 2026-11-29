@@ -194,7 +194,11 @@ test("meslek adıyla arama doğru sözleşmeyi öne çıkarır (job-aliases.json
     "fırıncı gece çalışma": "baecker",
     "postacı": "oesterreichische-post-ag-oepag-tochterunternehmen",
     "boyacı ücret": "maler",
-    "marangoz": "tischler-holzgestalter-holz-u-kunststoffverarb-gew"
+    "marangoz": "tischler-holzgestalter-holz-u-kunststoffverarb-gew",
+    "çamaşırhane işçisi maaş": "ind-waeschereien-chemischputzereien-u-faerbereien",
+    "Salesianer Lohn": "ind-waeschereien-chemischputzereien-u-faerbereien",
+    "radnica u praonici": "ind-waeschereien-chemischputzereien-u-faerbereien",
+    "kuru temizleme": "textilreiniger-waescher-faerber"
   };
   for (const [query, expected] of Object.entries(cases)) {
     const top = rank({ chunks: [] }, query, { semantic, agreements, aliases, topK: 3 })[0];

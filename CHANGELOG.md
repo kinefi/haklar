@@ -3,7 +3,14 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
-## [1.9.0] - 2026-11-29
+## [1.9.1] - 2026-11-29
+
+### Added
+- **17. sözleşme: industrielle Wäschereien, Chemischputzereien und Färbereien** (işçiler, Vorarlberg hariç): 1.7.2026 ücretleri (Grup V 11,42 €/s, Grup III 11,75 €/s; 11,55 € altındakiler 31.12.2026'ya kadar yükseltilecek), zam %2,5.
+- **Şirket örneği: SALESIANER MIETTEX** (Graz dahil): şirketin kendi raporuna göre çamaşırhane çalışanları bu sözleşmeye, şoförler Güterbeförderung sözleşmesine tabi.
+- **Çamaşırhane ve kuru temizleme meslek adları** 7 dilde ("çamaşırhane işçisi", "radnica u praonici", "mosodai dolgozó", "laundry worker", "kuru temizleme"…). Önceden "Salesianer" ya da "çamaşırhane" aramaları sonuç vermiyordu.
+
+ - 2026-11-29
 
 ### Added
 - **Önemli rakamlar 5 → 16 sözleşme** (en yaygın sözleşmeler): temizlik (Denkmal-, Fassaden-, Gebäudereiniger), geçici iş/kiralık işçi (Arbeitskräfteüberlassung, § 10 AÜG notuyla), güvenlik (Bewachungsgewerbe), metal işleri zanaat (Metallgewerbe), ticaret işçileri (Handelsarbeiter), IT, Gewerbe/Handwerk memurları, metal sanayi, elektrik/elektronik sanayi, nakliye-depo (Spedition), kuaförler. Hepsi WKO/sendika kaynaklı, kontrol tarihi 28–29.11.2026.

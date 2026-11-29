@@ -1124,6 +1124,109 @@
       "en": [
         "roofer"
       ]
+    },
+    "ind-waeschereien-chemischputzereien-u-faerbereien": {
+      "de": [
+        "Wäscherei",
+        "Großwäscherei",
+        "industrielle Wäscherei",
+        "Wäschereimitarbeiter",
+        "Wäschereimitarbeiterin",
+        "Wäscher",
+        "Wäscherin",
+        "Büglerin",
+        "Bügler",
+        "Textilservice",
+        "Mietwäsche",
+        "Salesianer"
+      ],
+      "tr": [
+        "çamaşırhane",
+        "çamaşırhane işçisi",
+        "çamaşırhanede",
+        "ütücü",
+        "endüstriyel çamaşırhane",
+        "Salesianer"
+      ],
+      "sh": [
+        "praonica",
+        "praonica rublja",
+        "radnik u praonici",
+        "radnica u praonici",
+        "peglarica",
+        "peglač",
+        "industrijska praonica",
+        "Salesianer"
+      ],
+      "ro": [
+        "spălătorie",
+        "spalatorie",
+        "spălătorie industrială",
+        "muncitor în spălătorie",
+        "călcătoreasă",
+        "Salesianer"
+      ],
+      "hu": [
+        "mosoda",
+        "mosodai dolgozó",
+        "ipari mosoda",
+        "vasaló",
+        "vasalónő",
+        "Salesianer"
+      ],
+      "sl": [
+        "pralnica",
+        "delavec v pralnici",
+        "delavka v pralnici",
+        "likalka",
+        "industrijska pralnica",
+        "Salesianer"
+      ],
+      "en": [
+        "laundry worker",
+        "industrial laundry",
+        "commercial laundry",
+        "laundry",
+        "ironer",
+        "linen service",
+        "Salesianer"
+      ]
+    },
+    "textilreiniger-waescher-faerber": {
+      "de": [
+        "Textilreinigung",
+        "Textilreiniger",
+        "Textilreinigerin",
+        "chemische Reinigung",
+        "Putzerei",
+        "Reinigungsannahme"
+      ],
+      "tr": [
+        "kuru temizleme",
+        "kuru temizlemeci"
+      ],
+      "sh": [
+        "kemijska čistionica",
+        "hemijska čistionica",
+        "kemijsko čišćenje",
+        "hemijsko čišćenje"
+      ],
+      "ro": [
+        "curățătorie chimică",
+        "curatatorie chimica"
+      ],
+      "hu": [
+        "vegytisztító",
+        "vegytisztítás"
+      ],
+      "sl": [
+        "kemična čistilnica",
+        "kemično čiščenje"
+      ],
+      "en": [
+        "dry cleaner",
+        "dry cleaning"
+      ]
     }
   }
 }
