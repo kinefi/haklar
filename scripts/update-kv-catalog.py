@@ -77,9 +77,14 @@ def fetch(url):
         return response.read().decode("utf-8", errors="replace")
 
 
+# Konu nesnelerinde kimlik alanı bulunamazsa hangi alanların olduğu burada toplanır ve iş günlüğüne yazılır
+# (bölüm derin bağlantıları için doğru alanı bulmak amacıyla).
+TOPIC_KEY_SAMPLES = set()
+
+
 def topic_id(topic):
     """Kaynaktaki konu nesnesinin kimliği (alan adı kaynakta 'id' veya 'topicId' olabilir)."""
-    for key in ("id", "topicId", "topic-id"):
+    for key in ("id", "topicId", "topic-id", "topicID", "key", "anchor", "number", "nr"):
         value = topic.get(key)
         if value not in (None, ""):
             return str(value)
@@ -137,6 +142,9 @@ def load_entry(entry):
 
     records = []
     for variant in variants:
+        sample = next((topic for topic in variant.get("topics", []) if topic.get("title")), None)
+        if sample is not None and topic_id(sample) is None:
+            TOPIC_KEY_SAMPLES.add(tuple(sorted(sample.keys())))
         variant_id = variant.get("id")
         if not variant_id:
             continue
@@ -217,6 +225,10 @@ def main():
         f"Wrote {len(results)} agreement variants from {len(entries)} catalogue listings "
         f"to {OUTPUT.relative_to(ROOT)}; {len(unavailable)} listings no longer exist."
     )
+    with_ids = sum(1 for record in results if record.get("topicIds"))
+    print(f"Topic ids found for {with_ids} of {len(results)} variants.")
+    for keys in sorted(TOPIC_KEY_SAMPLES)[:5]:
+        print(f"::notice title=KV topic fields without id::{', '.join(keys)}", file=sys.stderr)
     # Birkaç geçici hata yayını durdurmasın: eski kayıtlar korunur, sayfada uyarı gösterilir.
     # Hatalar çoksa (kaynak değişmiş olabilir) iş başarısız olur ki biri baksın.
     allowed = max(10, len(entries) // 20)

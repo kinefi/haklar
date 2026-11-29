@@ -191,6 +191,83 @@
           "url": "https://www.salesianer.at/files/Inhalte/AT/PDFs/SALESIANER-Nachhaltigkeitsbericht-2019-DE.pdf"
         }
       ]
+    },
+    {
+      "id": "billa-rewe",
+      "groupId": "handelsangestellte",
+      "name": "BILLA (REWE Group)",
+      "agreement": "Kollektivvertrag für Handelsangestellte",
+      "notes": {
+        "tr": "BILLA ilanında giriş maaşı 'KV'ye göre en az 2.535 € (38,5 saat)' yazıyor; bu tutar Handel tablosunda E grubu 1. kademeye denk geliyor. Sana uygulanan KV'yi Dienstzettel'den doğrula.",
+        "hr": "Oglas BILLA navodi početnu plaću 'prema KV-u najmanje 2.535 € (38,5 sati)', što odgovara skupini E, stupnju 1 tablice za trgovinu. Provjerite u Dienstzettelu koji se ugovor primjenjuje na vas.",
+        "sr": "Oglas BILLA navodi početnu platu 'prema KV-u najmanje 2.535 € (38,5 sati)', što odgovara grupi E, stepenu 1 tabele za trgovinu. Proverite u Dienstzettelu koji se ugovor primenjuje na vas.",
+        "bs": "Oglas BILLA navodi početnu plaću 'prema KV-u najmanje 2.535 € (38,5 sati)', što odgovara skupini E, stupnju 1 tablice za trgovinu. Provjerite u Dienstzettelu koji se ugovor primjenjuje na vas.",
+        "ro": "Anunțul BILLA indică salariul de început „conform KV cel puțin 2.535 € (38,5 ore)”, adică grupa E, treapta 1 din tabelul comerțului. Verificați în Dienstzettel ce contract vi se aplică.",
+        "hu": "A BILLA hirdetése szerint a kezdő fizetés „a KV szerint legalább 2535 € (38,5 óra)”, ami a kereskedelmi tábla E csoport 1. fokozatának felel meg. Ellenőrizze a Dienstzettelben, melyik vonatkozik Önre.",
+        "sl": "Oglas BILLA navaja začetno plačo »po KV najmanj 2.535 € (38,5 ure)«, kar ustreza skupini E, stopnji 1 tabele za trgovino. V Dienstzettlu preverite, katera pogodba velja za vas.",
+        "de": "Ein BILLA-Inserat nennt ein Einstiegsgehalt „laut Kollektivvertrag mindestens 2.535 € (38,5 Stunden)“ – das entspricht Beschäftigungsgruppe E, Stufe 1 der Handelstabelle. Prüfen Sie im Dienstzettel, welcher KV für Sie gilt.",
+        "en": "A BILLA job ad gives a starting salary 'according to the collective agreement of at least EUR 2,535 (38.5 hours)', which matches group E, step 1 of the retail table. Check your Dienstzettel to confirm which agreement applies to you."
+      },
+      "sources": [
+        {
+          "label": "karriere.at: BILLA Stelleninserat (Einstiegsgehalt laut KV)",
+          "url": "https://www.karriere.at/jobs/7801964"
+        },
+        {
+          "label": "WKO: Gehaltstafeln Angestellte Handel ab 1.1.2026",
+          "url": "https://www.wko.at/kollektivvertrag/gehaltstafeln-angestellte-handel-2026"
+        }
+      ]
+    },
+    {
+      "id": "spar",
+      "groupId": "handelsangestellte",
+      "name": "SPAR / INTERSPAR / Maximarkt",
+      "agreement": "Kollektivvertrag für Handelsangestellte",
+      "notes": {
+        "tr": "SPAR ilanları 'ayda 2.251 €'dan başlayan' maaş gösteriyor; bu, Handel tablosunda C grubu 1. kademe tutarı. Ilan KV adını açıkça yazmıyor; sana uygulanan KV'yi Dienstzettel'den doğrula.",
+        "hr": "Oglasi SPAR-a navode plaću 'od 2.251 € mjesečno', što je iznos skupine C, stupnja 1 tablice za trgovinu. Oglas ne navodi izričito naziv KV-a; provjerite u Dienstzettelu.",
+        "sr": "Oglasi SPAR-a navode platu 'od 2.251 € mesečno', što je iznos grupe C, stepena 1 tabele za trgovinu. Oglas ne navodi izričito naziv KV-a; proverite u Dienstzettelu.",
+        "bs": "Oglasi SPAR-a navode plaću 'od 2.251 € mjesečno', što je iznos skupine C, stupnja 1 tablice za trgovinu. Oglas ne navodi izričito naziv KV-a; provjerite u Dienstzettelu.",
+        "ro": "Anunțurile SPAR indică un salariu „de la 2.251 € pe lună”, suma grupei C, treapta 1 din tabelul comerțului. Anunțul nu numește explicit KV-ul; verificați în Dienstzettel.",
+        "hu": "A SPAR hirdetései „havi 2251 €-tól” induló fizetést adnak meg, ami a kereskedelmi tábla C csoport 1. fokozata. A hirdetés nem nevezi meg kifejezetten a KV-t; ellenőrizze a Dienstzettelben.",
+        "sl": "Oglasi SPAR navajajo plačo »od 2.251 € mesečno«, kar je znesek skupine C, stopnje 1 tabele za trgovino. Oglas KV ne navaja izrecno; preverite v Dienstzettlu.",
+        "de": "SPAR-Inserate nennen ein Gehalt „ab 2.251 € monatlich“ – der Betrag von Beschäftigungsgruppe C, Stufe 1 der Handelstabelle. Der KV wird im Inserat nicht ausdrücklich genannt; prüfen Sie den Dienstzettel.",
+        "en": "SPAR job ads give a salary 'from EUR 2,251 a month', the amount for group C, step 1 of the retail table. The ad does not name the agreement explicitly; check your Dienstzettel."
+      },
+      "sources": [
+        {
+          "label": "karriere.at: SPAR Stelleninserat",
+          "url": "https://www.karriere.at/jobs/7901494"
+        },
+        {
+          "label": "WKO: Gehaltstabelle Angestellte Handel 2026",
+          "url": "https://www.wko.at/sbg/kollektivvertrag/gehaltstabelle-angestellte-handel-2026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "oesterreichische-post",
+      "groupId": "oesterreichische-post-ag-oepag-tochterunternehmen",
+      "name": "Österreichische Post AG",
+      "agreement": "Kollektivvertrag Österreichische Post AG und Tochterunternehmen",
+      "notes": {
+        "tr": "Post'un kendi şirket sözleşmesi var (sendika: GPF). Dağıtıcı ilanlarında 'masraflar dahil ortalama 2.400 € brüt' yazıyor. Eski memur statüsündeki çalışanlar için başka kurallar geçerli olabilir; Dienstzettel'den doğrula.",
+        "hr": "Pošta ima vlastiti ugovor za poduzeće (sindikat GPF). Oglasi za dostavljače navode 'prosječno 2.400 € bruto uključujući putne troškove'. Za bivše državne službenike mogu vrijediti druga pravila; provjerite u Dienstzettelu.",
+        "sr": "Pošta ima sopstveni ugovor za preduzeće (sindikat GPF). Oglasi za dostavljače navode 'prosečno 2.400 € bruto uključujući putne troškove'. Za bivše državne službenike mogu važiti druga pravila; proverite u Dienstzettelu.",
+        "bs": "Pošta ima vlastiti ugovor za poduzeće (sindikat GPF). Oglasi za dostavljače navode 'prosječno 2.400 € bruto uključujući putne troškove'. Za bivše državne službenike mogu vrijediti druga pravila; provjerite u Dienstzettelu.",
+        "ro": "Poșta are propriul contract de companie (sindicat GPF). Anunțurile pentru curieri indică „în medie 2.400 € brut inclusiv diurne”. Pentru foștii funcționari pot exista alte reguli; verificați în Dienstzettel.",
+        "hu": "A Postának saját vállalati KV-ja van (szakszervezet: GPF). A kézbesítői hirdetések „átlagosan bruttó 2400 € útiköltséggel” összeget adnak meg. Volt köztisztviselőkre más szabályok vonatkozhatnak; ellenőrizze a Dienstzettelben.",
+        "sl": "Pošta ima lastno podjetniško KV (sindikat GPF). Oglasi za dostavljavce navajajo »povprečno 2.400 € bruto vključno s potnimi stroški«. Za nekdanje uradnike lahko veljajo druga pravila; preverite v Dienstzettlu.",
+        "de": "Die Post hat einen eigenen Unternehmens-KV (Gewerkschaft GPF). Zusteller-Inserate nennen „durchschnittlich 2.400 € brutto inkl. Reisespesen“. Für ehemals beamtete Beschäftigte können andere Regeln gelten; prüfen Sie den Dienstzettel.",
+        "en": "The Post has its own company agreement (union: GPF). Delivery job ads state 'on average EUR 2,400 gross including travel expenses'. Former civil servants may be under different rules; check your Dienstzettel."
+      },
+      "sources": [
+        {
+          "label": "jobs.at: Österreichische Post AG, Zusteller*in",
+          "url": "https://www.jobs.at/i/7900997"
+        }
+      ]
     }
   ]
 }

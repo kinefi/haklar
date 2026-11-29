@@ -1,0 +1,43 @@
+name: Önemli rakamlar için sözleşme öner / Suggest an agreement for key figures
+description: Bir toplu sözleşmeye (KV) asgari ücret, zam ve diğer önemli rakamların eklenmesini önerin.
+title: "Önemli rakamlar: "
+labels: ["kv-facts"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sözleşmenin adını ve mümkünse resmi bir kaynak (WKO, sendika, kollektivvertrag.at) yazmanız yeterli; rakamları biz kaynaktan kontrol edip ekleriz.
+        It is enough to give the agreement name and, if possible, an official source; we check and add the figures.
+  - type: input
+    id: agreement
+    attributes:
+      label: Sözleşme / Agreement
+      description: "ör. Kollektivvertrag Nahrungs- und Genussmittelindustrie"
+    validations:
+      required: true
+  - type: dropdown
+    id: employment
+    attributes:
+      label: Çalışan grubu / Employee group
+      options:
+        - İşçi (Arbeiter)
+        - Büro çalışanı (Angestellte)
+        - İkisi de / Both
+        - Bilmiyorum / Not sure
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Kaynak bağlantısı / Source link
+      description: "ör. https://www.wko.at/kollektivvertrag/lohnordnung-...-2026"
+  - type: input
+    id: employer
+    attributes:
+      label: Örnek işveren (isteğe bağlı) / Example employer (optional)
+      description: "Bu sözleşmeyi uygulayan bir şirket ve kaynağı (şirket örneği olarak eklenebilir)"
+  - type: textarea
+    id: details
+    attributes:
+      label: Rakamlar veya not (isteğe bağlı) / Figures or note (optional)
+      description: "Biliyorsanız ücret grubu, tutar, geçerlilik tarihi"

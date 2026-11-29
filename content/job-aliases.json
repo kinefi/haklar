@@ -368,7 +368,12 @@
         "Kassierer",
         "Kassiererin",
         "Einzelhandel",
-        "Supermarkt"
+        "Supermarkt",
+        "BILLA",
+        "Billa",
+        "SPAR",
+        "Interspar",
+        "Maximarkt"
       ],
       "tr": [
         "kasiyer",
@@ -1226,6 +1231,120 @@
       "en": [
         "dry cleaner",
         "dry cleaning"
+      ]
+    },
+    "karitative-einrichtungen-kathol-kirche-caritas": {
+      "de": [
+        "Caritas"
+      ],
+      "tr": [
+        "Caritas"
+      ],
+      "sh": [
+        "Caritas"
+      ],
+      "ro": [
+        "Caritas"
+      ],
+      "hu": [
+        "Caritas"
+      ],
+      "sl": [
+        "Karitas",
+        "Caritas"
+      ],
+      "en": [
+        "Caritas"
+      ]
+    },
+    "diakonie-oesterreich": {
+      "de": [
+        "Diakonie"
+      ],
+      "tr": [
+        "Diakonie"
+      ],
+      "sh": [
+        "Diakonie"
+      ],
+      "ro": [
+        "Diakonie"
+      ],
+      "hu": [
+        "Diakonie"
+      ],
+      "sl": [
+        "Diakonie"
+      ],
+      "en": [
+        "Diakonie"
+      ]
+    },
+    "ordensspitaeler-oesterreich": {
+      "de": [
+        "Ordensspital",
+        "Ordensspitäler",
+        "Ordenskrankenhaus",
+        "Barmherzige Brüder",
+        "Barmherzige Schwestern",
+        "Elisabethinen",
+        "Göttlicher Heiland",
+        "Hartmannspital",
+        "Herz-Jesu-Krankenhaus"
+      ],
+      "tr": [
+        "Ordensspital",
+        "Barmherzige Brüder"
+      ],
+      "sh": [
+        "Ordensspital",
+        "Barmherzige Brüder"
+      ],
+      "ro": [
+        "Ordensspital",
+        "Barmherzige Brüder"
+      ],
+      "hu": [
+        "Ordensspital",
+        "Barmherzige Brüder"
+      ],
+      "sl": [
+        "Ordensspital",
+        "Barmherzige Brüder"
+      ],
+      "en": [
+        "Ordensspital",
+        "Barmherzige Brüder"
+      ]
+    },
+    "metallbereich-konsolidiert": {
+      "de": [
+        "Metallindustrie Angestellte",
+        "Angestellte Metallindustrie",
+        "Angestellte in der Metallindustrie",
+        "Metaller Angestellte",
+        "Fahrzeugindustrie Angestellte"
+      ],
+      "tr": [
+        "metal sanayi memur",
+        "metal sanayi büro çalışanı"
+      ],
+      "sh": [
+        "metalska industrija službenik",
+        "službenica u metalskoj industriji"
+      ],
+      "ro": [
+        "funcționar industria metalurgică"
+      ],
+      "hu": [
+        "fémipari alkalmazott"
+      ],
+      "sl": [
+        "uslužbenec v kovinski industriji"
+      ],
+      "en": [
+        "metal industry salaried employee",
+        "metal industry office worker"
       ]
     }
   }

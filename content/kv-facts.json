@@ -1,5 +1,5 @@
 {
-  "_comment": "Seçili toplu sözleşmeler için kaynaklı önemli rakamlar (pilot). Her bilgi bir kaynak URL'si taşır. reviewed=false olan kayıtlar sayfada 'henüz gönüllü kontrolünden geçmedi' notuyla gösterilir; bir gönüllü kaynağı kontrol edince reviewed=true ve reviewedAt yazılır. Sözleşme metni kopyalanmaz: yalnızca rakamlar ve kendi cümlelerimiz. Tutarlar brüt ve tam zamanlı asgari tutarlardır.",
+  "_comment": "Seçili toplu sözleşmeler için kaynaklı önemli rakamlar (pilot). Her bilgi bir kaynak URL'si taşır. reviewed=false olan kayıtlar sayfada 'henüz gönüllü kontrolünden geçmedi' notuyla gösterilir; bir gönüllü kaynağı kontrol edince reviewed=true ve reviewedAt yazılır. Sözleşme metni kopyalanmaz: yalnızca rakamlar ve kendi cümlelerimiz. Tutarlar brüt ve tam zamanlı asgari tutarlardır. İsteğe bağlı 'watch': WKO sektör sayfası adresleri; scripts/check-kv-updates.mjs orada daha yeni 'gültig ab' tarihli ücret tablosu görürse issue açar.",
   "version": 1,
   "agreements": [
     {
@@ -1048,6 +1048,9 @@
       ],
       "checkedAt": "2026-11-29",
       "reviewed": false,
+      "watch": [
+        "https://www.wko.at/oe/kollektivvertraege/friseure"
+      ],
       "facts": [
         {
           "id": "min_pay_lowest",
@@ -1090,6 +1093,9 @@
       ],
       "checkedAt": "2026-11-29",
       "reviewed": false,
+      "watch": [
+        "https://www.wko.at/oe/kollektivvertraege/industrielle-waeschereien-chemischputzereien-faerbereien"
+      ],
       "facts": [
         {
           "id": "min_pay_lowest",
@@ -1135,6 +1141,236 @@
           "source": {
             "url": "https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2026",
             "label": "WKO · Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien ab 1.7.2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "karitative-einrichtungen-kathol-kirche-caritas",
+      "employmentTypes": [
+        "arb",
+        "ang"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2131.5,
+          "unit": "eur_month",
+          "group": "Verwendungsgruppe IX (Hilfskräfte), Stufe 1",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "Vollzeit 37 Stunden pro Woche; ohne VkA-Zulage.",
+            "en": "Full time is 37 hours a week; excluding the VkA allowance."
+          },
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Karitative-Arbeitgeber-2026.pdf",
+            "label": "vida · KV karitative Arbeitgeber*innen (Caritas), Fassung 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 2403.2,
+          "unit": "eur_month",
+          "group": "Verwendungsgruppe VII (Heimhelfer*innen), Stufe 1",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "Pflegeassistenz (VG V): 2.635,40 €; Fachsozialbetreuung/Pflegefachassistenz (VG Va): 2.767,60 €.",
+            "en": "Care assistants (VG V): EUR 2,635.40; social care specialists / nursing associates (VG Va): EUR 2,767.60."
+          },
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Karitative-Arbeitgeber-2026.pdf",
+            "label": "vida · KV karitative Arbeitgeber*innen (Caritas), Fassung 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 2.6,
+          "unit": "percent",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "KV-Gehälter, Zulagen und Zuschläge; ab 1.1.2027 mindestens +2,3 % (inflationsabhängig).",
+            "en": "Agreement salaries and allowances; from 1 Jan 2027 at least +2.3% depending on inflation."
+          },
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Karitative-Arbeitgeber-2026.pdf",
+            "label": "vida · KV karitative Arbeitgeber*innen (Caritas), Fassung 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "weekly_hours",
+          "amount": 37,
+          "unit": "hours_week",
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Karitative-Arbeitgeber-2026.pdf",
+            "label": "vida · KV karitative Arbeitgeber*innen (Caritas), Fassung 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "claim_deadline",
+          "amount": 12,
+          "unit": "months",
+          "note": {
+            "de": "Ansprüche innerhalb von zwölf Monaten nach Fälligkeit geltend machen.",
+            "en": "Claims must be made within twelve months of falling due."
+          },
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Karitative-Arbeitgeber-2026.pdf",
+            "label": "vida · KV karitative Arbeitgeber*innen (Caritas), Fassung 1.1.2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "diakonie-oesterreich",
+      "employmentTypes": [
+        "arb",
+        "ang"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_typical",
+          "amount": 2266.0,
+          "unit": "eur_month",
+          "group": "Beschäftigungsgruppe 3 (Heimhilfe), Stufe 1",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "Plus 20 € monatliche Aufzahlung; Pflegeassistenz (BG 5): 2.403,80 € plus 40,86 €. Werte aus der PDF-Tabelle gelesen, bitte prüfen. Vollzeit 37 Stunden.",
+            "en": "Plus a EUR 20 monthly top-up; care assistants (BG 5): EUR 2,403.80 plus EUR 40.86. Values read from the PDF table, please verify. Full time is 37 hours."
+          },
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Diakonie-2026.pdf",
+            "label": "vida · KV Diakonie Österreich 2026"
+          },
+          "confidence": "medium"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 2.6,
+          "unit": "percent",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "KV-Gehälter +2,6 %, IST-Gehälter +2,4 %.",
+            "en": "Agreement salaries +2.6%, actual salaries +2.4%."
+          },
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Diakonie-2026.pdf",
+            "label": "vida · KV Diakonie Österreich 2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "weekly_hours",
+          "amount": 37,
+          "unit": "hours_week",
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Diakonie-2026.pdf",
+            "label": "vida · KV Diakonie Österreich 2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "claim_deadline",
+          "amount": 8,
+          "unit": "months",
+          "note": {
+            "de": "Ansprüche binnen acht Monaten nach Fälligkeit geltend machen.",
+            "en": "Claims must be made within eight months of falling due."
+          },
+          "source": {
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/soziale-dienste/2026/KV-Soziale-Dienste-Diakonie-2026.pdf",
+            "label": "vida · KV Diakonie Österreich 2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "metallbereich-konsolidiert",
+      "employmentTypes": [
+        "ang"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2622.74,
+          "unit": "eur_month",
+          "group": "Beschäftigungsgruppe A/B, Grundstufe",
+          "validFrom": "2026-11-01",
+          "note": {
+            "de": "Gemeinsame Tabelle der metalltechnischen Industrie, Gießerei-, Fahrzeug- und NE-Metallindustrie.",
+            "en": "Shared table for the metal technology, foundry, vehicle and non-ferrous metal industries."
+          },
+          "source": {
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/metall,-bergbau-stahl/metallindustrie/2026/GPA_METALL_MGO_2026.pdf",
+            "label": "GPA · Mindestgehaltstabelle Metallindustrie ab 1.11.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 3009.8,
+          "unit": "eur_month",
+          "group": "Beschäftigungsgruppe D, Grundstufe",
+          "validFrom": "2026-11-01",
+          "note": {
+            "de": "Beschäftigungsgruppe C: 2.755,26 €.",
+            "en": "Group C: EUR 2,755.26."
+          },
+          "source": {
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/metall,-bergbau-stahl/metallindustrie/2026/GPA_METALL_MGO_2026.pdf",
+            "label": "GPA · Mindestgehaltstabelle Metallindustrie ab 1.11.2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "nahrungs-genussmittelindustrie",
+      "employmentTypes": [
+        "ang"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2214.94,
+          "unit": "eur_month",
+          "validFrom": "2025-11-01",
+          "note": {
+            "de": "Niedrigstes Mindestgehalt laut Sekundärquelle. Der Abschluss für 1.11.2026 stand Ende November 2026 noch aus.",
+            "en": "Lowest minimum salary per a secondary source. The round due on 1 Nov 2026 was still open at the end of November 2026."
+          },
+          "source": {
+            "url": "https://www.finanz.at/gehalt/kv-verhandlungen/",
+            "label": "finanz.at · KV-Abschlüsse (Nahrungs- und Genussmittelindustrie, Angestellte)"
+          },
+          "confidence": "medium"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 2.55,
+          "unit": "percent",
+          "validFrom": "2025-11-01",
+          "note": {
+            "de": "Mindest- und IST-Gehälter +2,55 % (IST max. 150 €), rückwirkend; Einigung am 16.1.2026.",
+            "en": "Minimum and actual salaries +2.55% (actual capped at EUR 150), retroactive; agreed on 16 Jan 2026."
+          },
+          "source": {
+            "url": "https://www.gpa.at/kollektivvertrag/industrie/nug-industrie/2026/kv-2026-nahrungs--und-genussmittelindustrie--einigung-in-4--verh",
+            "label": "GPA · KV 2026 Nahrungs- und Genussmittelindustrie"
           },
           "confidence": "high"
         }

@@ -20,7 +20,7 @@ Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, H
 - Dil içeriklerinin ve ortak kart simgelerinin `content/` altındaki JSON dosyalarında saklanması
 - Diller arası kavram sözlüğü (62 kavram): "annelik" aratınca Mutterschutz, Wochengeld ve Karenz bulunur; Almanca karşılıklar arama kutusunun altında ipucu olarak gösterilir
 - KV konu başlıkları kavramlara bağlanır ve 9 dilde gösterilir (Almanca asıl başlık ipucu olarak); hak düşürücü süresi olan sözleşmelerde uyarı
-- En yaygın 16 sözleşmede kaynaklı "önemli rakamlar" (asgari ücret, son zam, fazla mesai zammı, hak düşürücü süre, ücretli mazeret izni…); ana sayfa arama sonuçlarında kısa önizleme; eskiyen rakamlar için uyarı
+- 21 yaygın sözleşmede kaynaklı "önemli rakamlar" (asgari ücret, son zam, fazla mesai zammı, hak düşürücü süre, ücretli mazeret izni…); ana sayfa arama sonuçlarında kısa önizleme; eskiyen rakamlar için uyarı
 - Sözleşme kutularında sorumlu sendika (bağlantılı) ve sayfa altında uygulama sürümü ile veri güncelleme tarihi
 - Aradığını bulamayan kullanıcı için "bize bildirin" bağlantısı (sorguyla önceden doldurulmuş GitHub issue, `search-gap` etiketi)
 - Çevrimdışı kullanım: bir kez açılan site internet olmadan da çalışır ve telefona uygulama gibi eklenebilir (`sw.js`, `manifest.webmanifest`)
@@ -100,6 +100,12 @@ Bir gönüllü rakamları kaynakla karşılaştırınca `checkedAt`'i günceller
 ## Meslek adları
 
 `content/job-aliases.json` meslek adlarını (7 dil anahtarı: de, tr, sh, ro, hu, sl, en) sözleşme gruplarına (`groupId`) bağlar. Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme en üste çıkar. Yalnızca o sektöre özgü kelimeler ekleyin; testler (`tests/search.test.mjs`) her `groupId`'nin katalogda var olduğunu ve örnek sorguları denetler.
+
+## Yeni ücret tablosu uyarısı ve rakam önerileri
+
+`.github/workflows/kv-updates.yaml` her pazartesi `node scripts/check-kv-updates.mjs` çalıştırır. `content/kv-facts.json`'daki her sözleşme için WKO'da bir sonraki yılın sayfası (…-2026 → …-2027) ya da kaydın isteğe bağlı `watch` listesindeki WKO sektör sayfasında daha yeni bir "gültig ab" tarihi varsa `kv-update` etiketli bir issue açar. Rakamlar otomatik değişmez; bir gönüllü kaynağa bakıp günceller.
+
+Yeni bir sözleşme için rakam önermek: Issues → New issue → "Önemli rakamlar için sözleşme öner" formu.
 
 ## "Bulamadım" bildirimleri
 

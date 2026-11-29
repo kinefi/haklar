@@ -1,0 +1,41 @@
+name: Check for new KV wage tables
+
+# Her pazartesi: content/kv-facts.json'daki sözleşmeler için WKO'da daha yeni bir ücret tablosu var mı?
+# Varsa "kv-update" etiketli bir issue açar (aynı başlıkta issue varsa yenisini açmaz). Rakamları değiştirmez.
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Look for newer wage tables
+        run: node scripts/check-kv-updates.mjs --json updates.json
+
+      - name: Open issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create kv-update --color FBCA04 --description "Yeni KV ücret tablosu" 2>/dev/null || true
+          count=$(jq length updates.json)
+          for i in $(seq 0 $((count - 1))); do
+            title=$(jq -r ".[$i].title" updates.json)
+            if gh issue list --label kv-update --state all --search "\"$title\" in:title" --json title --jq '.[].title' | grep -Fxq "$title"; then
+              echo "exists: $title"
+              continue
+            fi
+            jq -r ".[$i].body" updates.json > body.md
+            gh issue create --label kv-update --title "$title" --body-file body.md
+          done

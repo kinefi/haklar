@@ -198,7 +198,10 @@ test("meslek adıyla arama doğru sözleşmeyi öne çıkarır (job-aliases.json
     "çamaşırhane işçisi maaş": "ind-waeschereien-chemischputzereien-u-faerbereien",
     "Salesianer Lohn": "ind-waeschereien-chemischputzereien-u-faerbereien",
     "radnica u praonici": "ind-waeschereien-chemischputzereien-u-faerbereien",
-    "kuru temizleme": "textilreiniger-waescher-faerber"
+    "kuru temizleme": "textilreiniger-waescher-faerber",
+    "Diakonie plata": "diakonie-oesterreich",
+    "Barmherzige Brüder Graz": "ordensspitaeler-oesterreich",
+    "Metallindustrie Angestellte Gehalt": "metallbereich-konsolidiert"
   };
   for (const [query, expected] of Object.entries(cases)) {
     const top = rank({ chunks: [] }, query, { semantic, agreements, aliases, topK: 3 })[0];

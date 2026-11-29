@@ -77,11 +77,24 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
+      # Yalnızca sitenin dosyaları yayınlanır (scripts/, tests/, docs/ ve .github/ yayına girmez).
+      # Önceden depo kökü (".") yükleniyordu; artifact gereksiz büyüyordu.
+      - name: Stage site files
+        run: |
+          rm -rf _site && mkdir _site
+          cp -r index.html collective-agreements.html manifest.webmanifest sw.js assets content icons _site/
+          cp -r topics guides sitemap.xml robots.txt _site/
+          [ -f favicon.ico ] && cp favicon.ico _site/ || true
+          echo "Site: $(find _site -type f | wc -l) files, $(du -sh _site | cut -f1)"
+
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        id: upload
+        uses: actions/upload-pages-artifact@v4
         with:
-          path: "."
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages

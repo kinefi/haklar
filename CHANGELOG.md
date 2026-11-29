@@ -3,7 +3,23 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
-## [1.9.1] - 2026-11-29
+## [1.10.0] - 2026-11-29
+
+### Added
+- **Yeni ücret tablosu uyarısı** (`scripts/check-kv-updates.mjs`, `.github/workflows/kv-updates.yaml`, her pazartesi): önemli rakamları olan her sözleşme için WKO'da bir sonraki yılın ücret sayfası ya da (isteğe bağlı `watch` adresinde) daha yeni "gültig ab" tarihli tablo varsa `kv-update` etiketli issue açar. Rakamları değiştirmez.
+- **Rakam ekleme formu** (`.github/ISSUE_TEMPLATE/kv-facts-request.yml`): sözleşme adı ve kaynak bağlantısıyla önemli rakam önerisi.
+- **Önemli rakamlar 17 → 21 sözleşme:** Caritas (karitative Arbeitgeber*innen), Diakonie (orta güven: tablo PDF'ten okundu), metal sanayi memurları (1.11.2026 tablosu), Nahrungs- und Genussmittelindustrie memurları (2026 turu henüz yok).
+- **Şirket örnekleri:** BILLA (REWE), SPAR/INTERSPAR/Maximarkt → Handelsangestellte; Österreichische Post → Post KV. Kaynak: şirketlerin iş ilanları.
+- Meslek/işveren adları: Caritas, Diakonie, Ordensspitäler (Barmherzige Brüder, Elisabethinen…), BILLA, SPAR, metal sanayi memurları.
+
+### Changed
+- **Yayın:** artık yalnızca site dosyaları `_site` klasöründe toplanıp yükleniyor (önceden depo kökü); `upload-pages-artifact` v4.
+- KV kataloğu betiği, bölüm kimliği bulunamazsa konu nesnelerinin alanlarını iş günlüğüne yazar (bölüm derin bağlantıları için).
+
+### Notes
+- Ordensspitäler Österreich ücret tablosuna (1.3.2026) açık bir kaynaktan ulaşılamadı; yalnızca arama terimleri eklendi.
+
+ - 2026-11-29
 
 ### Added
 - **17. sözleşme: industrielle Wäschereien, Chemischputzereien und Färbereien** (işçiler, Vorarlberg hariç): 1.7.2026 ücretleri (Grup V 11,42 €/s, Grup III 11,75 €/s; 11,55 € altındakiler 31.12.2026'ya kadar yükseltilecek), zam %2,5.
