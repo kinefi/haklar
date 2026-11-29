@@ -40,7 +40,9 @@
   const jsonCache = new Map();
   function loadJson(path) {
     if (!jsonCache.has(path)) {
-      const request = fetch(new URL(path, document.baseURI))
+      // "no-cache": tarayıcı kopyası her seferinde sunucuya sorulur (değişmediyse kısa 304 yanıtı).
+      // GitHub Pages 10 dakikalık önbellek süresi gönderir; bu olmadan yeni yayın bir süre eski görünür.
+      const request = fetch(new URL(path, document.baseURI), { cache: "no-cache" })
         .then((response) => {
           if (!response.ok) throw new Error(`Could not load ${path}`);
           return response.json();

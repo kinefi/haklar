@@ -3,6 +3,11 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
+## [1.11.1] - 2026-11-29
+
+### Fixed
+- Yeni yayından sonra sayfa bir süre eski sürümü ve eski verileri gösteriyordu: GitHub Pages dosyaları 10 dakika önbellekte tutturuyor. JSON verileri artık her açılışta sunucuya sorularak alınıyor (değişmediyse kısa 304 yanıtı); çevrimdışı kullanım aynı.
+
 ## [1.11.0] - 2026-11-29
 
 ### Changed
