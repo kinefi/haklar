@@ -125,6 +125,8 @@ function makeAgreementCard(agreement, ui, locale, reasons = []) {
   applicabilityText.className = "agreement-applicability";
   applicabilityText.textContent = applicability.join(" · ");
 
+  const unions = window.haklar.renderUnions(agreement.unions, shared[currentLanguage].unionLabel);
+
   const contents = [];
   if (!agreement.sourceOnly) {
     const topicHeading = document.createElement("p");
@@ -204,6 +206,7 @@ function makeAgreementCard(agreement, ui, locale, reasons = []) {
   }
   if (date.textContent) card.append(date);
   if (applicabilityText.textContent) card.append(applicabilityText);
+  if (unions) card.append(unions);
   card.append(...contents, openLink);
   return card;
 }
@@ -314,6 +317,7 @@ function renderAgreements() {
       ...agreement.topics.flatMap((topic) => window.haklarSemantic.topicLabels(topic, currentLanguage)),
       ...agreement.employmentTypes,
       ...agreement.regions.map((region) => regionNames[region] || region),
+      ...window.haklar.unionNames(agreement.unions),
       ...(agreement.companyExamples || []).flatMap((example) => [
         example.name,
         example.notes?.[currentLanguage] || ""
@@ -402,8 +406,9 @@ async function init() {
       loadJson("content/shared-ui.json")
     ]);
     const aliasData = await loadJson("content/job-aliases.json").catch(() => null);
-    for (const [groupId, byLanguage] of Object.entries(aliasData?.groups || {})) {
-      jobAliases.set(groupId, Object.values(byLanguage).flat().map((phrase) => ` ${window.haklar.words(phrase)} `));
+    for (const [groupId, { alsoGroups = [], ...byLanguage }] of Object.entries(aliasData?.groups || {})) {
+      const phrases = Object.values(byLanguage).flat().map((phrase) => ` ${window.haklar.words(phrase)} `);
+      for (const target of [groupId, ...alsoGroups]) jobAliases.set(target, [...(jobAliases.get(target) || []), ...phrases]);
     }
   } catch (error) {
     catalogError.textContent = "Katalog verileri yüklenemedi. Sayfayı yenileyin.";

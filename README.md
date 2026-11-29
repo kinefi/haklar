@@ -20,7 +20,8 @@ Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, H
 - Dil içeriklerinin ve ortak kart simgelerinin `content/` altındaki JSON dosyalarında saklanması
 - Diller arası kavram sözlüğü (62 kavram): "annelik" aratınca Mutterschutz, Wochengeld ve Karenz bulunur; Almanca karşılıklar arama kutusunun altında ipucu olarak gösterilir
 - KV konu başlıkları kavramlara bağlanır ve 9 dilde gösterilir (Almanca asıl başlık ipucu olarak); hak düşürücü süresi olan sözleşmelerde uyarı
-- Seçili sözleşmelerde kaynaklı "önemli rakamlar" (asgari ücret, son zam, fazla mesai zammı, hak düşürücü süre, ücretli mazeret izni…); ana sayfa arama sonuçlarında kısa önizleme; eskiyen rakamlar için uyarı
+- En yaygın 16 sözleşmede kaynaklı "önemli rakamlar" (asgari ücret, son zam, fazla mesai zammı, hak düşürücü süre, ücretli mazeret izni…); ana sayfa arama sonuçlarında kısa önizleme; eskiyen rakamlar için uyarı
+- Sözleşme kutularında sorumlu sendika (bağlantılı) ve sayfa altında uygulama sürümü ile veri güncelleme tarihi
 - Aradığını bulamayan kullanıcı için "bize bildirin" bağlantısı (sorguyla önceden doldurulmuş GitHub issue, `search-gap` etiketi)
 - Çevrimdışı kullanım: bir kez açılan site internet olmadan da çalışır ve telefona uygulama gibi eklenebilir (`sw.js`, `manifest.webmanifest`)
 - Arama yalnızca seçili dildeki kayıtları döndürür (toplu sözleşmeler kaynağı gereği Almanca olduğundan her dilde görünür)
@@ -99,6 +100,25 @@ Bir gönüllü rakamları kaynakla karşılaştırınca `checkedAt`'i günceller
 ## Meslek adları
 
 `content/job-aliases.json` meslek adlarını (7 dil anahtarı: de, tr, sh, ro, hu, sl, en) sözleşme gruplarına (`groupId`) bağlar. Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme en üste çıkar. Yalnızca o sektöre özgü kelimeler ekleyin; testler (`tests/search.test.mjs`) her `groupId`'nin katalogda var olduğunu ve örnek sorguları denetler.
+
+## "Bulamadım" bildirimleri
+
+Kullanıcılar aradığını bulamayınca `search-gap` issue formu açılır. Her ayın 1'inde `.github/workflows/search-gaps.yaml` açık bildirimleri toplar, `scripts/search-gaps.mjs` ile aramayı bugünkü sözlükle yeniden çalıştırır ve `search-gap-report` etiketli bir rapor issue'su açar. Elle:
+
+```bash
+gh issue list --label search-gap --state open --json number,title,body,url,createdAt > gaps.json
+node scripts/search-gaps.mjs gaps.json
+```
+
+"Hâlâ bulunamıyor" satırları `content/concepts.json` veya `content/job-aliases.json`'a eklenecek terimlerdir. Raporlanan sorgu artık bulunuyorsa issue kapatılabilir.
+
+## Statik konu sayfaları
+
+Uygulama içeriği JavaScript ile yüklediği için arama motorları konuları göremez. Yayın iş akışı `node scripts/build-static-pages.mjs` ile `topics/<dil>/`, `guides/<dil>/`, `sitemap.xml` ve `robots.txt` üretir (`.gitignore`'da; depoya eklenmez). Yerelde denemek için `node scripts/build-static-pages.mjs --out /tmp/static`. Sayfa metinleri `content/static-pages-ui.json` dosyasındadır.
+
+## Sürüm bilgisi
+
+Her sürümde `content/app-info.json` (`version`, `released`) ve `CHANGELOG.md` birlikte güncellenir; test ikisinin aynı olduğunu denetler.
 
 ## Çevrimdışı kullanım
 

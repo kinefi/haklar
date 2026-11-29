@@ -175,3 +175,9 @@ pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
 
+
+# Yayın sırasında scripts/build-static-pages.mjs ile üretilir
+/topics/
+/guides/
+/sitemap.xml
+/robots.txt

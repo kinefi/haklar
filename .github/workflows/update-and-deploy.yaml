@@ -68,6 +68,10 @@ jobs:
             echo "No changes to commit."
           fi
 
+      # Arama motorları için konu/rehber sayfaları + sitemap.xml + robots.txt (depoya eklenmez, .gitignore).
+      - name: Build static topic pages
+        run: node scripts/build-static-pages.mjs
+
       # Yayın aynı işte, güncellenmiş dosyalarla yapılır. (Önceden ayrı iş, güncellemeden önceki commit'i
       # yayınlıyordu; yeni veri ancak bir sonraki çalışmada siteye çıkıyordu.)
       - name: Setup Pages

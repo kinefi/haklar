@@ -1,0 +1,111 @@
+{
+  "_comment": "scripts/build-static-pages.mjs için metinler. {label}, {count} ve {brand} yer tutuculardır.",
+  "tr": {
+    "topicsTitle": "Konulara göre toplu sözleşmeler",
+    "topicsIntro": "Avusturya toplu sözleşmelerinde (Kollektivvertrag) hangi konunun hangi sözleşmede düzenlendiğini bulun.",
+    "topicIntro": "«{label}» konusunu düzenleyen {count} toplu sözleşme. Bölüm adları sözleşmedeki Almanca başlıklardır; bağlantı kollektivvertrag.at'taki ilgili bölümü açar.",
+    "guidesTitle": "Rehber",
+    "openApp": "Uygulamada aç",
+    "searchCatalog": "Sözleşmelerde ara",
+    "allTopics": "Tüm konular",
+    "otherLanguages": "Diğer diller",
+    "sections": "Bölümler",
+    "disclaimer": "Gönüllü bir projedir; yasal tavsiye değildir. Bağlayıcı olan sözleşme metnidir. Sorularınız için Arbeiterkammer (AK) veya sendikanıza başvurun."
+  },
+  "hr": {
+    "topicsTitle": "Kolektivni ugovori po temama",
+    "topicsIntro": "Pronađi u kojem je austrijskom kolektivnom ugovoru (Kollektivvertrag) uređena koja tema.",
+    "topicIntro": "{count} kolektivnih ugovora uređuje temu „{label}”. Nazivi odjeljaka su njemački naslovi iz ugovora; poveznica otvara odjeljak na kollektivvertrag.at.",
+    "guidesTitle": "Vodič",
+    "openApp": "Otvori u aplikaciji",
+    "searchCatalog": "Pretraži ugovore",
+    "allTopics": "Sve teme",
+    "otherLanguages": "Drugi jezici",
+    "sections": "Odjeljci",
+    "disclaimer": "Volonterski projekt; nije pravni savjet. Obvezujući je tekst ugovora. Za pitanja se obrati Radničkoj komori (AK) ili sindikatu."
+  },
+  "sr": {
+    "topicsTitle": "Kolektivni ugovori po temama",
+    "topicsIntro": "Pronađi u kom je austrijskom kolektivnom ugovoru (Kollektivvertrag) uređena koja tema.",
+    "topicIntro": "{count} kolektivnih ugovora uređuje temu „{label}”. Nazivi odeljaka su nemački naslovi iz ugovora; link otvara odeljak na kollektivvertrag.at.",
+    "guidesTitle": "Vodič",
+    "openApp": "Otvori u aplikaciji",
+    "searchCatalog": "Pretraži ugovore",
+    "allTopics": "Sve teme",
+    "otherLanguages": "Drugi jezici",
+    "sections": "Odeljci",
+    "disclaimer": "Volonterski projekat; nije pravni savet. Obavezujući je tekst ugovora. Za pitanja se obrati Radničkoj komori (AK) ili sindikatu."
+  },
+  "bs": {
+    "topicsTitle": "Kolektivni ugovori po temama",
+    "topicsIntro": "Pronađi u kojem je austrijskom kolektivnom ugovoru (Kollektivvertrag) uređena koja tema.",
+    "topicIntro": "{count} kolektivnih ugovora uređuje temu „{label}”. Nazivi odjeljaka su njemački naslovi iz ugovora; link otvara odjeljak na kollektivvertrag.at.",
+    "guidesTitle": "Vodič",
+    "openApp": "Otvori u aplikaciji",
+    "searchCatalog": "Pretraži ugovore",
+    "allTopics": "Sve teme",
+    "otherLanguages": "Drugi jezici",
+    "sections": "Odjeljci",
+    "disclaimer": "Volonterski projekat; nije pravni savjet. Obavezujući je tekst ugovora. Za pitanja se obrati Radničkoj komori (AK) ili sindikatu."
+  },
+  "ro": {
+    "topicsTitle": "Contracte colective pe teme",
+    "topicsIntro": "Află în ce contract colectiv austriac (Kollektivvertrag) este reglementată fiecare temă.",
+    "topicIntro": "{count} contracte colective reglementează tema „{label}”. Numele secțiunilor sunt titlurile germane din contract; linkul deschide secțiunea pe kollektivvertrag.at.",
+    "guidesTitle": "Ghid",
+    "openApp": "Deschide în aplicație",
+    "searchCatalog": "Caută în contracte",
+    "allTopics": "Toate temele",
+    "otherLanguages": "Alte limbi",
+    "sections": "Secțiuni",
+    "disclaimer": "Proiect voluntar; nu este consultanță juridică. Textul contractului este cel obligatoriu. Pentru întrebări, adresează-te Camerei Muncii (AK) sau sindicatului."
+  },
+  "hu": {
+    "topicsTitle": "Kollektív szerződések témák szerint",
+    "topicsIntro": "Nézd meg, melyik osztrák kollektív szerződés (Kollektivvertrag) szabályozza az adott témát.",
+    "topicIntro": "{count} kollektív szerződés szabályozza ezt a témát: „{label}”. A szakaszok neve a szerződés német címe; a link a kollektivvertrag.at megfelelő szakaszát nyitja meg.",
+    "guidesTitle": "Útmutató",
+    "openApp": "Megnyitás az alkalmazásban",
+    "searchCatalog": "Keresés a szerződésekben",
+    "allTopics": "Minden téma",
+    "otherLanguages": "Más nyelvek",
+    "sections": "Szakaszok",
+    "disclaimer": "Önkéntes projekt; nem jogi tanácsadás. A szerződés szövege a kötelező érvényű. Kérdéseiddel fordulj a Munkavállalói Kamarához (AK) vagy a szakszervezethez."
+  },
+  "sl": {
+    "topicsTitle": "Kolektivne pogodbe po temah",
+    "topicsIntro": "Poišči, v kateri avstrijski kolektivni pogodbi (Kollektivvertrag) je urejena posamezna tema.",
+    "topicIntro": "{count} kolektivnih pogodb ureja temo »{label}«. Imena razdelkov so nemški naslovi iz pogodbe; povezava odpre razdelek na kollektivvertrag.at.",
+    "guidesTitle": "Vodnik",
+    "openApp": "Odpri v aplikaciji",
+    "searchCatalog": "Išči po pogodbah",
+    "allTopics": "Vse teme",
+    "otherLanguages": "Drugi jeziki",
+    "sections": "Razdelki",
+    "disclaimer": "Prostovoljni projekt; ni pravni nasvet. Zavezujoče je besedilo pogodbe. Za vprašanja se obrni na Delavsko zbornico (AK) ali sindikat."
+  },
+  "de": {
+    "topicsTitle": "Kollektivverträge nach Themen",
+    "topicsIntro": "Finden Sie, in welchem österreichischen Kollektivvertrag welches Thema geregelt ist.",
+    "topicIntro": "{count} Kollektivverträge regeln das Thema „{label}“. Die Abschnittsnamen sind die Überschriften im Kollektivvertrag; der Link öffnet den Abschnitt auf kollektivvertrag.at.",
+    "guidesTitle": "Ratgeber",
+    "openApp": "In der App öffnen",
+    "searchCatalog": "Kollektivverträge durchsuchen",
+    "allTopics": "Alle Themen",
+    "otherLanguages": "Andere Sprachen",
+    "sections": "Abschnitte",
+    "disclaimer": "Ehrenamtliches Projekt; keine Rechtsberatung. Verbindlich ist der Text des Kollektivvertrags. Bei Fragen wenden Sie sich an die Arbeiterkammer (AK) oder Ihre Gewerkschaft."
+  },
+  "en": {
+    "topicsTitle": "Collective agreements by topic",
+    "topicsIntro": "Find which Austrian collective agreement (Kollektivvertrag) covers which topic.",
+    "topicIntro": "{count} collective agreements cover “{label}”. Section names are the German headings in the agreement; the link opens that section on kollektivvertrag.at.",
+    "guidesTitle": "Guide",
+    "openApp": "Open in the app",
+    "searchCatalog": "Search agreements",
+    "allTopics": "All topics",
+    "otherLanguages": "Other languages",
+    "sections": "Sections",
+    "disclaimer": "Volunteer project; not legal advice. The agreement text is binding. For questions, contact the Chamber of Labour (AK) or your union."
+  }
+}

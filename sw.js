@@ -23,6 +23,7 @@ const PRECACHE = [
   "assets/tax-section.js",
   "assets/app.js",
   "assets/catalog.js",
+  "content/app-info.json",
   "content/bs.json",
   "content/card-icons.json",
   "content/card-meta.json",

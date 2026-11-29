@@ -71,15 +71,18 @@
   /** job-aliases.json -> Map(groupId -> [" normalize edilmiş ifade "]) */
   function prepareAliases(data) {
     const map = new Map();
-    for (const [groupId, byLanguage] of Object.entries(data?.groups || {})) {
-      const phrases = new Set();
+    for (const [groupId, { alsoGroups = [], ...byLanguage }] of Object.entries(data?.groups || {})) {
+      const phrases = [];
       for (const list of Object.values(byLanguage)) {
         for (const phrase of list) {
           const normalized = words(phrase);
-          if (normalized) phrases.add(` ${normalized} `);
+          if (normalized) phrases.push(` ${normalized} `);
         }
       }
-      map.set(groupId, [...phrases]);
+      // alsoGroups: aynı meslek adları başka gruplara da uygulanır (ör. eyalet tarım sözleşmeleri).
+      for (const target of [groupId, ...alsoGroups]) {
+        map.set(target, [...new Set([...(map.get(target) || []), ...phrases])]);
+      }
     }
     return map;
   }
@@ -120,7 +123,8 @@
       meta: {
         groupId: agreement.groupId, popularOrder: agreement.popularOrder,
         topics: agreement.topics || [], topicIds: agreement.topicIds,
-        employmentTypes: agreement.employmentTypes || []
+        employmentTypes: agreement.employmentTypes || [],
+        unions: agreement.unions || []
       },
       score: Number(score.toFixed(2))
     };
@@ -163,14 +167,16 @@
       const key = `${chunk.sourceType}|${chunk.meta?.groupId || chunk.meta?.companyId || chunk.title}`;
       const existing = byKey.get(key);
       if (existing) {
-        for (const type of chunk.meta?.employmentTypes || []) {
-          if (!existing.meta.employmentTypes.includes(type)) existing.meta.employmentTypes.push(type);
+        for (const field of ["employmentTypes", "unions"]) {
+          for (const value of chunk.meta?.[field] || []) {
+            if (!existing.meta[field].includes(value)) existing.meta[field].push(value);
+          }
         }
         continue;
       }
       if (results.length >= topK) continue;
       const { tf, ...rest } = chunk; // eslint-disable-line no-unused-vars
-      const result = { ...rest, meta: { ...rest.meta, employmentTypes: [...(rest.meta?.employmentTypes || [])] }, score: Number(score.toFixed(2)) };
+      const result = { ...rest, meta: { ...rest.meta, employmentTypes: [...(rest.meta?.employmentTypes || [])], unions: [...(rest.meta?.unions || [])] }, score: Number(score.toFixed(2)) };
       byKey.set(key, result);
       results.push(result);
     }

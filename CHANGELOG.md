@@ -3,6 +3,25 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
+## [1.9.0] - 2026-11-29
+
+### Added
+- **Önemli rakamlar 5 → 16 sözleşme** (en yaygın sözleşmeler): temizlik (Denkmal-, Fassaden-, Gebäudereiniger), geçici iş/kiralık işçi (Arbeitskräfteüberlassung, § 10 AÜG notuyla), güvenlik (Bewachungsgewerbe), metal işleri zanaat (Metallgewerbe), ticaret işçileri (Handelsarbeiter), IT, Gewerbe/Handwerk memurları, metal sanayi, elektrik/elektronik sanayi, nakliye-depo (Spedition), kuaförler. Hepsi WKO/sendika kaynaklı, kontrol tarihi 28–29.11.2026.
+- **Sözleşme kutularında sorumlu sendika** (GPA, PRO-GE, vida, GBH, younion, GÖD, GPF; sendika sitesine bağlantılı): katalog kartlarında ve ana sayfa sonuçlarında; sendika adıyla da arama yapılabilir.
+- **Sürüm ve veri tarihi** her sayfanın altında: "Sürüm 1.9.0 (29.11.2026) · Sözleşme verileri güncellendi: …" (`content/app-info.json`).
+- **Meslek adları 10 → 25 sözleşme grubu, ~715 ifade:** kiralık işçi, güvenlik, metal zanaat, kuaför, kozmetik/pedikür/masaj, fırıncı, pastacı, nakliye-depo, Post, tarım (mevsimlik işçi), orman, bahçıvan, boyacı, marangoz, çatıcı. Bir ifade birden çok gruba bağlanabilir (`alsoGroups`), ör. "depo işçisi" hem Spedition hem Handelsarbeiter.
+- **"Bulamadım" bildirimlerinin aylık raporu:** bildirimler artık bir issue formu (`.github/ISSUE_TEMPLATE/search-gap.yml`) ile geliyor; `scripts/search-gaps.mjs` aynı sorguları gruplar, aramayı bugünkü sözlükle yeniden çalıştırır ve "hâlâ bulunamıyor / zayıf / artık bulunuyor" diye ayırır. `search-gaps.yaml` iş akışı her ayın 1'inde raporu issue olarak açar.
+- **Arama motorları için statik sayfalar:** yayın sırasında 9 dilde konu sayfaları (ör. `topics/tr/termination.html` — o konuyu düzenleyen sözleşmeler ve Almanca bölüm başlıkları), rehber kartlarının statik kopyaları (`guides/<dil>/`), `sitemap.xml` ve `robots.txt` üretilir (`scripts/build-static-pages.mjs`, ~500 sayfa; hreflang ve canonical bağlantılı). Depoya eklenmez.
+- Uygulama adresi `?lang=tr` gibi bir dil parametresini kabul eder (statik sayfalardan gelen bağlantılar doğru dilde açılır).
+- Testler 37 → 46.
+
+### Changed
+- Kısa ve başka dillerde yaygın kelimelerle çakışan meslek ifadeleri ("pek", "kombi", "Security") kaldırıldı; en az 3 harf kuralı testle denetleniyor.
+
+### Notes
+- Handelsangestellte 2027 ücret turu henüz sonuçlanmadı (28.11. itibarıyla 4. tur 30.11.'de); rakamlar 2026 tablosunu gösteriyor.
+- Yeni rakamlar ve meslek adları henüz gönüllü kontrolünden geçmedi (`reviewed: false`). Metal sanayi zam oranı tablodan hesaplandı (orta güven).
+
 ## [1.8.0] - 2026-11-28
 
 ### Added

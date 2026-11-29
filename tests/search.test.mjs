@@ -151,9 +151,10 @@ test("reportMissUrl: GitHub issue bağlantısı sorguyu ve etiketi taşır", asy
   const common = require("../assets/common.js");
   const url = new URL(common.reportMissUrl("düğün izni", "catalog", "tr", "Ne arıyordun?"));
   assert.equal(url.origin + url.pathname, "https://github.com/kinefi/haklar/issues/new");
-  assert.equal(url.searchParams.get("labels"), "search-gap");
+  assert.equal(url.searchParams.get("template"), "search-gap.yml");
   assert.match(url.searchParams.get("title"), /düğün izni/);
-  assert.match(url.searchParams.get("body"), /catalog/);
+  assert.equal(url.searchParams.get("query"), "düğün izni");
+  assert.equal(url.searchParams.get("page"), "catalog");
 });
 
 test("birleştirilen KV varyantları tüm çalışan türlerini taşır (önemli rakamlar için)", () => {
@@ -168,6 +169,8 @@ test("meslek adıyla arama doğru sözleşmeyi öne çıkarır (job-aliases.json
   const aliases = prepareAliases(read("content/job-aliases.json"));
   const ids = new Set(agreements.map((a) => a.groupId));
   for (const groupId of aliases.keys()) assert.ok(ids.has(groupId), `bilinmeyen groupId: ${groupId}`);
+  // Kısa ifadeler başka dillerde sık kelimelerle çakışmamalı (ör. sl "pek" = tr "çok").
+  for (const phrases of aliases.values()) for (const phrase of phrases) assert.ok(phrase.trim().length >= 3, `çok kısa: '${phrase}'`);
   const cases = {
     "Lkw Fahrer Lohn": "gueterbefoerderungsgewerbe",
     "kamyon şoförü maaş": "gueterbefoerderungsgewerbe",
@@ -180,10 +183,33 @@ test("meslek adıyla arama doğru sözleşmeyi öne çıkarır (job-aliases.json
     "garson bahşiş": "hotel-gastgewerbe",
     "kasiyer fazla mesai": "handelsangestellte",
     "inşaat işçisi yağmur": "bauindustrie-baugewerbe",
-    "cleaner salary": "denkmal-fassaden-gebaeudereiniger"
+    "cleaner salary": "denkmal-fassaden-gebaeudereiniger",
+    "kiralık işçi maaş": "arbeitskraefteueberlasser",
+    "Leiharbeiter Urlaub": "arbeitskraefteueberlasser",
+    "güvenlik görevlisi gece": "wachorgane-bewachungsgewerbe",
+    "zaštitar plata": "wachorgane-bewachungsgewerbe",
+    "elektrikçi maaşı": "eisen-metallverarbeitendes-gewerbe",
+    "oto tamircisi": "eisen-metallverarbeitendes-gewerbe",
+    "kuaför izin": "friseure",
+    "fırıncı gece çalışma": "baecker",
+    "postacı": "oesterreichische-post-ag-oepag-tochterunternehmen",
+    "boyacı ücret": "maler",
+    "marangoz": "tischler-holzgestalter-holz-u-kunststoffverarb-gew"
   };
   for (const [query, expected] of Object.entries(cases)) {
     const top = rank({ chunks: [] }, query, { semantic, agreements, aliases, topK: 3 })[0];
     assert.equal(top?.meta?.groupId, expected, `${query} -> ${top?.title}`);
   }
+});
+
+test("alsoGroups: bir meslek adı birden çok bölgesel sözleşmeyi öne çıkarır", () => {
+  const forest = rank({ chunks: [] }, "orman işçisi", { semantic, agreements, aliases: require("../assets/search-retriever.js").prepareAliases(read("content/job-aliases.json")), topK: 2 }).map((r) => r.meta.groupId);
+  assert.deepEqual([...forest].sort(), ["forstarbeiter-privatwirtschaft", "land-forstwirtschaft-dn-forstarbeiter"]);
+  const { prepareAliases } = require("../assets/search-retriever.js");
+  const aliases = prepareAliases(read("content/job-aliases.json"));
+  const top = rank({ chunks: [] }, "mevsimlik tarım işçisi", { semantic, agreements, aliases, topK: 5 }).map((r) => r.meta.groupId);
+  const farm = ["landwirtschaftsbetriebe-saisonarbeiter", "landwirtschaftliche-guts-baeuerl-nichtbaeuerl-betriebe", "landwirtschaftsbetriebe", "landwirtschaftliche-gutsbetriebe", "land-forstwirtschaft-dn-landarbeiter"];
+  assert.ok(top.slice(0, 3).every((id) => farm.includes(id)), top.join(", "));
+  const warehouse = rank({ chunks: [] }, "depo işçisi", { semantic, agreements, aliases, topK: 3 }).map((r) => r.meta.groupId);
+  assert.ok(warehouse.includes("speditions-lagereibetriebe") && warehouse.includes("handelsarbeiter"), warehouse.join(", "));
 });

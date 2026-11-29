@@ -57,6 +57,9 @@
   // ---- Dil tercihi ----
   function initialLanguage() {
     const supported = Object.keys(LANGUAGES);
+    // ?lang=tr gibi bir adres (statik konu sayfalarından gelen bağlantılar) kayıtlı tercihten önce gelir.
+    const fromUrl = new URLSearchParams(window.location.search).get("lang");
+    if (supported.includes(fromUrl)) return fromUrl;
     let saved;
     try {
       saved = window.localStorage.getItem(PREFERENCE_KEY);
@@ -105,10 +108,15 @@
   const ISSUE_URL = "https://github.com/kinefi/haklar/issues/new";
 
   function reportMissUrl(query, page, language, prompt) {
+    // .github/ISSUE_TEMPLATE/search-gap.yml formu: etiketi herkes için o ekler ("labels" parametresi
+    // yalnızca depoda yazma yetkisi olanlarda çalışır). Alanlar kimliklerine göre önceden doldurulur.
     const params = new URLSearchParams({
+      template: "search-gap.yml",
       title: `Arama / Search: "${String(query).slice(0, 80)}"`,
-      labels: "search-gap",
-      body: `Query: ${query}\nLanguage: ${language}\nPage: ${page}\n\n${prompt}\n\n`
+      query: String(query).slice(0, 200),
+      language,
+      page,
+      details: prompt
     });
     return `${ISSUE_URL}?${params}`;
   }
@@ -197,9 +205,34 @@
     try {
       const shared = await loadJson("content/shared-ui.json");
       applyStrings("shared", shared[language] || shared.en || {});
+      await renderAppInfo(language, shared[language] || shared.en || {});
     } catch (error) {
       console.warn("Could not load shared UI strings.", error);
     }
+  }
+
+  // Sayfa altındaki "Sürüm 1.9.0 (29.11.2026) · Sözleşme verileri: 23.11.2026" satırı.
+  // Sürüm content/app-info.json'dan (CHANGELOG ile testte eşleştirilir), veri tarihi
+  // haftalık iş akışının yazdığı collective-agreements.json "retrievedAt" alanından gelir.
+  async function renderAppInfo(language, strings) {
+    const node = document.querySelector("#appInfo");
+    if (!node) return;
+    const locale = { tr: "tr-TR", hr: "hr-HR", sr: "sr-Latn-RS", bs: "bs-BA", ro: "ro-RO", hu: "hu-HU", sl: "sl-SI", de: "de-AT", en: "en-GB" }[language] || "de-AT";
+    const day = (value) => {
+      const date = value ? new Date(value) : null;
+      return date && !Number.isNaN(date.getTime())
+        ? new Intl.DateTimeFormat(locale, { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "Europe/Vienna" }).format(date)
+        : null;
+    };
+    const [info, catalog] = await Promise.all([
+      loadJson("content/app-info.json").catch(() => null),
+      loadJson("content/collective-agreements.json").catch(() => null)
+    ]);
+    const parts = [];
+    if (info?.version) parts.push(`${strings.appVersion || "Version"} ${info.version}${day(info.released) ? ` (${day(info.released)})` : ""}`);
+    if (day(catalog?.retrievedAt)) parts.push(`${strings.dataUpdated || "Data"}: ${day(catalog.retrievedAt)}`);
+    node.textContent = parts.join(" · ");
+    node.hidden = !parts.length;
   }
 
   // Çevrimdışı kullanım: sw.js sayfaları ve verileri önbelleğe alır (yalnızca https/localhost'ta çalışır).
@@ -210,7 +243,38 @@
     });
   }
 
+  // Sözleşmeyi işçi tarafında imzalayan sendikalar (collective-agreements.json "unions" kodları).
+  // Bilinmeyen kodlar (ör. "g00") gösterilmez.
+  const UNIONS = {
+    gpa: { name: "Gewerkschaft GPA", url: "https://www.gpa.at" },
+    "pro-ge": { name: "PRO-GE", url: "https://www.proge.at" },
+    vida: { name: "vida", url: "https://www.vida.at" },
+    gbh: { name: "Gewerkschaft Bau-Holz (GBH)", url: "https://www.bau-holz.at" },
+    younion: { name: "younion", url: "https://www.younion.at" },
+    "göd": { name: "GÖD", url: "https://www.goed.at" },
+    gpf: { name: "Gewerkschaft der Post- und Fernmeldebediensteten (GPF)", url: "https://www.gpf.at" }
+  };
+
+  function unionNames(codes = []) {
+    return codes.map((code) => UNIONS[code]?.name).filter(Boolean);
+  }
+
+  /** "Sendika: vida, PRO-GE" satırı (bağlantılı); sendika yoksa null. */
+  function renderUnions(codes, label) {
+    const known = (codes || []).filter((code) => UNIONS[code]);
+    if (!known.length) return null;
+    const line = el("p", { class: "agreement-unions" }, `${label}: `);
+    known.forEach((code, index) => {
+      if (index) line.append(", ");
+      line.append(el("a", { href: UNIONS[code].url, target: "_blank", rel: "noopener noreferrer", text: UNIONS[code].name }));
+    });
+    return line;
+  }
+
   const api = {
+    UNIONS,
+    unionNames,
+    renderUnions,
     LANGUAGES, DEFAULT_LANGUAGE, normalize, words, loadJson, topicUrl, renderTopicItems, reportMissUrl, renderReportMiss,
     initialLanguage, rememberLanguage, renderLanguageSwitcher,
     el, externalLink, applyStrings, applySharedUi

@@ -6,7 +6,7 @@ import { readFileSync, readdirSync, existsSync } from "node:fs";
 const root = new URL("../", import.meta.url);
 const sw = readFileSync(new URL("sw.js", root), "utf8");
 const precache = JSON.parse(sw.match(/const PRECACHE = (\[[\s\S]*?\]);/)[1].replace(/,\s*\]/, "]"));
-const BUILD_ONLY = new Set(["content/topic-overrides.json"]); // yalnızca build-topic-map.mjs okur
+const BUILD_ONLY = new Set(["content/topic-overrides.json", "content/static-pages-ui.json"]); // yalnızca yayın betikleri okur
 
 test("sw.js tüm sayfa betiklerini ve içerik JSON'larını önbelleğe alır", () => {
   const expected = [
@@ -25,4 +25,12 @@ test("iki sayfa da manifest'i bağlar", () => {
     assert.match(readFileSync(new URL(page, root), "utf8"), /rel="manifest" href="manifest.webmanifest"/, page);
   }
   JSON.parse(readFileSync(new URL("manifest.webmanifest", root), "utf8"));
+});
+
+test("app-info.json sürümü CHANGELOG'daki son sürümle aynı", () => {
+  const info = JSON.parse(readFileSync(new URL("content/app-info.json", root), "utf8"));
+  const changelog = readFileSync(new URL("CHANGELOG.md", root), "utf8");
+  const latest = changelog.match(/^## \[(\d+\.\d+\.\d+)\] - (\d{4}-\d{2}-\d{2})/m);
+  assert.equal(info.version, latest[1]);
+  assert.equal(info.released, latest[2]);
 });

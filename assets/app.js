@@ -125,6 +125,7 @@
       el("h4", {}, item.title || "—", isGermanSource ? el("span", { class: "lang-badge", lang: "de", text: "DE" }) : null),
       item.section ? el("span", { class: "search-result-meta", text: item.section }) : null,
       resultBody(item),
+      item.sourceType === "kv_catalog" ? window.haklar.renderUnions(item.meta?.unions, shared.unionLabel) : null,
       keyFiguresPreview(item),
       link
     );

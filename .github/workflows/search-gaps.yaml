@@ -1,0 +1,35 @@
+name: Monthly search-gap report
+
+# "Bulamadım" bildirimlerini ayda bir toplar, güncel sözlükle yeniden dener ve rapor issue'su açar.
+on:
+  schedule:
+    - cron: "0 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect open search-gap issues
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue list --label search-gap --state open --limit 500 --json number,title,body,url,createdAt > gaps.json
+      - name: Build report
+        run: node scripts/search-gaps.mjs gaps.json > report.md
+      - name: Open report issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "$(node -e 'console.log(JSON.parse(require("fs").readFileSync("gaps.json")).length)')" = "0" ]; then
+            echo "No open search-gap issues."; exit 0
+          fi
+          gh label create search-gap-report --color BFD4F2 --description "Monthly search-gap report" 2>/dev/null || true
+          gh issue create --title "Arama boşlukları raporu $(date +%Y-%m)" --body-file report.md --label search-gap-report

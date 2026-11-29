@@ -204,8 +204,8 @@
           "unit": "percent",
           "validFrom": "2026-01-01",
           "note": {
-            "de": "Erhöhung für 2026. Die Verhandlungen für 2027 waren am 25.11.2026 noch offen (Arbeitgeber: 2,1 % + 350 € Einmalzahlung; GPA: 3,8 %; Streikfreigabe durch den ÖGB). Aktuellen Stand prüfen.",
-            "en": "Increase for 2026. The 2027 talks were still open on 25 Nov 2026 (employers: 2.1% + EUR 350 one-off; GPA: 3.8%; strikes approved by the ÖGB). Check the latest status."
+            "de": "Erhöhung für 2026. Für 2027 nach drei Runden noch keine Einigung (Stand 28.11.2026; Arbeitgeber: 2,1 % + 350 € Einmalzahlung; GPA: 3,8 %); vierte Runde am 30.11.2026, Warnstreiks angekündigt. Aktuellen Stand prüfen.",
+            "en": "Increase for 2026. No agreement for 2027 after three rounds (as of 28 Nov 2026; employers: 2.1% + EUR 350 one-off; GPA: 3.8%); fourth round on 30 Nov 2026, warning strikes announced. Check the latest status."
           },
           "source": {
             "url": "https://www.wko.at/oe/oesterreich/handel-kv-abschluss",
@@ -573,6 +573,511 @@
           "source": {
             "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/gesundheit,-soziales,-kirchen/swö/behelfe/Auslegungsbehelf_Arbeitszeitverkuerzung.pdf",
             "label": "GPA · Auslegungsbehelf Arbeitszeitverkürzung SWÖ-KV (PDF)"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "denkmal-fassaden-gebaeudereiniger",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-28",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 12.37,
+          "unit": "eur_hour",
+          "group": "Lohngruppe 6 (Unterhaltsreinigung)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Laufende Reinigung in Büros, Betrieben, Verkehrsmitteln, Tourismus- und Freizeiteinrichtungen. Ab 1.1.2027 heißt diese Gruppe Lohngruppe 4 und bekommt mindestens 12,73 € (bei höherer Inflation mehr).",
+            "en": "Ongoing cleaning in offices, workplaces, transport and tourism/leisure facilities. From 1 Jan 2027 this group becomes wage group 4 with at least EUR 12.73 (more if inflation was higher)."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-denkmal-fassaden-gebaeudereinigung-2026",
+            "label": "WKO · Lohnordnung Denkmal-, Fassaden- und Gebäudereinigung ab 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 15.12,
+          "unit": "eur_hour",
+          "group": "Lohngruppe 1 (Facharbeiter mit Lehrabschluss Reinigungstechnik)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Hotelreinigung (LG 3): 12,99 €; Gesundheitsbereich wie Pflegeheime und Krankenhäuser (LG 5): 12,73 €. Ab 1.1.2027 neue Einteilung, die den tatsächlichen Lohn nicht senken darf.",
+            "en": "Hotel cleaning (group 3): EUR 12.99; healthcare such as care homes and hospitals (group 5): EUR 12.73. New grouping from 1 Jan 2027, which must not reduce the actual wage."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-denkmal-fassaden-gebaeudereinigung-2026",
+            "label": "WKO · Lohnordnung Denkmal-, Fassaden- und Gebäudereinigung ab 1.1.2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "arbeitskraefteueberlasser",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-28",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 13.9,
+          "unit": "eur_hour",
+          "group": "Beschäftigungsgruppe A/B (Hilfskräfte, angelernte Arbeiter)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Mindestens 2.326,86 € im Monat. Während der Überlassung gilt der Lohn des Beschäftigerbetriebs, wenn er höher ist (§ 10 AÜG).",
+            "en": "At least EUR 2,326.86 per month. While placed with a client company, its pay rates apply if they are higher (section 10 AÜG)."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/kollektivvertragsabschluss-arbeitskraefteueberlassung-2026",
+            "label": "WKO · KV-Abschluss Arbeitskräfteüberlassung 2026 und 2027"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 17.5,
+          "unit": "eur_hour",
+          "group": "Beschäftigungsgruppe D (Facharbeiter)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Qualifizierte Arbeiter (BG C): 15,62 €; qualifizierte Facharbeiter (BG E): 20,14 €.",
+            "en": "Qualified workers (group C): EUR 15.62; qualified skilled workers (group E): EUR 20.14."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/kollektivvertragsabschluss-arbeitskraefteueberlassung-2026",
+            "label": "WKO · KV-Abschluss Arbeitskräfteüberlassung 2026 und 2027"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 2.3,
+          "unit": "percent",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Für 2027 bereits vereinbart: Mindestlöhne +2,0 % ab 1.1.2027.",
+            "en": "Already agreed for 2027: minimum wages +2.0% from 1 Jan 2027."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/kollektivvertragsabschluss-arbeitskraefteueberlassung-2026",
+            "label": "WKO · KV-Abschluss Arbeitskräfteüberlassung 2026 und 2027"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "wachorgane-bewachungsgewerbe",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-28",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 12.63,
+          "unit": "eur_hour",
+          "group": "Verwendungsgruppe A (Wachdienst)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Grundstundenlohn. Nachtzulage 2026: 1,26 € pro Stunde.",
+            "en": "Basic hourly wage. Night allowance 2026: EUR 1.26 per hour."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/kv-abschluss-wachorgane-bewachungsgewerbe-2026",
+            "label": "WKO · KV-Abschluss Wachorgane im Bewachungsgewerbe ab 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 13.87,
+          "unit": "eur_hour",
+          "group": "Verwendungsgruppe B (Service- und Sicherheitsdienst)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Mobiler Dienst (D): 13,95 €; Sonderdienst (C): 15,46 €; Flughafensicherheit (F): 16,56 €; Veranstaltungssicherheit (E): 12,67 €.",
+            "en": "Mobile patrol (D): EUR 13.95; special service (C): EUR 15.46; airport security (F): EUR 16.56; event security (E): EUR 12.67."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/kv-abschluss-wachorgane-bewachungsgewerbe-2026",
+            "label": "WKO · KV-Abschluss Wachorgane im Bewachungsgewerbe ab 1.1.2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "eisen-metallverarbeitendes-gewerbe",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-28",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2571.94,
+          "unit": "eur_month",
+          "group": "Lohngruppe 7 (ohne Zweckausbildung)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Gleicher Betrag für Lohngruppe 6 (mit Zweckausbildung).",
+            "en": "Same amount for wage group 6 (with job-specific training)."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metallgewerbe-arbeiter-2026",
+            "label": "WKO · Lohnordnung Metallgewerbe, Arbeiter/innen, ab 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 2948.85,
+          "unit": "eur_month",
+          "group": "Lohngruppe 3 (Facharbeiter)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Ab 1.1.2027: 3.007,83 €.",
+            "en": "From 1 Jan 2027: EUR 3,007.83."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metallgewerbe-arbeiter-2026",
+            "label": "WKO · Lohnordnung Metallgewerbe, Arbeiter/innen, ab 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 2.2,
+          "unit": "percent",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "KV-Mindestlöhne +2,2 %; tatsächliche Löhne +1,8 %, höchstens 85 € im Monat. Neue Mindestlöhne für 2027 sind bereits festgelegt.",
+            "en": "Minimum wages +2.2%; actual wages +1.8%, capped at EUR 85 per month. New minimum wages for 2027 are already set."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/information-kollektivvertragsabschluss-metallgewerbe-2026",
+            "label": "WKO · KV-Abschluss Arbeiter/innen Metallgewerbe 2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "handelsarbeiter",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2146,
+          "unit": "eur_month",
+          "group": "Lohngruppe 1 a) (bis 1 Jahr im Betrieb)",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "12,85 € pro Stunde. Einfache Tätigkeiten und Hilfstätigkeiten ohne besondere Lagerarbeit, z. B. Botendienste, Reinigung, Küchenhilfe. Mehr nach längerer Betriebszugehörigkeit.",
+            "en": "EUR 12.85 per hour. Simple and auxiliary work without specific warehouse tasks, e.g. messenger, cleaning, kitchen help. More after longer service with the company."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohntafeln-arbeiter-handel-2026",
+            "label": "WKO · Lohntafeln Arbeiter/innen im Handel ab 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 2.55,
+          "unit": "percent",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Mindestlöhne rückwirkend ab 1.1.2026, auf volle Euro aufgerundet; bestehende Überzahlungen bleiben.",
+            "en": "Minimum wages backdated to 1 Jan 2026, rounded up to whole euros; existing above-scale pay is kept."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/information-kollektivvertragsabschluss-arbeiter-handel-2026",
+            "label": "WKO · KV-Abschluss Arbeiter/innen im Handel 2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "it-kv-edv-kv",
+      "employmentTypes": [
+        "ang"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2236,
+          "unit": "eur_month",
+          "group": "ZT (Zentrale Tätigkeiten), Einstiegsstufe",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Niedrigste Tätigkeitsfamilie.",
+            "en": "Lowest job family."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrags-abschluss-informationstechnologie-2026",
+            "label": "WKO · KV-Abschluss IT-KV 2026 (inkl. Gehaltstabelle)"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 2547,
+          "unit": "eur_month",
+          "group": "AT (Allgemeine Tätigkeiten), Einstiegsstufe",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Berufseinsteiger in AT im ersten Jahr: 2.420 €. ST1 (Spezielle Tätigkeiten 1), Einstiegsstufe: 3.267 €.",
+            "en": "Career starters in AT in their first year: EUR 2,420. ST1 (special tasks 1), entry level: EUR 3,267."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrags-abschluss-informationstechnologie-2026",
+            "label": "WKO · KV-Abschluss IT-KV 2026 (inkl. Gehaltstabelle)"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 3.1,
+          "unit": "percent",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Sozial gestaffelt: ZT +3,1 %, AT +3,0 %, ST1 +2,9 %, ST2 +2,8 %, LT +2,7 %.",
+            "en": "Staggered: ZT +3.1%, AT +3.0%, ST1 +2.9%, ST2 +2.8%, LT +2.7%."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrags-abschluss-informationstechnologie-2026",
+            "label": "WKO · KV-Abschluss IT-KV 2026 (inkl. Gehaltstabelle)"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "handwerk-gewerbe",
+      "employmentTypes": [
+        "ang"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2059.41,
+          "unit": "eur_month",
+          "group": "Verwendungsgruppe II, 1. und 2. Jahr",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Niedrigste Gruppe der Tabelle (eine Verwendungsgruppe I gibt es nicht).",
+            "en": "Lowest group in the table (there is no group I)."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/gehaltsordnung-gewerbe-handwerk-dienstleistung-2026",
+            "label": "WKO · Gehaltsordnung Gewerbe, Handwerk und Dienstleistung, Angestellte, ab 1.1.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 2528.04,
+          "unit": "eur_month",
+          "group": "Verwendungsgruppe III, 1. und 2. Jahr",
+          "validFrom": "2026-01-01",
+          "note": {
+            "de": "Meister (M II, ohne Fachschule): 3.095,50 €.",
+            "en": "Master craftsperson (M II, without technical school): EUR 3,095.50."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/gehaltsordnung-gewerbe-handwerk-dienstleistung-2026",
+            "label": "WKO · Gehaltsordnung Gewerbe, Handwerk und Dienstleistung, Angestellte, ab 1.1.2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "eisen-metallerzeugende-verarbeitende-industrie",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2622.74,
+          "unit": "eur_month",
+          "group": "Beschäftigungsgruppe A, Grundstufe",
+          "validFrom": "2026-11-01",
+          "note": {
+            "de": "Bis 31.10.2026: 2.568,80 €.",
+            "en": "Until 31 Oct 2026: EUR 2,568.80."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metalltechnische-industrie-arbeiter-2025-2026",
+            "label": "WKO · Lohnordnung Metalltechnische Industrie, Arbeiter/innen, 2025/2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 3009.8,
+          "unit": "eur_month",
+          "group": "Beschäftigungsgruppe D, Grundstufe",
+          "validFrom": "2026-11-01",
+          "note": {
+            "de": "Gruppe E, Grundstufe: 3.467,53 €.",
+            "en": "Group E, base level: EUR 3,467.53."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metalltechnische-industrie-arbeiter-2025-2026",
+            "label": "WKO · Lohnordnung Metalltechnische Industrie, Arbeiter/innen, 2025/2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "latest_raise",
+          "amount": 2.1,
+          "unit": "percent",
+          "validFrom": "2026-11-01",
+          "note": {
+            "de": "Aus der Lohntabelle berechnet (Mindestlöhne 1.11.2025 → 1.11.2026), nicht als Prozentsatz angegeben.",
+            "en": "Calculated from the wage table (minimum wages 1 Nov 2025 → 1 Nov 2026); not stated as a percentage."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metalltechnische-industrie-arbeiter-2025-2026",
+            "label": "WKO · Lohnordnung Metalltechnische Industrie, Arbeiter/innen, 2025/2026"
+          },
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "groupId": "elektro-u-elektronikindustrie",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2553.12,
+          "unit": "eur_month",
+          "group": "Beschäftigungsgruppe A, Grundstufe",
+          "validFrom": "2026-05-01",
+          "note": {
+            "de": "Höhere Gruppen B bis K laut Lohntabelle.",
+            "en": "Higher groups B to K as per the wage table."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-elektro-elektronikindustrie-arbeiter-2026",
+            "label": "WKO · Lohnordnung Elektro- und Elektronikindustrie, Arbeiter/innen, ab 1.5.2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "speditions-lagereibetriebe",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2344.41,
+          "unit": "eur_month",
+          "group": "Gruppe 5 (einfache Lagerarbeiten, bis 2 Jahre im Betrieb)",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "Einfache Lager-, Ver- und Umpackarbeiten bis 12 kg ohne Stapler.",
+            "en": "Simple warehouse and packing work up to 12 kg without forklifts."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-speditionen-lagereibetriebe-arbeiter-2026",
+            "label": "WKO · Lohnordnung Speditionen und Lagereibetriebe, Arbeiter/innen, ab 1.4.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 2592.98,
+          "unit": "eur_month",
+          "group": "Gruppe 3 (Staplerfahrer bis 20 t, bis 2 Jahre im Betrieb)",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "Auch Pkw-Fahrer. Elektrokarren (Gruppe 4): 2.408,10 €; Stapler über 20 t (Gruppe 1): 2.687,85 €.",
+            "en": "Also car drivers. Electric carts (group 4): EUR 2,408.10; forklifts over 20 t (group 1): EUR 2,687.85."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-speditionen-lagereibetriebe-arbeiter-2026",
+            "label": "WKO · Lohnordnung Speditionen und Lagereibetriebe, Arbeiter/innen, ab 1.4.2026"
+          },
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "groupId": "friseure",
+      "employmentTypes": [
+        "arb"
+      ],
+      "checkedAt": "2026-11-29",
+      "reviewed": false,
+      "facts": [
+        {
+          "id": "min_pay_lowest",
+          "amount": 2020,
+          "unit": "eur_month",
+          "group": "Lohngruppe 1 (Angelernte ohne Lehrabschluss)",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "Vollzeit; Stundenlohn = Monatslohn / 173 (etwa 11,68 €).",
+            "en": "Full time; hourly wage = monthly wage / 173 (about EUR 11.68)."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-friseurinnen-friseure-2026",
+            "label": "WKO · Lohnordnung Friseur/innen ab 1.4.2026"
+          },
+          "confidence": "high"
+        },
+        {
+          "id": "min_pay_typical",
+          "amount": 2071,
+          "unit": "eur_month",
+          "group": "Lohngruppe 2 (Friseur/in mit Lehrabschluss, 1. Berufsjahr)",
+          "validFrom": "2026-04-01",
+          "note": {
+            "de": "Etwa 11,97 € pro Stunde.",
+            "en": "About EUR 11.97 per hour."
+          },
+          "source": {
+            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-friseurinnen-friseure-2026",
+            "label": "WKO · Lohnordnung Friseur/innen ab 1.4.2026"
           },
           "confidence": "high"
         }

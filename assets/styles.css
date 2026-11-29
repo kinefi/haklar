@@ -253,3 +253,17 @@
 .finder .finder-howto summary { cursor: pointer; font-weight: 600; }
 .finder .finder-howto ol { margin: 8px 0; padding-left: 22px; }
 .finder .finder-howto li { margin: 4px 0; }
+
+.app-info { margin: 6px 0 24px; color: #6b6b63; font-size: 12px; text-align: center; }
+.agreement-unions { margin: 4px 0 0; font-size: 14px; }
+.search-result-card .agreement-unions { font-size: 13px; }
+
+/* Statik konu/rehber sayfaları (scripts/build-static-pages.mjs) */
+.static-page .page { max-width: 860px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.static-header { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: baseline; justify-content: space-between; margin-bottom: 1.5rem; }
+.static-header .brand { font-weight: 700; font-size: 1.2rem; text-decoration: none; }
+.static-agreements, .static-topic-list { padding-left: 1.2rem; }
+.static-agreements li { margin-bottom: .8rem; }
+.static-meta, .static-count, .static-sections { color: var(--muted, #5f6368); font-size: .9rem; }
+.static-button { display: inline-block; padding: .5rem 1rem; border-radius: 8px; border: 1px solid currentColor; text-decoration: none; }
+.static-footer { margin-top: 2.5rem; font-size: .9rem; color: var(--muted, #5f6368); }

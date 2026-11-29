@@ -1,96 +1,1129 @@
 {
-  "_comment": "Meslek adı -> toplu sözleşme (groupId). İnsanlar sözleşme adıyla değil meslekle arar ('kamyon şoförü', 'temizlikçi'). Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme üst sıralara çıkar (search-retriever.js) ve katalog aramasında bulunur (catalog.js). sh = hr/sr/bs. Yeni meslek eklerken: tek anlamlı ve o sektöre özgü kelimeler seçin; genel kelimeler (işçi, maaş) eklemeyin.",
-  "version": 1,
+  "_comment": "Meslek adı -> toplu sözleşme (groupId). İnsanlar sözleşme adıyla değil meslekle arar ('kamyon şoförü', 'temizlikçi'). Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme üst sıralara çıkar (search-retriever.js) ve katalog aramasında bulunur (catalog.js). sh = hr/sr/bs. Yeni meslek eklerken: tek anlamlı ve o sektöre özgü kelimeler seçin; genel kelimeler (işçi, maaş) eklemeyin. İsteğe bağlı 'alsoGroups': aynı meslek adlarının uygulandığı diğer gruplar (ör. eyaletlere göre ayrı tarım sözleşmeleri).",
+  "version": 2,
   "groups": {
     "gueterbefoerderungsgewerbe": {
-      "de": ["Lkw-Fahrer", "Lkw Fahrer", "Lkw-Lenker", "Lkw", "Berufskraftfahrer", "Sattelzug", "Fernfahrer", "Kraftfahrer"],
-      "tr": ["kamyon şoförü", "tır şoförü", "kamyon", "tır", "kamyoncu", "tırcı"],
-      "sh": ["vozač kamiona", "vozac kamiona", "kamiondžija", "kamion", "šleper"],
-      "ro": ["șofer de camion", "sofer de camion", "șofer tir", "sofer tir", "camion", "camionagiu"],
-      "hu": ["kamionsofőr", "kamionos", "teherautó-sofőr", "kamion"],
-      "sl": ["voznik tovornjaka", "tovornjak", "šofer tovornjaka"],
-      "en": ["truck driver", "lorry driver", "HGV driver", "truck", "lorry"]
+      "de": [
+        "Lkw-Fahrer",
+        "Lkw Fahrer",
+        "Lkw-Lenker",
+        "Lkw",
+        "Berufskraftfahrer",
+        "Sattelzug",
+        "Fernfahrer",
+        "Kraftfahrer"
+      ],
+      "tr": [
+        "kamyon şoförü",
+        "tır şoförü",
+        "kamyon",
+        "tır",
+        "kamyoncu",
+        "tırcı"
+      ],
+      "sh": [
+        "vozač kamiona",
+        "vozac kamiona",
+        "kamiondžija",
+        "kamion",
+        "šleper"
+      ],
+      "ro": [
+        "șofer de camion",
+        "sofer de camion",
+        "șofer tir",
+        "sofer tir",
+        "camion",
+        "camionagiu"
+      ],
+      "hu": [
+        "kamionsofőr",
+        "kamionos",
+        "teherautó-sofőr",
+        "kamion"
+      ],
+      "sl": [
+        "voznik tovornjaka",
+        "tovornjak",
+        "šofer tovornjaka"
+      ],
+      "en": [
+        "truck driver",
+        "lorry driver",
+        "HGV driver",
+        "truck",
+        "lorry"
+      ]
     },
     "kleintransportgewerbe": {
-      "de": ["Kleintransporter", "Lieferwagen", "Paketfahrer", "Paketzusteller", "Zustellfahrer"],
-      "tr": ["kargo şoförü", "paket dağıtıcı", "dağıtım şoförü", "minibüs şoförü"],
-      "sh": ["dostavljač paketa", "vozač dostavnog vozila", "kombi"],
-      "ro": ["curier colete", "șofer de dubă", "sofer de duba"],
-      "hu": ["csomagkihordó", "futár sofőr"],
-      "sl": ["dostavljalec paketov", "kombi"],
-      "en": ["delivery driver", "parcel driver", "van driver"]
+      "de": [
+        "Kleintransporter",
+        "Lieferwagen",
+        "Paketfahrer",
+        "Paketzusteller",
+        "Zustellfahrer"
+      ],
+      "tr": [
+        "kargo şoförü",
+        "paket dağıtıcı",
+        "dağıtım şoförü",
+        "minibüs şoförü"
+      ],
+      "sh": [
+        "dostavljač paketa",
+        "vozač dostavnog vozila"
+      ],
+      "ro": [
+        "curier colete",
+        "șofer de dubă",
+        "sofer de duba"
+      ],
+      "hu": [
+        "csomagkihordó",
+        "futár sofőr"
+      ],
+      "sl": [
+        "dostavljalec paketov"
+      ],
+      "en": [
+        "delivery driver",
+        "parcel driver",
+        "van driver"
+      ]
     },
     "fahrradboten": {
-      "de": ["Fahrradbote", "Fahrradkurier", "Essenszusteller", "Rider"],
-      "tr": ["yemek kuryesi", "bisiklet kuryesi", "moto kurye"],
-      "sh": ["dostavljač hrane", "biciklistički kurir"],
-      "ro": ["curier pe bicicletă", "livrator de mâncare"],
-      "hu": ["ételfutár", "biciklis futár"],
-      "sl": ["dostavljalec hrane", "kolesarski kurir"],
-      "en": ["bike courier", "food delivery rider", "rider"]
+      "de": [
+        "Fahrradbote",
+        "Fahrradkurier",
+        "Essenszusteller",
+        "Rider"
+      ],
+      "tr": [
+        "yemek kuryesi",
+        "bisiklet kuryesi",
+        "moto kurye"
+      ],
+      "sh": [
+        "dostavljač hrane",
+        "biciklistički kurir"
+      ],
+      "ro": [
+        "curier pe bicicletă",
+        "livrator de mâncare"
+      ],
+      "hu": [
+        "ételfutár",
+        "biciklis futár"
+      ],
+      "sl": [
+        "dostavljalec hrane",
+        "kolesarski kurir"
+      ],
+      "en": [
+        "bike courier",
+        "food delivery rider",
+        "rider"
+      ]
     },
     "personenbefoerderungsgewerbe-pkw-taxi": {
-      "de": ["Taxifahrer", "Taxilenker", "Taxi", "Mietwagenfahrer", "Uber-Fahrer"],
-      "tr": ["taksi şoförü", "taksici", "taksi"],
-      "sh": ["taksista", "taksi"],
-      "ro": ["taximetrist", "șofer de taxi", "sofer de taxi"],
-      "hu": ["taxisofőr", "taxis"],
-      "sl": ["taksist", "taksi"],
-      "en": ["taxi driver", "cab driver", "taxi"]
+      "de": [
+        "Taxifahrer",
+        "Taxilenker",
+        "Taxi",
+        "Mietwagenfahrer",
+        "Uber-Fahrer"
+      ],
+      "tr": [
+        "taksi şoförü",
+        "taksici",
+        "taksi"
+      ],
+      "sh": [
+        "taksista",
+        "taksi"
+      ],
+      "ro": [
+        "taximetrist",
+        "șofer de taxi",
+        "sofer de taxi"
+      ],
+      "hu": [
+        "taxisofőr",
+        "taxis"
+      ],
+      "sl": [
+        "taksist",
+        "taksi"
+      ],
+      "en": [
+        "taxi driver",
+        "cab driver",
+        "taxi"
+      ]
     },
     "private-autobusbetriebe": {
-      "de": ["Busfahrer", "Buslenker", "Autobuslenker", "Reisebus"],
-      "tr": ["otobüs şoförü", "otobüsçü"],
-      "sh": ["vozač autobusa", "vozac autobusa"],
-      "ro": ["șofer de autobuz", "sofer de autobuz"],
-      "hu": ["buszsofőr", "buszvezető"],
-      "sl": ["voznik avtobusa"],
-      "en": ["bus driver", "coach driver"]
+      "de": [
+        "Busfahrer",
+        "Buslenker",
+        "Autobuslenker",
+        "Reisebus"
+      ],
+      "tr": [
+        "otobüs şoförü",
+        "otobüsçü"
+      ],
+      "sh": [
+        "vozač autobusa",
+        "vozac autobusa"
+      ],
+      "ro": [
+        "șofer de autobuz",
+        "sofer de autobuz"
+      ],
+      "hu": [
+        "buszsofőr",
+        "buszvezető"
+      ],
+      "sl": [
+        "voznik avtobusa"
+      ],
+      "en": [
+        "bus driver",
+        "coach driver"
+      ]
     },
     "denkmal-fassaden-gebaeudereiniger": {
-      "de": ["Reinigungskraft", "Putzfrau", "Putzkraft", "Raumpfleger", "Raumpflegerin", "Gebäudereiniger", "Reinigungsfirma", "Fensterputzer"],
-      "tr": ["temizlikçi", "temizlik işçisi", "temizlik görevlisi", "temizlik firması", "cam silme"],
-      "sh": ["čistačica", "cistacica", "spremačica", "spremacica", "čistač", "firma za čišćenje"],
-      "ro": ["femeie de serviciu", "îngrijitor clădiri", "firmă de curățenie", "firma de curatenie", "curățenie", "curatenie"],
-      "hu": ["takarító", "takarítónő", "takarítócég"],
-      "sl": ["čistilka", "cistilka", "čistilec", "čistilni servis"],
-      "en": ["cleaner", "cleaning lady", "janitor", "cleaning company", "window cleaner"]
+      "de": [
+        "Reinigungskraft",
+        "Putzfrau",
+        "Putzkraft",
+        "Raumpfleger",
+        "Raumpflegerin",
+        "Gebäudereiniger",
+        "Reinigungsfirma",
+        "Fensterputzer"
+      ],
+      "tr": [
+        "temizlikçi",
+        "temizlik işçisi",
+        "temizlik görevlisi",
+        "temizlik firması",
+        "cam silme"
+      ],
+      "sh": [
+        "čistačica",
+        "cistacica",
+        "spremačica",
+        "spremacica",
+        "čistač",
+        "firma za čišćenje"
+      ],
+      "ro": [
+        "femeie de serviciu",
+        "îngrijitor clădiri",
+        "firmă de curățenie",
+        "firma de curatenie",
+        "curățenie",
+        "curatenie"
+      ],
+      "hu": [
+        "takarító",
+        "takarítónő",
+        "takarítócég"
+      ],
+      "sl": [
+        "čistilka",
+        "cistilka",
+        "čistilec",
+        "čistilni servis"
+      ],
+      "en": [
+        "cleaner",
+        "cleaning lady",
+        "janitor",
+        "cleaning company",
+        "window cleaner"
+      ]
     },
     "sozialwirtschaft-oesterreich-swoe": {
-      "de": ["Pflegeassistent", "Pflegeassistentin", "Heimhilfe", "Behindertenbetreuung", "Behindertenbetreuer", "mobile Pflege", "Sozialbetreuung", "Pflegefachassistenz"],
-      "tr": ["bakıcı", "hasta bakıcı", "yaşlı bakıcısı", "evde bakım", "engelli bakımı"],
-      "sh": ["njegovateljica", "negovateljica", "njegovatelj", "negovatelj", "kućna njega", "kucna njega"],
-      "ro": ["îngrijitoare", "ingrijitoare", "infirmieră", "infirmiera", "îngrijire la domiciliu"],
-      "hu": ["ápoló", "ápolónő", "gondozó", "gondozónő", "házi segítő"],
-      "sl": ["negovalka", "negovalec", "pomoč na domu"],
-      "en": ["care worker", "carer", "care assistant", "home care", "nursing assistant"]
+      "de": [
+        "Pflegeassistent",
+        "Pflegeassistentin",
+        "Heimhilfe",
+        "Behindertenbetreuung",
+        "Behindertenbetreuer",
+        "mobile Pflege",
+        "Sozialbetreuung",
+        "Pflegefachassistenz"
+      ],
+      "tr": [
+        "bakıcı",
+        "hasta bakıcı",
+        "yaşlı bakıcısı",
+        "evde bakım",
+        "engelli bakımı"
+      ],
+      "sh": [
+        "njegovateljica",
+        "negovateljica",
+        "njegovatelj",
+        "negovatelj",
+        "kućna njega",
+        "kucna njega"
+      ],
+      "ro": [
+        "îngrijitoare",
+        "ingrijitoare",
+        "infirmieră",
+        "infirmiera",
+        "îngrijire la domiciliu"
+      ],
+      "hu": [
+        "ápoló",
+        "ápolónő",
+        "gondozó",
+        "gondozónő",
+        "házi segítő"
+      ],
+      "sl": [
+        "negovalka",
+        "negovalec",
+        "pomoč na domu"
+      ],
+      "en": [
+        "care worker",
+        "carer",
+        "care assistant",
+        "home care",
+        "nursing assistant"
+      ]
     },
     "hotel-gastgewerbe": {
-      "de": ["Kellner", "Kellnerin", "Koch", "Köchin", "Zimmermädchen", "Abwäscher", "Rezeptionist", "Barkeeper"],
-      "tr": ["garson", "aşçı", "kat görevlisi", "bulaşıkçı", "resepsiyonist", "barmen", "komi"],
-      "sh": ["konobar", "konobarica", "kuhar", "kuvar", "sobarica", "pomoćni kuhar", "perač posuđa"],
-      "ro": ["ospătar", "ospatar", "bucătar", "bucatar", "cameristă", "camerista", "spălător de vase"],
-      "hu": ["pincér", "szakács", "szobalány", "mosogató", "recepciós"],
-      "sl": ["natakar", "natakarica", "kuhar", "sobarica", "pomivalec posode"],
-      "en": ["waiter", "waitress", "cook", "chef", "housekeeper", "dishwasher", "bartender", "receptionist"]
+      "de": [
+        "Kellner",
+        "Kellnerin",
+        "Koch",
+        "Köchin",
+        "Zimmermädchen",
+        "Abwäscher",
+        "Rezeptionist",
+        "Barkeeper"
+      ],
+      "tr": [
+        "garson",
+        "aşçı",
+        "kat görevlisi",
+        "bulaşıkçı",
+        "resepsiyonist",
+        "barmen",
+        "komi"
+      ],
+      "sh": [
+        "konobar",
+        "konobarica",
+        "kuhar",
+        "kuvar",
+        "sobarica",
+        "pomoćni kuhar",
+        "perač posuđa"
+      ],
+      "ro": [
+        "ospătar",
+        "ospatar",
+        "bucătar",
+        "bucatar",
+        "cameristă",
+        "camerista",
+        "spălător de vase"
+      ],
+      "hu": [
+        "pincér",
+        "szakács",
+        "szobalány",
+        "mosogató",
+        "recepciós"
+      ],
+      "sl": [
+        "natakar",
+        "natakarica",
+        "kuhar",
+        "sobarica",
+        "pomivalec posode"
+      ],
+      "en": [
+        "waiter",
+        "waitress",
+        "cook",
+        "chef",
+        "housekeeper",
+        "dishwasher",
+        "bartender",
+        "receptionist"
+      ]
     },
     "handelsangestellte": {
-      "de": ["Verkäufer", "Verkäuferin", "Kassierer", "Kassiererin", "Einzelhandel", "Supermarkt"],
-      "tr": ["kasiyer", "satış elemanı", "tezgahtar", "market çalışanı", "süpermarket"],
-      "sh": ["prodavač", "prodavac", "prodavačica", "prodavacica", "blagajnica", "blagajnik"],
-      "ro": ["vânzătoare", "vanzatoare", "vânzător", "vanzator", "casieră", "casiera"],
-      "hu": ["eladó", "bolti eladó", "pénztáros"],
-      "sl": ["prodajalka", "prodajalec", "blagajničarka", "blagajnicarka"],
-      "en": ["shop assistant", "sales assistant", "cashier", "retail worker", "supermarket"]
+      "de": [
+        "Verkäufer",
+        "Verkäuferin",
+        "Kassierer",
+        "Kassiererin",
+        "Einzelhandel",
+        "Supermarkt"
+      ],
+      "tr": [
+        "kasiyer",
+        "satış elemanı",
+        "tezgahtar",
+        "market çalışanı",
+        "süpermarket"
+      ],
+      "sh": [
+        "prodavač",
+        "prodavac",
+        "prodavačica",
+        "prodavacica",
+        "blagajnica",
+        "blagajnik"
+      ],
+      "ro": [
+        "vânzătoare",
+        "vanzatoare",
+        "vânzător",
+        "vanzator",
+        "casieră",
+        "casiera"
+      ],
+      "hu": [
+        "eladó",
+        "bolti eladó",
+        "pénztáros"
+      ],
+      "sl": [
+        "prodajalka",
+        "prodajalec",
+        "blagajničarka",
+        "blagajnicarka"
+      ],
+      "en": [
+        "shop assistant",
+        "sales assistant",
+        "cashier",
+        "retail worker",
+        "supermarket"
+      ]
     },
     "bauindustrie-baugewerbe": {
-      "de": ["Bauarbeiter", "Maurer", "Polier", "Eisenbieger", "Schalungsbauer", "Baustelle"],
-      "tr": ["inşaat işçisi", "duvarcı", "inşaatçı", "kalıpçı", "demirci", "şantiye"],
-      "sh": ["zidar", "građevinski radnik", "gradjevinski radnik", "armirač", "tesar", "gradilište"],
-      "ro": ["zidar", "muncitor în construcții", "muncitor in constructii", "fierar betonist", "șantier", "santier"],
-      "hu": ["kőműves", "építőmunkás", "vasbetonszerelő", "építkezés"],
-      "sl": ["zidar", "gradbeni delavec", "tesar", "gradbišče"],
-      "en": ["construction worker", "bricklayer", "builder", "building site", "construction site"]
+      "de": [
+        "Bauarbeiter",
+        "Maurer",
+        "Polier",
+        "Eisenbieger",
+        "Schalungsbauer",
+        "Baustelle"
+      ],
+      "tr": [
+        "inşaat işçisi",
+        "duvarcı",
+        "inşaatçı",
+        "kalıpçı",
+        "demirci",
+        "şantiye"
+      ],
+      "sh": [
+        "zidar",
+        "građevinski radnik",
+        "gradjevinski radnik",
+        "armirač",
+        "tesar",
+        "gradilište"
+      ],
+      "ro": [
+        "zidar",
+        "muncitor în construcții",
+        "muncitor in constructii",
+        "fierar betonist",
+        "șantier",
+        "santier"
+      ],
+      "hu": [
+        "kőműves",
+        "építőmunkás",
+        "vasbetonszerelő",
+        "építkezés"
+      ],
+      "sl": [
+        "zidar",
+        "gradbeni delavec",
+        "tesar",
+        "gradbišče"
+      ],
+      "en": [
+        "construction worker",
+        "bricklayer",
+        "builder",
+        "building site",
+        "construction site"
+      ]
+    },
+    "arbeitskraefteueberlasser": {
+      "de": [
+        "Leiharbeiter",
+        "Leiharbeiterin",
+        "Leiharbeit",
+        "Zeitarbeit",
+        "Zeitarbeiter",
+        "Personalleasing",
+        "Leasingarbeiter",
+        "Leasingfirma"
+      ],
+      "tr": [
+        "kiralık işçi",
+        "geçici iş ajansı",
+        "leasing firması",
+        "leasing işçisi",
+        "personel leasing"
+      ],
+      "sh": [
+        "radnik preko agencije",
+        "agencijski radnik",
+        "lizing firma",
+        "agencija za privremeno zapošljavanje"
+      ],
+      "ro": [
+        "muncitor prin agenție",
+        "muncitor prin agentie",
+        "agenție de muncă temporară",
+        "agentie de munca temporara"
+      ],
+      "hu": [
+        "kölcsönzött munkavállaló",
+        "munkaerő-kölcsönzés",
+        "munkaerő-kölcsönző"
+      ],
+      "sl": [
+        "agencijski delavec",
+        "agencija za posredovanje dela"
+      ],
+      "en": [
+        "temp worker",
+        "agency worker",
+        "temporary agency work",
+        "staffing agency"
+      ]
+    },
+    "wachorgane-bewachungsgewerbe": {
+      "de": [
+        "Securitymitarbeiter",
+        "Wachmann",
+        "Wachdienst",
+        "Sicherheitsdienst",
+        "Sicherheitsmitarbeiter",
+        "Objektschutz"
+      ],
+      "tr": [
+        "güvenlik görevlisi",
+        "güvenlikçi",
+        "özel güvenlik",
+        "bekçi"
+      ],
+      "sh": [
+        "zaštitar",
+        "zastitar",
+        "čuvar",
+        "cuvar",
+        "obezbeđenje",
+        "osiguranje objekta"
+      ],
+      "ro": [
+        "agent de pază",
+        "agent de paza",
+        "paznic"
+      ],
+      "hu": [
+        "biztonsági őr",
+        "vagyonőr",
+        "portás"
+      ],
+      "sl": [
+        "varnostnik",
+        "varnostna služba"
+      ],
+      "en": [
+        "security guard",
+        "security officer",
+        "security staff",
+        "watchman"
+      ]
+    },
+    "eisen-metallverarbeitendes-gewerbe": {
+      "de": [
+        "Schlosser",
+        "Schweißer",
+        "Metalltechniker",
+        "Elektriker",
+        "Elektroinstallateur",
+        "Installateur",
+        "Heizungstechniker",
+        "Kfz-Mechaniker",
+        "Kfz-Techniker",
+        "Mechatroniker",
+        "Spengler",
+        "Automechaniker"
+      ],
+      "tr": [
+        "kaynakçı",
+        "tesviyeci",
+        "metal işçisi",
+        "elektrikçi",
+        "tesisatçı",
+        "kalorifer tesisatçısı",
+        "oto tamircisi",
+        "araba tamircisi",
+        "otomobil teknisyeni",
+        "sac ustası"
+      ],
+      "sh": [
+        "bravar",
+        "varilac",
+        "zavarivač",
+        "električar",
+        "elektricar",
+        "instalater",
+        "vodoinstalater",
+        "automehaničar",
+        "automehanicar",
+        "limar"
+      ],
+      "ro": [
+        "lăcătuș",
+        "lacatus",
+        "sudor",
+        "electrician",
+        "instalator",
+        "mecanic auto",
+        "tinichigiu"
+      ],
+      "hu": [
+        "lakatos",
+        "hegesztő",
+        "villanyszerelő",
+        "vízvezeték-szerelő",
+        "autószerelő",
+        "bádogos"
+      ],
+      "sl": [
+        "ključavničar",
+        "varilec",
+        "električar",
+        "inštalater",
+        "instalater",
+        "avtomehanik",
+        "klepar"
+      ],
+      "en": [
+        "welder",
+        "metalworker",
+        "electrician",
+        "plumber",
+        "heating engineer",
+        "car mechanic",
+        "auto mechanic",
+        "mechanic"
+      ]
+    },
+    "friseure": {
+      "de": [
+        "Friseur",
+        "Friseurin",
+        "Frisör",
+        "Frisörin",
+        "Barbier",
+        "Friseursalon"
+      ],
+      "tr": [
+        "kuaför",
+        "berber",
+        "kuaför salonu"
+      ],
+      "sh": [
+        "frizer",
+        "frizerka",
+        "berberin",
+        "frizerski salon"
+      ],
+      "ro": [
+        "frizer",
+        "frizeriță",
+        "coafeză",
+        "coafeza",
+        "salon de coafură"
+      ],
+      "hu": [
+        "fodrász",
+        "borbély",
+        "fodrászat"
+      ],
+      "sl": [
+        "frizer",
+        "frizerka",
+        "frizerski salon"
+      ],
+      "en": [
+        "hairdresser",
+        "barber",
+        "hair salon"
+      ]
+    },
+    "fusspfleger-kosmetiker-masseure": {
+      "de": [
+        "Kosmetikerin",
+        "Kosmetiker",
+        "Masseur",
+        "Masseurin",
+        "Fußpfleger",
+        "Fußpflegerin",
+        "Nagelstudio",
+        "Nageldesignerin"
+      ],
+      "tr": [
+        "güzellik uzmanı",
+        "estetisyen",
+        "masör",
+        "masöz",
+        "pedikürcü",
+        "manikürcü",
+        "tırnak salonu"
+      ],
+      "sh": [
+        "kozmetičarka",
+        "kozmeticarka",
+        "maser",
+        "maserka",
+        "pedikerka",
+        "manikirka"
+      ],
+      "ro": [
+        "cosmeticiană",
+        "cosmeticiana",
+        "maseur",
+        "maseuză",
+        "pedichiuristă",
+        "manichiuristă"
+      ],
+      "hu": [
+        "kozmetikus",
+        "masszőr",
+        "pedikűrös",
+        "manikűrös",
+        "műkörmös"
+      ],
+      "sl": [
+        "kozmetičarka",
+        "maser",
+        "maserka",
+        "pedikerka",
+        "manikerka"
+      ],
+      "en": [
+        "beautician",
+        "massage therapist",
+        "masseuse",
+        "nail technician",
+        "pedicurist"
+      ]
+    },
+    "baecker": {
+      "de": [
+        "Bäcker",
+        "Bäckerin",
+        "Bäckerei",
+        "Backstube",
+        "Bäckereiverkäuferin"
+      ],
+      "tr": [
+        "fırıncı",
+        "fırın işçisi",
+        "ekmek fırını",
+        "fırında çalışıyorum"
+      ],
+      "sh": [
+        "pekar",
+        "pekarka",
+        "pekara",
+        "pekarnica"
+      ],
+      "ro": [
+        "brutar",
+        "brutăriță",
+        "brutărie",
+        "brutarie"
+      ],
+      "hu": [
+        "pék",
+        "pékség"
+      ],
+      "sl": [
+        "pekarna"
+      ],
+      "en": [
+        "baker",
+        "bakery"
+      ]
+    },
+    "konditoren": {
+      "de": [
+        "Konditor",
+        "Konditorin",
+        "Konditorei",
+        "Zuckerbäcker"
+      ],
+      "tr": [
+        "pastacı",
+        "pastane"
+      ],
+      "sh": [
+        "slastičar",
+        "poslastičar",
+        "slastičarna",
+        "poslastičarnica"
+      ],
+      "ro": [
+        "cofetar",
+        "cofetărie",
+        "cofetarie"
+      ],
+      "hu": [
+        "cukrász",
+        "cukrászda"
+      ],
+      "sl": [
+        "slaščičar",
+        "slaščičarna"
+      ],
+      "en": [
+        "pastry chef",
+        "confectioner",
+        "patisserie"
+      ]
+    },
+    "speditions-lagereibetriebe": {
+      "alsoGroups": [
+        "handelsarbeiter"
+      ],
+      "de": [
+        "Lagerarbeiter",
+        "Lagerarbeiterin",
+        "Lagerhelfer",
+        "Staplerfahrer",
+        "Kommissionierer",
+        "Lagerist"
+      ],
+      "tr": [
+        "depo işçisi",
+        "depocu",
+        "forklift operatörü",
+        "forkliftçi",
+        "depo elemanı"
+      ],
+      "sh": [
+        "skladištar",
+        "skladistar",
+        "magacioner",
+        "viljuškarista",
+        "viličarist"
+      ],
+      "ro": [
+        "lucrător în depozit",
+        "lucrator in depozit",
+        "stivuitorist",
+        "depozitar"
+      ],
+      "hu": [
+        "raktáros",
+        "targoncás",
+        "raktári dolgozó"
+      ],
+      "sl": [
+        "skladiščnik",
+        "viličarist"
+      ],
+      "en": [
+        "warehouse worker",
+        "forklift driver",
+        "order picker",
+        "warehouse operative"
+      ]
+    },
+    "oesterreichische-post-ag-oepag-tochterunternehmen": {
+      "de": [
+        "Briefträger",
+        "Briefträgerin",
+        "Postler",
+        "Postzusteller",
+        "Post AG"
+      ],
+      "tr": [
+        "postacı"
+      ],
+      "sh": [
+        "poštar",
+        "postar"
+      ],
+      "ro": [
+        "poștaș",
+        "postas"
+      ],
+      "hu": [
+        "postás",
+        "levélkihordó"
+      ],
+      "sl": [
+        "poštar",
+        "postar"
+      ],
+      "en": [
+        "postman",
+        "postwoman",
+        "mail carrier",
+        "postal worker"
+      ]
+    },
+    "landwirtschaftsbetriebe-saisonarbeiter": {
+      "alsoGroups": [
+        "landwirtschaftliche-guts-baeuerl-nichtbaeuerl-betriebe",
+        "landwirtschaftsbetriebe",
+        "landwirtschaftliche-gutsbetriebe",
+        "land-forstwirtschaft-dn-landarbeiter"
+      ],
+      "de": [
+        "Erntehelfer",
+        "Erntehelferin",
+        "Landarbeiter",
+        "Landarbeiterin",
+        "Saisonarbeiter Landwirtschaft",
+        "Feldarbeit",
+        "Bauernhof"
+      ],
+      "tr": [
+        "tarım işçisi",
+        "mevsimlik tarım işçisi",
+        "hasat işçisi",
+        "çiftlik işçisi",
+        "tarlada çalışıyorum"
+      ],
+      "sh": [
+        "berač",
+        "berac",
+        "sezonski radnik u poljoprivredi",
+        "poljoprivredni radnik",
+        "berba"
+      ],
+      "ro": [
+        "culegător",
+        "culegator",
+        "muncitor agricol",
+        "lucrător sezonier agricol",
+        "lucrator sezonier agricol"
+      ],
+      "hu": [
+        "mezőgazdasági idénymunkás",
+        "mezőgazdasági munkás",
+        "szüretelő",
+        "idénymunka mezőgazdaság"
+      ],
+      "sl": [
+        "obiralec",
+        "sezonski delavec v kmetijstvu",
+        "kmetijski delavec"
+      ],
+      "en": [
+        "farm worker",
+        "harvest worker",
+        "seasonal farm worker",
+        "fruit picker",
+        "farmhand"
+      ]
+    },
+    "forstarbeiter-privatwirtschaft": {
+      "alsoGroups": [
+        "land-forstwirtschaft-dn-forstarbeiter"
+      ],
+      "de": [
+        "Forstarbeiter",
+        "Waldarbeiter",
+        "Holzfäller",
+        "Forstwirt"
+      ],
+      "tr": [
+        "orman işçisi",
+        "ağaç kesici",
+        "oduncu"
+      ],
+      "sh": [
+        "šumski radnik",
+        "sumski radnik",
+        "drvosječa",
+        "drvoseča",
+        "sjekač"
+      ],
+      "ro": [
+        "muncitor forestier",
+        "tăietor de lemne",
+        "taietor de lemne",
+        "drujbist"
+      ],
+      "hu": [
+        "erdei munkás",
+        "favágó",
+        "erdész"
+      ],
+      "sl": [
+        "gozdni delavec",
+        "gozdar",
+        "sekač"
+      ],
+      "en": [
+        "forestry worker",
+        "lumberjack",
+        "logger"
+      ]
+    },
+    "gewerbl-gaertner-landschaftsgaertnerbetriebe": {
+      "de": [
+        "Gärtner",
+        "Gärtnerin",
+        "Landschaftsgärtner",
+        "Gartenpflege"
+      ],
+      "tr": [
+        "bahçıvan",
+        "peyzaj işçisi"
+      ],
+      "sh": [
+        "vrtlar",
+        "baštovan",
+        "bastovan",
+        "hortikulturist"
+      ],
+      "ro": [
+        "grădinar",
+        "gradinar",
+        "peisagist"
+      ],
+      "hu": [
+        "kertész",
+        "parkgondozó"
+      ],
+      "sl": [
+        "vrtnar",
+        "vrtnarica"
+      ],
+      "en": [
+        "gardener",
+        "landscaper",
+        "landscape gardener"
+      ]
+    },
+    "maler": {
+      "de": [
+        "Maler",
+        "Anstreicher",
+        "Malerin",
+        "Lackierer"
+      ],
+      "tr": [
+        "boyacı",
+        "badanacı",
+        "inşaat boyacısı"
+      ],
+      "sh": [
+        "moler",
+        "ličilac",
+        "licilac",
+        "farbar"
+      ],
+      "ro": [
+        "zugrav",
+        "vopsitor"
+      ],
+      "hu": [
+        "festő",
+        "szobafestő",
+        "mázoló"
+      ],
+      "sl": [
+        "pleskar",
+        "slikopleskar"
+      ],
+      "en": [
+        "painter",
+        "decorator",
+        "house painter"
+      ]
+    },
+    "tischler-holzgestalter-holz-u-kunststoffverarb-gew": {
+      "de": [
+        "Tischler",
+        "Tischlerin",
+        "Schreiner",
+        "Tischlerei"
+      ],
+      "tr": [
+        "marangoz",
+        "mobilyacı",
+        "doğramacı"
+      ],
+      "sh": [
+        "stolar",
+        "stolarija"
+      ],
+      "ro": [
+        "tâmplar",
+        "tamplar",
+        "tâmplărie"
+      ],
+      "hu": [
+        "asztalos",
+        "bútorasztalos"
+      ],
+      "sl": [
+        "mizar",
+        "mizarstvo"
+      ],
+      "en": [
+        "carpenter",
+        "joiner",
+        "cabinet maker"
+      ]
+    },
+    "dachdeckergewerbe": {
+      "de": [
+        "Dachdecker",
+        "Dachdeckerin"
+      ],
+      "tr": [
+        "çatı ustası",
+        "çatıcı"
+      ],
+      "sh": [
+        "krovopokrivač",
+        "krovopokrivac",
+        "krovnjak"
+      ],
+      "ro": [
+        "acoperișar",
+        "acoperisar",
+        "dulgher acoperiș"
+      ],
+      "hu": [
+        "tetőfedő"
+      ],
+      "sl": [
+        "krovec"
+      ],
+      "en": [
+        "roofer"
+      ]
     }
   }
 }
