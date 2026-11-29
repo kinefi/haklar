@@ -11,32 +11,29 @@ on:
 permissions:
   contents: read
 
-# Aynı anda tek çalışma; yarıda kalan bir yayını iptal etmemek için cancel-in-progress kapalı.
 concurrency:
   group: "pages-and-update"
   cancel-in-progress: false
 
 jobs:
-  # 1. iş: verileri günceller, commit'ler, siteyi hazırlayıp "github-pages" artifact'ı olarak yükler.
   update-and-build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.12"
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "26"
 
-      # Birkaç KV sayfası okunamazsa betik önceki kayıtları korur ve yalnızca çok sayıda hata olursa başarısız olur.
       - name: Update collective agreements catalog
         run: python3 scripts/update-kv-catalog.py
 
@@ -66,17 +63,12 @@ jobs:
             echo "No changes to commit."
           fi
 
-      # Arama motorları için konu/rehber sayfaları + sitemap.xml + robots.txt (depoya eklenmez, .gitignore).
       - name: Build static topic pages
         run: node scripts/build-static-pages.mjs
 
-      # Yayın aynı işte, güncellenmiş dosyalarla yapılır. (Önceden ayrı iş, güncellemeden önceki commit'i
-      # yayınlıyordu; yeni veri ancak bir sonraki çalışmada siteye çıkıyordu.)
       - name: Setup Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v6
 
-      # Yalnızca sitenin dosyaları yayınlanır (scripts/, tests/, docs/ ve .github/ yayına girmez).
-      # Önceden depo kökü (".") yükleniyordu; artifact gereksiz büyüyordu.
       - name: Stage site files
         run: |
           rm -rf _site && mkdir _site
@@ -87,13 +79,10 @@ jobs:
 
       - name: Upload artifact
         id: upload
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
-  # 2. iş: artifact'ı yayınlar. actions/deploy-pages belgelerindeki önerilen yapı (ayrı iş, needs ile).
-  # Yükleme ve yayın aynı işteyken deploy-pages artifact'ı bulamıyordu ("Found 0 artifact(s)").
-  # Artifact güncellenmiş dosyaları içerdiği için ayrı iş eski commit'i yayınlamaz.
   deploy:
     needs: update-and-build
     runs-on: ubuntu-latest
