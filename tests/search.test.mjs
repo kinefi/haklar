@@ -4,6 +4,8 @@ import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
 
+import { UI_LANGUAGES, TERM_LANGUAGES } from "./languages.mjs";
+
 const require = createRequire(import.meta.url);
 const { createEngine } = require("../assets/semantic.js");
 const { rank } = require("../assets/search-retriever.js");
@@ -64,7 +66,7 @@ test("aynı sözleşme tekrarlanmaz", () => {
 });
 
 test("GLB hiçbir içerikte geçmez", () => {
-  for (const f of ["tr", "hr", "sr", "bs", "ro", "hu", "sl", "de", "en"]) {
+  for (const f of UI_LANGUAGES) {
     assert.ok(!/GLB|Linksblock/.test(readFileSync(new URL(`../content/${f}.json`, import.meta.url), "utf8")), f);
   }
   assert.ok(!/GLB|Linksblock/.test(readFileSync(new URL("../content/search-index.json", import.meta.url), "utf8")));
@@ -79,7 +81,7 @@ test("concepts.json: yapı geçerli, her dilde terim var, related kimlikleri mev
   const { concepts } = read("content/concepts.json");
   for (const [id, def] of Object.entries(concepts)) {
     assert.ok(def.display?.length, `${id}: display boş`);
-    for (const lang of ["de", "tr", "sh", "ro", "hu", "sl", "en"]) {
+    for (const lang of TERM_LANGUAGES) {
       assert.ok(def.terms[lang]?.length, `${id}: ${lang} terimi yok`);
     }
     for (const r of def.related) assert.ok(concepts[r], `${id}: bilinmeyen related ${r}`);
@@ -106,7 +108,7 @@ test("card-meta.json yalnızca var olan kartları içerir; tarihler geçerli", (
   }
 });
 
-test("sihirbaz: her sektör ve her sektör etiketi 9 dilde, en az 3 sözleşmeye ulaşır (güvenlik: 1)", () => {
+test("sihirbaz: her sektör ve her sektör etiketi tüm dillerde, en az 3 sözleşmeye ulaşır (güvenlik: 1)", () => {
   const sectors = ["hospitality", "retail", "construction", "industry", "transport", "care_social", "cleaning", "crafts", "agriculture", "security"];
   const { words } = require("../assets/common.js");
   const ui = read("content/shared-ui.json");
@@ -135,12 +137,12 @@ test("yeni kavramlar: günlük ifadeler doğru kavrama gider", () => {
   }
 });
 
-test("arayüz metinleri: 'bulamadım' bildirimi ve sözleşme bulma rehberi 9 dilde", async () => {
+test("arayüz metinleri: 'bulamadım' bildirimi ve sözleşme bulma rehberi tüm dillerde", async () => {
   const { readFileSync } = await import("node:fs");
   const shared = JSON.parse(readFileSync(new URL("../content/shared-ui.json", import.meta.url), "utf8"));
   const keys = ["reportMiss", "reportLink", "reportNote", "reportPrompt",
     "finderHowTitle", "finderHow1", "finderHow2", "finderHow3", "finderHow4", "finderHowLink"];
-  for (const lang of ["tr", "hr", "sr", "bs", "ro", "hu", "sl", "de", "en"]) {
+  for (const lang of UI_LANGUAGES) {
     for (const key of keys) assert.ok(shared[lang]?.[key], `${lang}.${key}`);
   }
 });

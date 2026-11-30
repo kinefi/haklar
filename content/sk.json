@@ -1,0 +1,286 @@
+{
+  "brand": "Moje práva v práci",
+  "guideLink": "Moje práva v práci",
+  "payLink": "Mzda a dane",
+  "languageLabel": "Vyber jazyk",
+  "catalogLink": "Kolektívne zmluvy",
+  "eyebrow": "Rakúsko · Pracovný život",
+  "title": "Poznaj svoje práva v práci.",
+  "intro": "Krátke a jasné informácie. Otvor kartu, ak chceš podrobnosti a výnimky.",
+  "tip": "Otvor kartu pre podrobnosti",
+  "sectionTitle": "Časté otázky",
+  "sectionIntro": "Pravidlá sa môžu líšiť podľa odvetvia a kolektívnej zmluvy.",
+  "helpTitle": "Máš problém?",
+  "helpText": "Uschovaj si svoje dokumenty a požiadaj o bezplatnú poradu. Pýtaj sa skôr, ako podpíšeš niečo, čomu nerozumieš.",
+  "disclaimer": "Táto stránka poskytuje všeobecné informácie, nie právne poradenstvo. O svojej situácii sa poraď s Arbeiterkammer (AK, Komora práce) alebo s odborovou organizáciou.",
+  "footer": "Zdroje: Arbeiterkammer (AK), Österreichischer Gewerkschaftsbund (ÖGB), kollektivvertrag.at a RIS. Pravidlá sa môžu meniť; aktuálne informácie ti dá zástupca zamestnancov na pracovisku, odborová organizácia alebo zdroj. RIS zverejňuje oficiálne rakúske zákony v nemčine.",
+  "open": "Otvoriť podrobnosti",
+  "close": "Zavrieť podrobnosti",
+  "sources": "Zdroje",
+  "helpLinks": [
+    {
+      "label": "AK Štajersko",
+      "url": "https://stmk.arbeiterkammer.at/ueberuns/kontakt/Kontakt.html"
+    },
+    {
+      "label": "ÖGB",
+      "url": "https://www.oegb.at/themen/arbeitsrecht"
+    },
+    {
+      "label": "RIS · Rakúske zákony (v nemčine)",
+      "url": "https://www.ris.bka.gv.at/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Kolektívne zmluvy",
+      "teaser": "Skontroluj minimálnu mzdu a pracovné podmienky.",
+      "intro": "Kolektívne zmluvy (Kollektivvertrag) určujú v mnohých odvetviach minimálnu mzdu a pracovné podmienky.",
+      "bullets": [
+        "Ktorá zmluva platí, závisí hlavne od odvetvia zamestnávateľa a od tvojej kategórie zamestnanca. Opýtaj sa zamestnávateľa, ktorá platí pre teba.",
+        "Hľadaj podľa odvetvia, regiónu a druhu zamestnania. Samotný názov tvojej pozície nemusí stačiť na nájdenie správnej zmluvy.",
+        "Rakúsko nemá jednu zákonnú minimálnu mzdu pre všetkých. Pozri si mzdovú tabuľku v platnej zmluve.",
+        "13. a 14. plat dostávajú zamestnanci v mnohých odvetviach podľa kolektívnej alebo pracovnej zmluvy; zákon ich automaticky nezaručuje každému."
+      ],
+      "links": [
+        {
+          "label": "Hľadať všetky zmluvy · kollektivvertrag.at",
+          "url": "https://www.kollektivvertrag.at/"
+        },
+        {
+          "label": "Vyhľadávanie kolektívnych zmlúv · WKO",
+          "url": "https://www.wko.at/oe/kollektivvertraege"
+        },
+        {
+          "label": "AK · Pracovné právo",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        }
+      ],
+      "id": "collective-agreements"
+    },
+    {
+      "title": "Pracovný čas",
+      "teaser": "Zapisuj si, kedy začínaš a končíš prácu.",
+      "intro": "Zákonný štandard je 40 hodín týždenne a 8 hodín denne. Mnohé kolektívne zmluvy určujú menej; bežných je 38,5 hodiny.",
+      "bullets": [
+        "38,5 hodiny neplatí pre každého. Pracovný čas závisí od kolektívnej zmluvy odvetvia a od kategórie zamestnanca. Pri niektorých prácach platia aj osobitné pravidlá pre zmeny.",
+        "Zamestnávateľ musí evidovať pracovný čas. Veď si aj vlastné záznamy a požiadaj o kópiu.",
+        "Ak pracuješ viac ako 6 hodín denne, spravidla máš nárok na prestávku najmenej 30 minút.",
+        "Medzi zmenami je spravidla 11-hodinový odpočinok. Niektoré odvetvia majú výnimky a pravidlá o náhradnom odpočinku."
+      ],
+      "links": [
+        {
+          "label": "AK · Pracovný čas",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "working-hours"
+    },
+    {
+      "title": "Nadčasy a prestávky",
+      "teaser": "Práca navyše sa musí vyrovnať.",
+      "intro": "Práca navyše nemá zostať nezaplatená. Zapisuj si hodiny a pokyny nadriadeného.",
+      "bullets": [
+        "Za nadčas máš spravidla nárok aspoň na 50 % príplatok alebo na zodpovedajúce náhradné voľno. Kolektívna zmluva môže dať viac.",
+        "Existujú zákonné limity a výnimky. Všeobecné maximum vrátane nadčasov je 12 hodín denne a 60 hodín týždenne; dlhodobý priemer je zvyčajne najviac 48 hodín týždenne.",
+        "Pri práci na čiastočný úväzok nie sú hodiny navyše vždy nadčasom v právnom zmysle. Môžu platiť iné pravidlá.",
+        "Uschovaj si výplatné pásky, rozpisy zmien a záznamy o pracovnom čase."
+      ],
+      "links": [
+        {
+          "label": "AK · Pracovný čas",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "overtime"
+    },
+    {
+      "title": "Dovolenka a sviatky",
+      "teaser": "Skontroluj si dovolenku a mzdu za sviatky.",
+      "intro": "Väčšina zamestnancov má nárok na 5 týždňov platenej dovolenky ročne.",
+      "bullets": [
+        "Pri päťdňovom pracovnom týždni je to zvyčajne 25 pracovných dní. Za určitých podmienok sa nárok po dlhšom odpracovanom čase zvýši na 6 týždňov.",
+        "Termín dovolenky sa dohodni so zamestnávateľom. Nečerpaj dovolenku bez súhlasu; nevyčerpané dni automaticky nepropadajú.",
+        "Ak vo sviatok nepracuješ, mzda ti zvyčajne ide ďalej. Osobitné pravidlá pre prácu vo sviatok závisia od zákona a kolektívnej zmluvy.",
+        "Keď pracovný pomer skončí, môžeš mať nárok na preplatenie nevyčerpanej dovolenky."
+      ],
+      "links": [
+        {
+          "label": "AK · Dovolenka",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Urlaub/index.html"
+        }
+      ],
+      "id": "leave"
+    },
+    {
+      "title": "PN a voľno na ošetrovanie",
+      "teaser": "Oznám to zamestnávateľovi čo najskôr.",
+      "intro": "Ak nemôžeš pracovať, bezodkladne to oznám zamestnávateľovi.",
+      "bullets": [
+        "Zamestnávateľ môže žiadať lekárske potvrdenie už od prvého dňa. Zariaď si ho včas.",
+        "Počas choroby ti môže mzda istý čas ďalej plynúť. Ako dlho, závisí od odpracovaných rokov a od tvojej situácie.",
+        "Pflegefreistellung je krátkodobé platené voľno na ošetrovanie. Pflegekarenz a Pflegeteilzeit sú samostatné, dlhšie formy voľna alebo skráteného úväzku kvôli starostlivosti. Požiadaj AK, aby preverila podmienky pre tvoj prípad.",
+        "Uschovaj si správy zamestnávateľovi a lekárske dokumenty."
+      ],
+      "links": [
+        {
+          "label": "AK · Pracovné právo",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        },
+        {
+          "label": "RIS · Rakúske zákony (v nemčine)",
+          "url": "https://www.ris.bka.gv.at/"
+        }
+      ],
+      "id": "care"
+    },
+    {
+      "title": "Nástup do práce, mzda a odchod z práce",
+      "teaser": "Vyžiadaj si kópie dokumentov a uschovaj ich.",
+      "intro": "Ešte pred nástupom si over mzdu, pracovný čas a povinnosti.",
+      "bullets": [
+        "Zamestnávateľ ťa musí prihlásiť do sociálneho poistenia ešte pred nástupom. Vyžiadaj si kópiu prihlášky.",
+        "Ak nemáš písomnú pracovnú zmluvu, zamestnávateľ ti musí dať Dienstzettel (písomný doklad o podstatných podmienkach práce). Pýtaj sa skôr, ako podpíšeš niečo, čomu nerozumieš.",
+        "Kontroluj výplatné pásky a platby na účet. Ak ti chýba mzda, pýtaj sa písomne a uschovaj si záznamy.",
+        "Pri výpovedi zo strany zamestnávateľa alebo z tvojej strany môžu platiť výpovedné lehoty a formálne pravidlá. Obráť sa na AK alebo odbory skôr, ako uplynie lehota."
+      ],
+      "links": [
+        {
+          "label": "AK · Pracovné právo",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        }
+      ],
+      "id": "employment"
+    },
+    {
+      "id": "sonderzahlungen",
+      "title": "Prémie, 13. a 14. plat (Sonderzahlungen)",
+      "teaser": "Skontroluj pravidlá pre Urlaubsgeld a Weihnachtsgeld.",
+      "intro": "V Rakúsku 13. plat (Urlaubsgeld, príspevok na dovolenku) a 14. plat (Weihnachtsgeld, vianočný príspevok) upravujú kolektívne zmluvy (KV) alebo pracovné zmluvy, nie všeobecný zákon.",
+      "keywords": [
+        "prémia",
+        "13. plat",
+        "14. plat",
+        "sonderzahlungen",
+        "urlaubsgeld",
+        "weihnachtsgeld"
+      ],
+      "bullets": [
+        "Väčšina kolektívnych zmlúv dáva zamestnancom nárok na dve mimoriadne platby ročne (zvyčajne v lete a v novembri/decembri).",
+        "Ak si nepracoval celý kalendárny rok, mimoriadne platby sa počítajú pomerne (Aliquotierung).",
+        "V rámci ročnej šestiny (Jahressechstel) sa 13. a 14. plat zdaňujú výrazne nižšou sadzbou ako bežná mesačná mzda.",
+        "Pozri si v kolektívnej zmluve pravidlá o vrátení peňazí pri neoprávnenom odchode z práce alebo pri okamžitom prepustení (Entlassung)."
+      ],
+      "links": [
+        {
+          "label": "AK · Urlaubsgeld a Weihnachtsgeld",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitsentgelt/Urlaubs-_und_Weihnachtsgeld.html"
+        }
+      ]
+    },
+    {
+      "id": "vorsorge",
+      "title": "Odchodné a Vorsorgekasse (Abfertigung Neu)",
+      "teaser": "Sleduj 1,53 % príspevok, ktorý za teba platí zamestnávateľ.",
+      "intro": "Pri všetkých pracovných zmluvách uzavretých od roku 2003 platí zamestnávateľ mesačné príspevky do zamestnaneckého zabezpečovacieho fondu (Betriebliche Vorsorgekasse).",
+      "keywords": [
+        "vorsorge",
+        "vorsorgekasse",
+        "odchodné",
+        "abfertigung neu"
+      ],
+      "bullets": [
+        "Od druhého mesiaca zamestnania platí zamestnávateľ do fondu 1,53 % z tvojej hrubej mzdy (vrátane mimoriadnych platieb), bez zrážky z tvojho platu.",
+        "Nasporená suma sa nikdy nestratí, ani keď dáš výpoveď sám; zostáva investovaná na tvojom účte vo fonde.",
+        "Na vyplatenie v hotovosti treba aspoň 3 roky (36 mesiacov) príspevkov a ukončenie pracovného pomeru, ktoré na to dáva nárok (napr. výpoveď od zamestnávateľa alebo ukončenie dohodou).",
+        "Každý rok dostaneš výpis z účtu, kde vidíš, v ktorej Vorsorgekasse sú tvoje peniaze a aký je aktuálny zostatok."
+      ],
+      "links": [
+        {
+          "label": "AK · Abfertigung Neu",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/abfertigung/Abfertigung_neu.html"
+        }
+      ]
+    },
+    {
+      "id": "termination",
+      "title": "Výpoveď a okamžité prepustenie (Kündigung & Entlassung)",
+      "teaser": "Nikdy nič nepodpisuj narýchlo a pod tlakom.",
+      "intro": "Pracovný pomer môže skončiť výpoveďou od zamestnávateľa (Kündigung), okamžitým prepustením (Entlassung), tvojou výpoveďou alebo dohodou (einvernehmliche Lösung).",
+      "keywords": [
+        "výpoveď",
+        "vyhodili ma",
+        "ukončenie pracovného pomeru",
+        "kundigung",
+        "entlassung",
+        "výpovedná lehota"
+      ],
+      "bullets": [
+        "Nepodpisuj dohodu o ukončení (einvernehmliche Lösung) pod tlakom; podpisom sa spravidla vzdávaš práva napadnúť ukončenie pracovného pomeru.",
+        "Zamestnávateľ musí dodržať zákonné alebo kolektívnou zmluvou určené výpovedné lehoty (Kündigungsfristen) a výpovedné termíny.",
+        "Lehoty na napadnutie neoprávnenej výpovede sú veľmi krátke (často 1 až 2 týždne) — hneď sa obráť na AK alebo odbory.",
+        "Skontroluj poslednú výplatnú pásku, preplatenie nevyčerpanej dovolenky (Urlaubsersatzleistung) a pracovný posudok (Dienstzeugnis) a čo najskôr sa prihlás na AMS (úrad práce)."
+      ],
+      "links": [
+        {
+          "label": "AK · Skončenie pracovného pomeru",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/beendigung/index.html"
+        }
+      ]
+    },
+    {
+      "title": "Pracovné oblečenie a čas na prezlečenie",
+      "teaser": "Povinné prezliekanie sa môže rátať do pracovného času.",
+      "intro": "Ak zamestnávateľ vyžaduje konkrétne oblečenie alebo ochranné pomôcky a musíš sa prezliekať v práci, čas na prezlečenie sa môže rátať do pracovného času.",
+      "bullets": [
+        "Neplatí to automaticky pri každej práci. Dôležité je, či je oblečenie povinné a či sa musíš prezliekať na pracovisku.",
+        "Zapisuj si čas na prezlečenie, ako aj začiatok a koniec práce.",
+        "Kolektívna zmluva alebo pravidlá na pracovisku môžu pridať podmienky. Opýtaj sa AK alebo odborov na svoju situáciu."
+      ],
+      "links": [
+        {
+          "label": "AK · Pracovný čas",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "workwear"
+    },
+    {
+      "title": "Deti a rodinné práva",
+      "teaser": "Skontroluj ochranu matiek, rodičovskú dovolenku a rodinné dávky.",
+      "intro": "Keď máš dieťa, môžeš mať nárok na rôzne druhy voľna a rodinné dávky.",
+      "bullets": [
+        "Mutterschutz (ochrana matky), Elternkarenz (rodičovská dovolenka) a Elternteilzeit (rodičovský čiastočný úväzok) sú rôzne práva. Platia lehoty na oznámenie; skôr ako pošleš zamestnávateľovi písomné oznámenie, opýtaj sa AK.",
+        "Kinderbetreuungsgeld (príspevok na starostlivosť o dieťa) a Familienbeihilfe (prídavky na deti) sú samostatné rodinné dávky. Nárok môže závisieť od bydliska a ďalších podmienok.",
+        "Papamonat (otcovský mesiac) a voľno na starostlivosť o dieťa majú osobitné podmienky. Aktuálne pravidlá si over na AK."
+      ],
+      "links": [
+        {
+          "label": "AK · Rodina a práca",
+          "url": "https://www.arbeiterkammer.at/beratung/berufundfamilie/index.html"
+        }
+      ],
+      "id": "family"
+    },
+    {
+      "title": "Dane a výplatné pásky",
+      "teaser": "Skontroluj, či ti nepatrí vrátenie dane.",
+      "intro": "Z mzdy sa ti strháva daň a odvody na sociálne poistenie. Pravidelne kontroluj výplatnú pásku.",
+      "bullets": [
+        "Cez Arbeitnehmerveranlagung (ročné zúčtovanie dane zamestnanca) môžeš dostať späť časť preplatenej dane zo mzdy.",
+        "Daňové výhody ako Familienbonus a Pendlerpauschale (paušál pre dochádzajúcich) závisia od splnenia podmienok a nie sú automatické pre každého.",
+        "Hrubá mzda, čistá mzda, daň a odvody na sociálne poistenie sú rôzne položky. Ak nerozumieš výplatnej páske, opýtaj sa AK."
+      ],
+      "links": [
+        {
+          "label": "AK · Dane a príjem",
+          "url": "https://www.arbeiterkammer.at/beratung/steuerundeinkommen/index.html"
+        }
+      ],
+      "id": "tax"
+    }
+  ],
+  "searchLabel": "Hľadaj tému alebo kľúčové slovo",
+  "searchPlaceholder": "Napr. 13. plat, odchodné, výpoveď, daňové pásmo...",
+  "noResults": "Nenašli sa žiadne zodpovedajúce témy."
+}

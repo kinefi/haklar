@@ -15,8 +15,7 @@ const runtimeEngine = createEngine(conceptsData); // haritasız: yeni başlıkla
 const golden = read("tests/golden-queries.json");
 const { agreements } = read("content/collective-agreements.json");
 
-const UI_LANGUAGES = ["tr", "hr", "sr", "bs", "ro", "hu", "sl", "de", "en"];
-const TERM_LANGUAGES = ["de", "tr", "sh", "ro", "hu", "sl", "en"];
+import { UI_LANGUAGES, TERM_LANGUAGES } from "./languages.mjs";
 
 test("altın sorgular: beklenen kavramlar bulunur, bilinen yanlış eşleşmeler olmaz", () => {
   const failures = [];

@@ -1,0 +1,287 @@
+{
+  "brand": "Meine Rechte bei der Arbeit",
+  "guideLink": "Meine Rechte",
+  "payLink": "Lohn und Steuer",
+  "languageLabel": "Sprache wählen",
+  "catalogLink": "Kollektivverträge",
+  "eyebrow": "Österreich · Arbeitsleben",
+  "title": "Meine Rechte bei der Arbeit.",
+  "intro": "Kurze und klare Informationen. Öffne eine Karte. Dort findest du Details und Ausnahmen.",
+  "tip": "Karten öffnen für Details",
+  "sectionTitle": "Häufige Fragen",
+  "sectionIntro": "Die Regeln sind nicht überall gleich. Sie hängen von der Branche und vom Kollektivvertrag ab.",
+  "helpTitle": "Hast du ein Problem?",
+  "helpText": "Heb alle Papiere gut auf. Hol dir kostenlose Beratung. Verstehst du ein Papier nicht? Dann frag zuerst nach. Unterschreib erst danach.",
+  "disclaimer": "Diese Seite gibt dir allgemeine Informationen. Sie ist keine Rechtsberatung. Sprich über deinen Fall mit der Arbeiterkammer (AK) oder mit einer Gewerkschaft.",
+  "footer": "Quellen: Arbeiterkammer (AK), Österreichischer Gewerkschaftsbund (ÖGB), kollektivvertrag.at und RIS. Regeln können sich ändern. Aktuelle Informationen bekommst du beim Betriebsrat, bei der Gewerkschaft oder bei der Quelle. RIS zeigt die offiziellen österreichischen Gesetze auf Deutsch.",
+  "open": "Details öffnen",
+  "close": "Details schließen",
+  "sources": "Quellen",
+  "helpLinks": [
+    {
+      "label": "AK Steiermark",
+      "url": "https://stmk.arbeiterkammer.at/ueberuns/kontakt/Kontakt.html"
+    },
+    {
+      "label": "ÖGB",
+      "url": "https://www.oegb.at/themen/arbeitsrecht"
+    },
+    {
+      "label": "RIS · Österreichisches Recht",
+      "url": "https://www.ris.bka.gv.at/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Kollektivvertrag",
+      "teaser": "Prüf deinen Mindestlohn und deine Arbeitsbedingungen.",
+      "intro": "Viele Branchen haben einen Kollektivvertrag (KV). Das ist ein Vertrag für eine ganze Branche. Er regelt den Mindestlohn und andere Arbeitsbedingungen.",
+      "bullets": [
+        "Welcher Kollektivvertrag gilt für dich? Das hängt vor allem von der Branche der Firma ab. Es hängt auch von deiner Beschäftigungsgruppe ab (zum Beispiel Arbeiter:in oder Angestellte). Frag deinen Arbeitgeber.",
+        "Such nach Branche, Region und Art der Arbeit. Dein Beruf allein reicht oft nicht.",
+        "In Österreich gibt es keinen gesetzlichen Mindestlohn für alle. Schau in die Lohntabelle von deinem Kollektivvertrag.",
+        "In vielen Branchen gibt es ein 13. und 14. Gehalt. Das steht im Kollektivvertrag oder im Arbeitsvertrag. Das Gesetz garantiert es nicht automatisch für alle."
+      ],
+      "links": [
+        {
+          "label": "Alle Kollektivverträge suchen · kollektivvertrag.at",
+          "url": "https://www.kollektivvertrag.at/"
+        },
+        {
+          "label": "Kollektivverträge suchen · WKO",
+          "url": "https://www.wko.at/oe/kollektivvertraege"
+        },
+        {
+          "label": "AK · Arbeitsrecht",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        }
+      ],
+      "id": "collective-agreements"
+    },
+    {
+      "title": "Arbeitszeit",
+      "teaser": "Schreib auf, wann du anfängst und wann du aufhörst.",
+      "intro": "Laut Gesetz ist die normale Arbeitszeit 40 Stunden pro Woche. Pro Tag sind es 8 Stunden. In vielen Kollektivverträgen ist es weniger. Oft sind es 38,5 Stunden.",
+      "bullets": [
+        "38,5 Stunden gelten nicht für alle. Die Arbeitszeit hängt vom Kollektivvertrag ab. Wichtig sind die Branche und deine Beschäftigungsgruppe. Für manche Jobs gibt es besondere Regeln.",
+        "Der Arbeitgeber muss deine Arbeitszeit aufschreiben. Schreib sie auch selbst auf. Verlang eine Kopie von seinen Aufzeichnungen.",
+        "Arbeitest du mehr als 6 Stunden am Tag? Dann hast du meistens das Recht auf eine Pause. Die Pause dauert mindestens 30 Minuten.",
+        "Zwischen zwei Arbeitstagen hast du grundsätzlich mindestens 11 Stunden Ruhezeit (Zeit ohne Arbeit). In manchen Branchen gibt es Ausnahmen. Dann bekommst du die Ruhezeit später zurück."
+      ],
+      "links": [
+        {
+          "label": "AK · Arbeitszeit",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "working-hours"
+    },
+    {
+      "title": "Überstunden und Pausen",
+      "teaser": "Für extra Stunden bekommst du einen Ausgleich.",
+      "intro": "Extra Arbeit darf nicht einfach unbezahlt bleiben. Schreib deine Stunden auf. Schreib auch auf, wer dir die Arbeit angeschafft hat.",
+      "bullets": [
+        "Für Überstunden bekommst du meistens mindestens 50 Prozent mehr Geld (Zuschlag). Oder du bekommst dafür mehr Freizeit. Der Kollektivvertrag kann mehr vorsehen.",
+        "Das Gesetz hat Höchstgrenzen. Es gibt auch Ausnahmen. Meistens gilt: höchstens 12 Stunden pro Tag und 60 Stunden pro Woche. Über eine längere Zeit gerechnet sind es meistens höchstens 48 Stunden pro Woche im Durchschnitt.",
+        "Arbeitest du Teilzeit? Dann sind extra Stunden nicht immer Überstunden im Sinn vom Gesetz. Dann können andere Regeln gelten.",
+        "Heb deine Lohnzettel auf. Heb auch Dienstpläne und deine Aufzeichnungen über die Arbeitszeit auf."
+      ],
+      "links": [
+        {
+          "label": "AK · Arbeitszeit",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "overtime"
+    },
+    {
+      "title": "Urlaub und Feiertage",
+      "teaser": "Prüf deine Urlaubstage und deinen Lohn an Feiertagen.",
+      "intro": "Die meisten Beschäftigten haben 5 Wochen bezahlten Urlaub pro Jahr.",
+      "bullets": [
+        "Arbeitest du 5 Tage pro Woche? Dann sind das meistens 25 Arbeitstage. Nach langer Zeit in einer Firma können es 6 Wochen werden. Dafür gibt es bestimmte Bedingungen.",
+        "Mach den Termin für deinen Urlaub mit dem Arbeitgeber aus. Geh nicht ohne seine Zustimmung auf Urlaub. Urlaubstage, die du nicht genommen hast, verfallen nicht automatisch.",
+        "Arbeitest du an einem Feiertag nicht? Dann bekommst du meistens trotzdem deinen Lohn. Arbeitest du an einem Feiertag? Dann gelten besondere Regeln. Sie stehen im Gesetz und im Kollektivvertrag.",
+        "Endet deine Arbeit? Dann kann dir Geld für Urlaubstage zustehen, die du nicht genommen hast."
+      ],
+      "links": [
+        {
+          "label": "AK · Urlaub",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Urlaub/index.html"
+        }
+      ],
+      "id": "leave"
+    },
+    {
+      "title": "Krankheit und Pflegefreistellung",
+      "teaser": "Melde dich sofort krank.",
+      "intro": "Kannst du nicht arbeiten? Dann sag es sofort deinem Arbeitgeber.",
+      "bullets": [
+        "Der Arbeitgeber kann schon ab dem ersten Tag eine Bestätigung vom Arzt oder von der Ärztin verlangen. Hol sie dir rechtzeitig.",
+        "Bist du krank (im Krankenstand)? Dann bekommst du deinen Lohn für eine bestimmte Zeit weiter. Wie lange, hängt zum Beispiel davon ab, wie lange du schon in der Firma bist. Es hängt auch von deinem Fall ab.",
+        "Pflegefreistellung heißt: Du bekommst kurz bezahlt frei, um einen Menschen zu pflegen. Pflegekarenz und Pflegeteilzeit sind etwas anderes. Damit bekommst du für längere Zeit frei oder arbeitest weniger. Lass die Bedingungen bei der AK prüfen.",
+        "Heb deine Nachrichten an den Arbeitgeber auf. Heb auch deine Papiere vom Arzt auf."
+      ],
+      "links": [
+        {
+          "label": "AK · Arbeitsrecht",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        },
+        {
+          "label": "RIS · Österreichische Gesetze",
+          "url": "https://www.ris.bka.gv.at/"
+        }
+      ],
+      "id": "care"
+    },
+    {
+      "title": "Arbeitsbeginn, Lohn und Kündigung",
+      "teaser": "Lass dir Kopien geben und heb sie auf.",
+      "intro": "Kläre vor dem ersten Arbeitstag: Wie viel Lohn bekommst du? Wie lange arbeitest du? Was sind deine Aufgaben?",
+      "bullets": [
+        "Der Arbeitgeber muss dich bei der Sozialversicherung anmelden. Das muss vor deinem ersten Arbeitstag passieren. Verlang eine Kopie von der Anmeldung.",
+        "Hast du keinen schriftlichen Arbeitsvertrag? Dann muss dir der Arbeitgeber einen Dienstzettel geben. Das ist ein Papier mit deinen wichtigsten Arbeitsbedingungen. Verstehst du etwas nicht? Dann frag nach, bevor du unterschreibst.",
+        "Prüf deine Lohnzettel und die Zahlungen auf dein Konto. Fehlt Geld? Dann frag schriftlich nach. Heb deine Aufzeichnungen auf.",
+        "Kündigt dich dein Arbeitgeber? Oder kündigst du selbst? Dann kann es Fristen geben. Es kann auch Regeln für die Form geben (zum Beispiel schriftlich). Frag rechtzeitig bei der AK oder bei einer Gewerkschaft nach."
+      ],
+      "links": [
+        {
+          "label": "AK · Arbeitsrecht",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        }
+      ],
+      "id": "employment"
+    },
+    {
+      "id": "sonderzahlungen",
+      "title": "Bonus, 13. und 14. Gehalt (Sonderzahlungen)",
+      "teaser": "Prüf die Regeln für Urlaubsgeld und Weihnachtsgeld.",
+      "intro": "In Österreich gibt es oft ein 13. Gehalt (Urlaubsgeld) und ein 14. Gehalt (Weihnachtsgeld). Man nennt sie Sonderzahlungen. Sie stehen nicht im Gesetz. Sie stehen im Kollektivvertrag (KV) oder im Arbeitsvertrag.",
+      "keywords": [
+        "bonus",
+        "sonderzahlung",
+        "urlaubsgeld",
+        "weihnachtsgeld",
+        "13. gehalt",
+        "14. gehalt",
+        "pramie"
+      ],
+      "bullets": [
+        "In den meisten Branchen schreibt der KV zwei Sonderzahlungen pro Jahr vor. Meistens kommen sie im Sommer und im November oder Dezember.",
+        "Hast du nicht das ganze Kalenderjahr gearbeitet? Dann bekommst du nur einen Teil der Sonderzahlungen. Man sagt dazu „aliquot“.",
+        "Für Urlaubsgeld und Weihnachtsgeld zahlst du viel weniger Steuer als für deinen normalen Lohn. Das gilt bis zu einer Grenze (Jahressechstel).",
+        "Kündigst du ohne guten Grund sofort (unberechtigter Austritt)? Oder wirst du entlassen? Dann musst du vielleicht Geld zurückzahlen. Prüf das in deinem KV."
+      ],
+      "links": [
+        {
+          "label": "AK · Urlaubsgeld und Weihnachtsgeld",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitsentgelt/Urlaubs-_und_Weihnachtsgeld.html"
+        }
+      ]
+    },
+    {
+      "id": "vorsorge",
+      "title": "Abfertigung Neu & Vorsorgekasse",
+      "teaser": "Dein Arbeitgeber zahlt 1,53 % ein. Prüf das.",
+      "intro": "Hast du ab 2003 bei einer Firma angefangen? Dann zahlt dein Arbeitgeber jeden Monat Geld in eine Vorsorgekasse ein. Das ist die Abfertigung Neu (Geld für dich, wenn die Arbeit endet).",
+      "keywords": [
+        "vorsorge",
+        "vorsorgekasse",
+        "abfertigung",
+        "abfertigung neu",
+        "bvk"
+      ],
+      "bullets": [
+        "Der Arbeitgeber zahlt ab dem zweiten Monat 1,53 % von deinem Bruttolohn ein. Die Sonderzahlungen zählen mit. Das Geld wird nicht von deinem Lohn abgezogen.",
+        "Kündigst du selbst? Dann verlierst du das Geld nicht. Es bleibt in der Vorsorgekasse und wird dort angelegt.",
+        "Du kannst dir das Geld auszahlen lassen. Dafür muss der Arbeitgeber mindestens 3 Jahre (36 Monate) eingezahlt haben. Außerdem muss die Arbeit auf eine bestimmte Art enden. Zum Beispiel: Der Arbeitgeber kündigt dich. Oder ihr beendet die Arbeit gemeinsam (einvernehmliche Lösung).",
+        "Einmal im Jahr bekommst du eine Information von deiner Vorsorgekasse. Dort steht, wie viel Geld du schon hast."
+      ],
+      "links": [
+        {
+          "label": "AK · Abfertigung Neu",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/abfertigung/Abfertigung_neu.html"
+        }
+      ]
+    },
+    {
+      "id": "termination",
+      "title": "Kündigung und Entlassung",
+      "teaser": "Unterschreib nichts schnell, wenn man dich unter Druck setzt.",
+      "intro": "Eine Arbeit kann auf verschiedene Arten enden: Der Arbeitgeber kündigt. Du kündigst selbst. Der Arbeitgeber entlässt dich (Entlassung: sofort, ohne Frist). Oder ihr beendet die Arbeit gemeinsam (einvernehmliche Lösung).",
+      "keywords": [
+        "kundigung",
+        "entlassung",
+        "einvernehmliche losung",
+        "kundigungsfrist",
+        "anfechtung"
+      ],
+      "bullets": [
+        "Unterschreib eine einvernehmliche Lösung nicht unter Druck. Danach kannst du dich meistens nicht mehr gegen die Kündigung wehren (Anfechtung).",
+        "Bei einer Kündigung gibt es eine Kündigungsfrist (Zeit bis zum Ende der Arbeit). Es gibt auch feste Termine. Fristen und Termine stehen im Gesetz oder im Kollektivvertrag. Sie müssen eingehalten werden.",
+        "Willst du dich gegen eine Kündigung oder Entlassung wehren? Dann hast du nur sehr wenig Zeit. Oft sind es nur 1 bis 2 Wochen. Geh sofort zur AK oder zur Gewerkschaft.",
+        "Prüf deine Endabrechnung (die letzte Lohnabrechnung). Prüf das Geld für offenen Urlaub (Urlaubsersatzleistung). Prüf dein Dienstzeugnis (ein Papier über deine Arbeit). Melde dich rechtzeitig beim AMS (Arbeitsmarktservice)."
+      ],
+      "links": [
+        {
+          "label": "AK · Ende der Arbeit",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/beendigung/index.html"
+        }
+      ]
+    },
+    {
+      "title": "Arbeitskleidung und Umkleidezeit",
+      "teaser": "Umziehen kann Arbeitszeit sein.",
+      "intro": "Manchmal schreibt der Arbeitgeber bestimmte Kleidung oder Schutzkleidung vor. Manchmal musst du dich in der Firma umziehen. Dann kann die Zeit zum Umziehen als Arbeitszeit zählen.",
+      "bullets": [
+        "Das gilt nicht automatisch für jeden Job. Wichtig ist: Ist die Kleidung vorgeschrieben? Musst du dich in der Firma umziehen?",
+        "Schreib deine Zeit zum Umziehen auf. Schreib auch auf, wann du anfängst und aufhörst.",
+        "Im Kollektivvertrag oder in den Regeln der Firma können weitere Bedingungen stehen. Frag die AK oder eine Gewerkschaft zu deinem Fall."
+      ],
+      "links": [
+        {
+          "label": "AK · Arbeitszeit",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "workwear"
+    },
+    {
+      "title": "Kinder und Familienrechte",
+      "teaser": "Prüf Mutterschutz, Karenz und Geld für Familien.",
+      "intro": "Mit einem Kind kannst du verschiedene Rechte haben. Du kannst frei bekommen. Du kannst auch Geld für die Familie bekommen.",
+      "bullets": [
+        "Mutterschutz, Elternkarenz und Elternteilzeit sind verschiedene Rechte. Mutterschutz: Schwangere und Mütter dürfen eine Zeit lang nicht arbeiten. Karenz: Du bleibst für dein Kind zu Hause. Elternteilzeit: Du arbeitest weniger. Du musst es dem Arbeitgeber rechtzeitig sagen. Es gibt Fristen. Frag bei der AK nach, bevor du dem Arbeitgeber schreibst.",
+        "Kinderbetreuungsgeld und Familienbeihilfe sind zwei verschiedene Leistungen für Familien. Die Bedingungen können von deinem Wohnort abhängen. Sie können auch von anderen Dingen abhängen.",
+        "Für den Papamonat gibt es eigene Bedingungen. Auch für Freistellungen zur Kinderbetreuung gibt es eigene Bedingungen. Prüf die aktuellen Regeln bei der AK."
+      ],
+      "links": [
+        {
+          "label": "AK · Beruf und Familie",
+          "url": "https://www.arbeiterkammer.at/beratung/berufundfamilie/index.html"
+        }
+      ],
+      "id": "family"
+    },
+    {
+      "title": "Steuern und Lohnzettel",
+      "teaser": "Prüf, ob du Steuern zurückbekommen kannst.",
+      "intro": "Von deinem Lohn werden Steuern abgezogen. Auch Beiträge für die Sozialversicherung werden abgezogen. Prüf deinen Lohnzettel regelmäßig.",
+      "bullets": [
+        "Mit der Arbeitnehmerveranlagung bekommst du vielleicht Geld zurück. Das ist eine Erklärung an das Finanzamt. Das gilt, wenn du zu viel Lohnsteuer bezahlt hast.",
+        "Es gibt Steuervorteile wie den Familienbonus und die Pendlerpauschale. Sie gelten nicht automatisch für alle. Du musst bestimmte Bedingungen erfüllen.",
+        "Bruttolohn, Nettolohn, Steuer und Sozialversicherung sind verschiedene Posten. Bruttolohn ist der Lohn vor den Abzügen. Nettolohn ist das Geld, das du bekommst. Verstehst du deinen Lohnzettel nicht? Dann frag bei der AK nach."
+      ],
+      "links": [
+        {
+          "label": "AK · Steuern und Einkommen",
+          "url": "https://www.arbeiterkammer.at/beratung/steuerundeinkommen/index.html"
+        }
+      ],
+      "id": "tax"
+    }
+  ],
+  "searchLabel": "Thema oder Wort suchen",
+  "searchPlaceholder": "Z. B. Bonus, Vorsorgekasse, Kündigung, Steuerstufe...",
+  "noResults": "Keine passenden Themen gefunden."
+}

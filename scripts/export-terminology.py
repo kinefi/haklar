@@ -21,6 +21,11 @@ LANGUAGE_FILES = {
     "ro": ("Română", ["ro"]),
     "hu": ("Magyar", ["hu"]),
     "sl": ("Slovenščina", ["sl"]),
+    "sq": ("Shqip", ["sq"]),
+    "pl": ("Polski", ["pl"]),
+    "sk": ("Slovenčina", ["sk"]),
+    "bg": ("Български", ["bg"]),
+    "uk": ("Українська", ["uk"]),
     "en": ("English", ["en"]),
     "de": ("Deutsch", ["de"]),
 }

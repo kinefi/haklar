@@ -1,0 +1,286 @@
+{
+  "brand": "Të drejtat e mia në punë",
+  "guideLink": "Të drejtat e mia në punë",
+  "payLink": "Paga dhe tatimi",
+  "languageLabel": "Zgjidh gjuhën",
+  "catalogLink": "Kontratat kolektive",
+  "eyebrow": "Austri · Jeta në punë",
+  "title": "Njih të drejtat e tua në punë.",
+  "intro": "Informacion i shkurtër dhe i qartë. Hap një kartë për detaje dhe përjashtime.",
+  "tip": "Hap një kartë për detaje",
+  "sectionTitle": "Pyetje të shpeshta",
+  "sectionIntro": "Rregullat mund të ndryshojnë sipas degës dhe kontratës kolektive.",
+  "helpTitle": "Ke një problem?",
+  "helpText": "Ruaji dokumentet dhe kërko këshillë falas. Pyet para se të nënshkruash diçka që nuk e kupton.",
+  "disclaimer": "Kjo faqe jep informacion të përgjithshëm, jo këshillë juridike. Fol për situatën tënde me Arbeiterkammer (AK – Dhoma e Punës) ose me një sindikatë.",
+  "footer": "Burimet: Arbeiterkammer (AK), Österreichischer Gewerkschaftsbund (ÖGB), kollektivvertrag.at dhe RIS. Rregullat mund të ndryshojnë; për informacion të freskët kontakto përfaqësuesin e punëtorëve në punë, sindikatën ose burimin. RIS publikon ligjet zyrtare austriake në gjermanisht.",
+  "open": "Hap detajet",
+  "close": "Mbyll detajet",
+  "sources": "Burimet",
+  "helpLinks": [
+    {
+      "label": "AK Stiria (Steiermark)",
+      "url": "https://stmk.arbeiterkammer.at/ueberuns/kontakt/Kontakt.html"
+    },
+    {
+      "label": "ÖGB",
+      "url": "https://www.oegb.at/themen/arbeitsrecht"
+    },
+    {
+      "label": "RIS · Ligjet austriake (gjermanisht)",
+      "url": "https://www.ris.bka.gv.at/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Kontratat kolektive",
+      "teaser": "Kontrollo pagën minimale dhe kushtet e punës.",
+      "intro": "Kontratat kolektive (Kollektivvertrag) përcaktojnë pagën minimale dhe kushtet e punës në shumë degë.",
+      "bullets": [
+        "Cila kontratë vlen për ty varet kryesisht nga dega e punëdhënësit dhe nga kategoria jote si punëtor. Pyete punëdhënësin cila kontratë vlen.",
+        "Kërko sipas degës, rajonit dhe llojit të punësimit. Vetëm emri i punës sate mund të mos mjaftojë për të gjetur kontratën e duhur.",
+        "Austria nuk ka një pagë minimale ligjore të njëjtë për të gjithë. Shiko tabelën e pagave në kontratën që vlen për ty.",
+        "Paga e 13-të dhe e 14-të jepen në shumë degë sipas kontratës kolektive ose kontratës së punës; ligji nuk ua garanton automatikisht të gjithëve."
+      ],
+      "links": [
+        {
+          "label": "Kërko të gjitha kontratat · kollektivvertrag.at",
+          "url": "https://www.kollektivvertrag.at/"
+        },
+        {
+          "label": "Kërkimi i kontratave kolektive · WKO",
+          "url": "https://www.wko.at/oe/kollektivvertraege"
+        },
+        {
+          "label": "AK · E drejta e punës",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        }
+      ],
+      "id": "collective-agreements"
+    },
+    {
+      "title": "Orari i punës",
+      "teaser": "Shëno kur e fillon dhe kur e mbaron punën.",
+      "intro": "Sipas ligjit, orari normal është 40 orë në javë dhe 8 orë në ditë. Shumë kontrata kolektive kanë më pak; shpesh 38.5 orë.",
+      "bullets": [
+        "38.5 orë nuk vlen për të gjithë. Orët varen nga kontrata e degës dhe nga kategoria e punëtorit. Disa punë kanë edhe rregulla të veçanta për ndërrimet.",
+        "Punëdhënësi duhet ta regjistrojë kohën e punës. Mbaj edhe ti shënimet e tua dhe kërko një kopje.",
+        "Nëse punon më shumë se 6 orë në ditë, zakonisht ke të drejtë për një pushim prej të paktën 30 minutash.",
+        "Zakonisht duhet të ketë 11 orë pushim mes dy ndërrimeve të punës. Disa degë kanë përjashtime dhe rregulla për pushim zëvendësues."
+      ],
+      "links": [
+        {
+          "label": "AK · Koha e punës",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "working-hours"
+    },
+    {
+      "title": "Orët shtesë dhe pushimet",
+      "teaser": "Orët shtesë duhet të kompensohen.",
+      "intro": "Puna shtesë nuk duhet të mbetet pa pagesë. Shëno orët e tua dhe udhëzimet e shefit.",
+      "bullets": [
+        "Për orët shtesë (Überstunden) zakonisht merr të paktën 50% shtesë në pagë ose kohë të lirë të barabartë. Kontrata kolektive mund të japë më shumë.",
+        "Ka kufij ligjorë dhe përjashtime. Kufiri i përgjithshëm, bashkë me orët shtesë, është 12 orë në ditë dhe 60 orë në javë; mesatarja për një periudhë më të gjatë zakonisht nuk kalon 48 orë në javë.",
+        "Te puna me kohë të pjesshme, orët shtesë nuk janë gjithmonë orë shtesë në kuptimin ligjor. Mund të vlejnë rregulla të tjera.",
+        "Ruaji fletëpagesat (Lohnzettel), planet e ndërrimeve dhe shënimet e orëve."
+      ],
+      "links": [
+        {
+          "label": "AK · Koha e punës",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "overtime"
+    },
+    {
+      "title": "Pushimi vjetor dhe festat zyrtare",
+      "teaser": "Kontrollo pushimin dhe pagesën për festat.",
+      "intro": "Shumica e punëtorëve kanë të drejtë për 5 javë pushim vjetor me pagesë.",
+      "bullets": [
+        "Me javë pune 5-ditore, kjo zakonisht është 25 ditë pune. Me disa kushte, pas shumë vitesh pune e drejta rritet në 6 javë.",
+        "Datat e pushimit merre vesh me punëdhënësin. Mos shko me pushim pa leje; ditët e papërdorura nuk humbasin automatikisht.",
+        "Nëse nuk punon në një festë zyrtare, zakonisht paga vazhdon. Rregullat e veçanta për punën në festë varen nga ligji dhe kontrata kolektive.",
+        "Kur mbaron marrëdhënia e punës, mund të kesh të drejtë për pagesë për pushimin e papërdorur."
+      ],
+      "links": [
+        {
+          "label": "AK · Pushimi vjetor",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Urlaub/index.html"
+        }
+      ],
+      "id": "leave"
+    },
+    {
+      "title": "Sëmundja dhe pushimi për kujdes",
+      "teaser": "Njofto punëdhënësin sa më shpejt.",
+      "intro": "Nëse nuk mund të punosh, njofto punëdhënësin menjëherë.",
+      "bullets": [
+        "Punëdhënësi mund të kërkojë vërtetim mjekësor që nga dita e parë. Merre me kohë.",
+        "Gjatë sëmundjes (Krankenstand) paga mund të vazhdojë për një kohë. Sa zgjat varet nga vitet e punës dhe nga rrethanat e tua.",
+        "Pflegefreistellung është pushim i shkurtër me pagesë për të kujdesur për dikë. Pflegekarenz dhe Pflegeteilzeit janë rregulla të veçanta, më të gjata, për pushim ose orë të reduktuara për kujdes. Kërkoji AK-së t’i kontrollojë kushtet për rastin tënd.",
+        "Ruaji mesazhet për punëdhënësin dhe dokumentet mjekësore."
+      ],
+      "links": [
+        {
+          "label": "AK · E drejta e punës",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        },
+        {
+          "label": "RIS · Ligjet austriake (gjermanisht)",
+          "url": "https://www.ris.bka.gv.at/"
+        }
+      ],
+      "id": "care"
+    },
+    {
+      "title": "Fillimi i punës, paga dhe largimi nga puna",
+      "teaser": "Merr kopje të dokumenteve dhe ruaji.",
+      "intro": "Para se të fillosh punën, sqaro pagën, orarin dhe detyrat.",
+      "bullets": [
+        "Punëdhënësi duhet të të paraqesë (anmelden) në sigurimet shoqërore para se të fillosh. Kërko një kopje të paraqitjes.",
+        "Nëse nuk ka kontratë pune me shkrim, punëdhënësi duhet të të japë një Dienstzettel (fletë me kushtet kryesore të punës). Pyet para se të nënshkruash diçka që nuk e kupton.",
+        "Kontrollo fletëpagesat dhe pagesat në bankë. Nëse mungon paga, kërkoje me shkrim dhe ruaji shënimet.",
+        "Te pushimi nga puna ose dorëheqja mund të vlejnë afate njoftimi dhe rregulla formale. Kontakto AK-në ose një sindikatë para se të kalojë afati."
+      ],
+      "links": [
+        {
+          "label": "AK · E drejta e punës",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        }
+      ],
+      "id": "employment"
+    },
+    {
+      "id": "sonderzahlungen",
+      "title": "Paga e 13-të dhe e 14-të (Sonderzahlungen)",
+      "teaser": "Kontrollo rregullat për Urlaubsgeld dhe Weihnachtsgeld.",
+      "intro": "Në Austri, paga e 13-të (Urlaubsgeld – shtesa për pushime) dhe paga e 14-të (Weihnachtsgeld – shtesa për Krishtlindje) rregullohen me kontratë kolektive (KV) ose kontratë pune, jo me ligj të përgjithshëm.",
+      "keywords": [
+        "shpërblim",
+        "paga e 13",
+        "paga e 14",
+        "sonderzahlungen",
+        "urlaubsgeld",
+        "weihnachtsgeld"
+      ],
+      "bullets": [
+        "Shumica e kontratave kolektive u japin punëtorëve dy pagesa të veçanta në vit (zakonisht në verë dhe në nëntor/dhjetor).",
+        "Nëse nuk ke punuar gjithë vitin kalendarik, pagesat e veçanta llogariten në proporcion me kohën e punës (Aliquotierung).",
+        "Brenda kufirit të një të gjashtës vjetore (Jahressechstel), paga e 13-të dhe e 14-të tatohen shumë më pak se paga e zakonshme mujore.",
+        "Shiko në kontratën kolektive nëse duhet t’i kthesh paratë në rast dorëheqjeje pa arsye të ligjshme ose pushimi të menjëhershëm nga puna (Entlassung)."
+      ],
+      "links": [
+        {
+          "label": "AK · Urlaubsgeld dhe Weihnachtsgeld",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitsentgelt/Urlaubs-_und_Weihnachtsgeld.html"
+        }
+      ]
+    },
+    {
+      "id": "vorsorge",
+      "title": "Abfertigung Neu dhe Vorsorgekasse (fondi për largim nga puna)",
+      "teaser": "Ndiq kontributin 1.53% që punëdhënësi paguan për ty.",
+      "intro": "Për të gjitha kontratat e punës të filluara nga viti 2003 e tutje, punëdhënësi paguan çdo muaj kontribute në një fond për punëtorët (Betriebliche Vorsorgekasse).",
+      "keywords": [
+        "vorsorge",
+        "vorsorgekasse",
+        "shpërblim largimi",
+        "abfertigung neu"
+      ],
+      "bullets": [
+        "Nga muaji i dytë i punës, punëdhënësi paguan 1.53% të pagës sate bruto (bashkë me pagën e 13-të dhe të 14-të) në fond, pa ta zbritur nga paga.",
+        "Shuma e mbledhur nuk humbet kurrë, edhe nëse jep vetë dorëheqje; ajo mbetet e investuar në llogarinë tënde në fond.",
+        "Për t’i marrë paratë në dorë duhen të paktën 3 vjet (36 muaj) kontribute dhe një mënyrë e pranueshme e mbarimit të punës (p.sh. pushim nga punëdhënësi ose marrëveshje e përbashkët).",
+        "Çdo vit merr një pasqyrë llogarie që tregon cila Vorsorgekasse i mban paratë e tua dhe sa është shuma aktuale."
+      ],
+      "links": [
+        {
+          "label": "AK · Abfertigung Neu",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/abfertigung/Abfertigung_neu.html"
+        }
+      ]
+    },
+    {
+      "id": "termination",
+      "title": "Pushimi nga puna (Kündigung & Entlassung)",
+      "teaser": "Mos nënshkruaj kurrë asgjë me nxitim nën presion.",
+      "intro": "Marrëdhënia e punës mund të mbarojë me njoftim nga punëdhënësi (Kündigung), me pushim të menjëhershëm (Entlassung), me dorëheqje ose me marrëveshje të përbashkët (einvernehmliche Lösung).",
+      "keywords": [
+        "pushim nga puna",
+        "më pushuan",
+        "largim nga puna",
+        "kundigung",
+        "entlassung",
+        "afati i njoftimit"
+      ],
+      "bullets": [
+        "Mos nënshkruaj nën presion marrëveshje për mbarimin e punës (einvernehmliche Lösung); me nënshkrim zakonisht heq dorë nga e drejta për ta kundërshtuar mbarimin e punës.",
+        "Punëdhënësi duhet t’i respektojë afatet e njoftimit (Kündigungsfristen) dhe datat e mbarimit sipas ligjit ose kontratës kolektive.",
+        "Afatet për të kundërshtuar një pushim të padrejtë janë shumë të shkurtra (shpesh 1 deri në 2 javë) – kontakto menjëherë AK-në ose sindikatën.",
+        "Kontrollo fletëpagesën e fundit, pagesën për pushimin e papërdorur (Urlaubsersatzleistung) dhe vërtetimin e punës (Dienstzeugnis), dhe paraqitu shpejt në AMS (zyra e punësimit)."
+      ],
+      "links": [
+        {
+          "label": "AK · Mbarimi i marrëdhënies së punës",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/beendigung/index.html"
+        }
+      ]
+    },
+    {
+      "title": "Rrobat e punës dhe koha e ndërrimit të rrobave",
+      "teaser": "Koha e detyrueshme për ndërrimin e rrobave mund të llogaritet si kohë pune.",
+      "intro": "Nëse punëdhënësi kërkon rroba të caktuara ose pajisje mbrojtëse dhe duhet t’i ndërrosh në punë, koha e ndërrimit mund të llogaritet si kohë pune.",
+      "bullets": [
+        "Kjo nuk vlen automatikisht për çdo punë. Ka rëndësi nëse rrobat janë të detyrueshme dhe nëse duhet të ndërrohesh në vendin e punës.",
+        "Shëno kohën e ndërrimit të rrobave, si dhe orën kur fillon dhe mbaron punën.",
+        "Kontrata kolektive ose rregullat e firmës mund të shtojnë kushte. Pyet AK-në ose një sindikatë për situatën tënde."
+      ],
+      "links": [
+        {
+          "label": "AK · Koha e punës",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "workwear"
+    },
+    {
+      "title": "Fëmijët dhe të drejtat e familjes",
+      "teaser": "Kontrollo mbrojtjen e nënës, pushimin prindëror dhe ndihmat për familjen.",
+      "intro": "Kur ke një fëmijë, mund të kesh të drejta të ndryshme për pushim dhe ndihma për familjen.",
+      "bullets": [
+        "Mutterschutz (mbrojtja e nënës), Elternkarenz (pushimi prindëror) dhe Elternteilzeit (orë e pjesshme për prindër) janë të drejta të ndryshme. Ka afate për njoftim; pyet AK-në para se t’i dërgosh njoftim me shkrim punëdhënësit.",
+        "Kinderbetreuungsgeld (pagesa për kujdesin e fëmijës) dhe Familienbeihilfe (shtesa për familjen) janë ndihma të ndara për familjen. E drejta mund të varet nga vendbanimi dhe kushte të tjera.",
+        "Papamonat (muaji i babait) dhe pushimi për kujdesin e fëmijës kanë kushte të veçanta. Kontrollo rregullat aktuale me AK-në."
+      ],
+      "links": [
+        {
+          "label": "AK · Familja dhe puna",
+          "url": "https://www.arbeiterkammer.at/beratung/berufundfamilie/index.html"
+        }
+      ],
+      "id": "family"
+    },
+    {
+      "title": "Tatimi dhe fletëpagesat",
+      "teaser": "Kontrollo nëse mund të të kthehet tatim.",
+      "intro": "Tatimi dhe kontributet për sigurimet shoqërore zbriten nga paga jote. Kontrollo rregullisht fletëpagesën.",
+      "bullets": [
+        "Me Arbeitnehmerveranlagung (llogaritja vjetore e tatimit për punëtorët) mund të marrësh mbrapsht një pjesë të tatimit mbi pagën që ke paguar tepër.",
+        "Lehtësitë tatimore si Familienbonus dhe Pendlerpauschale varen nga kushtet dhe nuk jepen automatikisht për të gjithë.",
+        "Paga bruto, paga neto, tatimi dhe kontributet për sigurimet shoqërore janë gjëra të ndryshme. Pyet AK-në nëse nuk e kupton fletëpagesën."
+      ],
+      "links": [
+        {
+          "label": "AK · Tatimi dhe të ardhurat",
+          "url": "https://www.arbeiterkammer.at/beratung/steuerundeinkommen/index.html"
+        }
+      ],
+      "id": "tax"
+    }
+  ],
+  "searchLabel": "Kërko tema ose fjalë kyçe",
+  "searchPlaceholder": "P.sh. paga e 13, shpërblim largimi, pushim nga puna, tatimi...",
+  "noResults": "Nuk u gjet asnjë temë."
+}

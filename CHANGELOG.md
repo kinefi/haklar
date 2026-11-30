@@ -3,6 +3,22 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
+## [1.12.0] - 2026-11-30
+
+### Added
+- **6 yeni dil:** Arnavutça (sq), Lehçe (pl), Slovakça (sk), Bulgarca (bg), Ukraynaca (uk) ve Basit Almanca (Einfache Sprache, A2/B1). Rehber, arayüz, önemli rakamlar, şirket notları, statik sayfalar ve arama sözlüğü (kavramlar ve meslek adları) dahil. Çeviriler makine çevirisidir; ana dili konuşan biri kontrol edene kadar sayfada kısa bir uyarı görünür (`LANGUAGES[..].unreviewed`).
+- `scripts/i18n-tool.py`: yeni dil için çeviri paketi çıkarır ve geri yazar.
+- Yeni diller için 16 altın sorgu (toplam 205).
+
+### Changed
+- **Yeni görünüm:** lacivert ve amber renkler; "İH" yerine dilden bağımsız logo (konuşma balonunda §), uygulama simgesi dahil.
+- Dil seçici düğme sırası yerine açılır liste (15 dil; telefonda sistem seçicisi).
+- Dil listesi tek kaynaktan (`assets/common.js`): testler ve statik sayfa betiği oradan okur.
+
+### Fixed
+- Kiril alfabesiyle yapılan aramalar hiçbir şey bulmuyordu (sözcük ayırıcı yalnızca Latin harflerini tanıyordu); Ukraynaca kesme işareti sözcüğün parçası sayılıyor.
+- Toplu sözleşmeler sayfasındaki üst başlık her dilde Türkçe görünüyordu; artık "Österreich · Kollektivvertrag".
+
 ## [1.11.1] - 2026-11-29
 
 ### Fixed

@@ -71,6 +71,54 @@
       "jumpCatalog": "Search agreements",
       "searchHint": "Start typing to search all agreements.",
       "openSource": "Open official source"
+    },
+    "de-simple": {
+      "companyExamplesTitle": "Beispiel für eine Firma mit diesem KV",
+      "jumpLabel": "Zum Abschnitt",
+      "jumpPopular": "Oft gesucht",
+      "jumpCatalog": "KV suchen",
+      "searchHint": "Tipp etwas ein. Dann suchst du in allen Kollektivverträgen.",
+      "openSource": "Offizielle Quelle öffnen"
+    },
+    "sk": {
+      "companyExamplesTitle": "Príklad zamestnávateľa pod touto zmluvou",
+      "jumpLabel": "Prejsť na časť",
+      "jumpPopular": "Obľúbené",
+      "jumpCatalog": "Hľadať zmluvy",
+      "searchHint": "Začni písať a budeš hľadať vo všetkých zmluvách.",
+      "openSource": "Otvoriť oficiálny zdroj"
+    },
+    "bg": {
+      "companyExamplesTitle": "Пример за работодател по този договор",
+      "jumpLabel": "Към раздел",
+      "jumpPopular": "Популярни",
+      "jumpCatalog": "Търси договори",
+      "searchHint": "Започни да пишеш, за да търсиш във всички договори.",
+      "openSource": "Отвори официалния източник"
+    },
+    "uk": {
+      "companyExamplesTitle": "Приклад роботодавця за цим договором",
+      "jumpLabel": "Перейти до розділу",
+      "jumpPopular": "Популярне",
+      "jumpCatalog": "Шукати договори",
+      "searchHint": "Почни вводити текст, щоб шукати серед усіх договорів.",
+      "openSource": "Відкрити офіційне джерело"
+    },
+    "pl": {
+      "companyExamplesTitle": "Przykładowy pracodawca objęty tym układem",
+      "jumpLabel": "Przejdź do części",
+      "jumpPopular": "Popularne",
+      "jumpCatalog": "Szukaj układów",
+      "searchHint": "Zacznij pisać, żeby przeszukać wszystkie układy.",
+      "openSource": "Otwórz oficjalne źródło"
+    },
+    "sq": {
+      "companyExamplesTitle": "Shembull punëdhënësi me këtë kontratë",
+      "jumpLabel": "Shko te pjesa",
+      "jumpPopular": "Më të kërkuarat",
+      "jumpCatalog": "Kërko kontrata",
+      "searchHint": "Fillo të shkruash për të kërkuar në të gjitha kontratat.",
+      "openSource": "Hap burimin zyrtar"
     }
   },
   "entries": [
@@ -88,7 +136,13 @@
         "hu": "A GPA forrása az elektrotechnikai ipar kollektív szerződéses tárgyalásait és az ágazat képviselőit mutatja be. Ellenőrizze a Dienstzettelben, melyik vonatkozik Önre.",
         "sl": "Vir GPA prikazuje pogajanja o kolektivni pogodbi za elektroindustrijo in predstavnike sektorja. V Dienstzettlu preverite, katera pogodba velja za vas.",
         "de": "Die GPA-Quelle zeigt die KV-Verhandlungen der Elektro- und Elektronikindustrie sowie Branchenvertreter. Prüfen Sie im Dienstzettel, welcher KV für Sie gilt.",
-        "en": "The GPA source covers collective bargaining in the electrical and electronics industry and its sector representatives. Check your Dienstzettel to confirm which agreement applies to you."
+        "en": "The GPA source covers collective bargaining in the electrical and electronics industry and its sector representatives. Check your Dienstzettel to confirm which agreement applies to you.",
+        "de-simple": "Die Quelle von der GPA zeigt die KV-Verhandlungen der Elektro- und Elektronikindustrie. Sie zeigt auch Vertreter der Branche. Schau in deinen Dienstzettel: Welcher KV gilt für dich?",
+        "sk": "Zdroj GPA sa týka kolektívneho vyjednávania v elektrotechnickom a elektronickom priemysle a jeho zástupcov v odvetví. Ktorá zmluva platí pre teba, si over v Dienstzettel.",
+        "bg": "Източникът на GPA обхваща колективното договаряне в електрическата и електронната промишленост и нейните браншови представители. Провери своя Dienstzettel, за да видиш кой договор важи за теб.",
+        "uk": "Джерело GPA стосується колективних переговорів в електротехнічній та електронній промисловості та її галузевих представників. Перевір свій Dienstzettel, щоб переконатися, який договір діє для тебе.",
+        "pl": "Źródło GPA dotyczy negocjacji zbiorowych w przemyśle elektrycznym i elektronicznym oraz jego przedstawicieli branżowych. Sprawdź swój Dienstzettel, żeby potwierdzić, który układ cię obejmuje.",
+        "sq": "Burimi i GPA përfshin bisedimet kolektive në industrinë elektrike dhe elektronike dhe përfaqësuesit e saj. Shiko Dienstzettel për të konfirmuar cila kontratë vlen për ty."
       },
       "sources": [
         {
@@ -112,7 +166,13 @@
         "hu": "Az AVL kifejezetten a tanulókra nevezi meg ezt a szerződést. Ez nem jelenti azt, hogy automatikusan minden munkakörre és dolgozói csoportra érvényes.",
         "sl": "AVL to pogodbo izrecno navaja za vajence. To ne pomeni, da samodejno velja za vsa delovna mesta in skupine zaposlenih.",
         "de": "AVL nennt diesen KV ausdrücklich für Lehrlinge. Daraus folgt nicht automatisch, dass er für alle Tätigkeiten und Beschäftigtengruppen gilt.",
-        "en": "AVL explicitly names this agreement for apprentices. This does not automatically establish its scope for every role or employee group."
+        "en": "AVL explicitly names this agreement for apprentices. This does not automatically establish its scope for every role or employee group.",
+        "de-simple": "AVL nennt diesen KV ausdrücklich für Lehrlinge. Das heißt nicht automatisch: Er gilt für alle Arbeiten und alle Beschäftigungsgruppen.",
+        "sk": "AVL výslovne uvádza túto zmluvu pre učňov. To ešte automaticky neurčuje jej rozsah pre každú pozíciu alebo skupinu zamestnancov.",
+        "bg": "AVL изрично посочва този договор за чираци. Това не означава автоматично, че той важи за всяка длъжност или група работници.",
+        "uk": "AVL прямо називає цей договір для учнів (Lehrlinge). Це не означає автоматично, що він діє для кожної посади чи групи працівників.",
+        "pl": "AVL wyraźnie wymienia ten układ dla uczniów (Lehrlinge). Nie oznacza to automatycznie, że obejmuje on każde stanowisko lub każdą grupę pracowników.",
+        "sq": "AVL e përmend qartë këtë kontratë për nxënësit (Lehrlinge). Kjo nuk do të thotë automatikisht se ajo vlen për çdo punë ose grup punëtorësh."
       },
       "sources": [
         {
@@ -136,7 +196,13 @@
         "hu": "Az EVI-közlemény külön szabály az U1 projekt meghatározott szerelő- és linefeeding-dolgozóinak hétvégi és ünnepnapi munkájára. Az engedélyezett időszak 2026. október 4-én véget ért; ez nem az összes Magna-dolgozó általános szerződését írja le.",
         "sl": "Objava EVI je posebna ureditev dela ob koncih tedna in praznikih za določene zaposlene v montaži in linefeedingu pri projektu U1. Obdobje dovoljenja se je končalo 4. oktobra 2026; ne opisuje splošne pogodbe za vse zaposlene pri Magni.",
         "de": "Die EVI-Veröffentlichung ist eine Sonderregelung für Wochenend- und Feiertagsarbeit bestimmter Montage- und Linefeeding-Beschäftigter im Projekt U1. Der Genehmigungszeitraum endete am 4. Oktober 2026; sie beschreibt nicht allgemein den KV aller Magna-Beschäftigten.",
-        "en": "The EVI notice is a special rule for weekend and holiday work by specified assembly and linefeeding employees on project U1. The authorization period ended on 4 October 2026; it does not describe the general agreement for all Magna employees."
+        "en": "The EVI notice is a special rule for weekend and holiday work by specified assembly and linefeeding employees on project U1. The authorization period ended on 4 October 2026; it does not describe the general agreement for all Magna employees.",
+        "de-simple": "Die Veröffentlichung im EVI ist eine besondere Regel für Arbeit am Wochenende und an Feiertagen. Sie gilt nur für bestimmte Beschäftigte in Montage und Linefeeding im Projekt U1. Die Genehmigung endete am 4. Oktober 2026. Sie beschreibt nicht den KV für alle Beschäftigten bei Magna.",
+        "sk": "Oznámenie EVI je osobitné pravidlo pre prácu cez víkendy a sviatky určených zamestnancov montáže a linefeedingu na projekte U1. Obdobie povolenia skončilo 4. októbra 2026; nepopisuje všeobecnú zmluvu pre všetkých zamestnancov Magna.",
+        "bg": "Обявата на EVI е специално правило за работа в събота, неделя и празници на определени служители по монтаж и linefeeding по проект U1. Срокът на разрешението изтече на 4 октомври 2026 г.; обявата не описва общия договор за всички служители на Magna.",
+        "uk": "Повідомлення EVI — це особливе правило для роботи у вихідні та свята для визначених працівників складання і лінійного постачання (linefeeding) у проєкті U1. Строк дозволу закінчився 4 жовтня 2026; воно не описує загальний договір для всіх працівників Magna.",
+        "pl": "Ogłoszenie EVI to specjalna zasada dla pracy w weekendy i święta określonych pracowników montażu i linefeedingu w projekcie U1. Okres zezwolenia skończył się 4 października 2026; nie opisuje ono ogólnego układu dla wszystkich pracowników Magna.",
+        "sq": "Njoftimi i EVI është një rregull i veçantë për punën në fundjavë dhe në festa nga punëtorë të caktuar të montimit dhe të linefeeding në projektin U1. Periudha e lejes mbaroi më 4 tetor 2026; ai nuk e përshkruan kontratën e përgjithshme për të gjithë punëtorët e Magna."
       },
       "sources": [
         {
@@ -160,7 +226,13 @@
         "hu": "Az EVI-közlemény külön szabály a 2026-os hétvégi és ünnepnapi munkára. A megnevezett üzemi tanácsok által képviselt csoportokra és évi legfeljebb 500 főre korlátozódik; üzemi megállapodás és pótlék szükséges.",
         "sl": "Objava EVI je posebna ureditev dela ob koncih tedna in praznikih v letu 2026. Omejena je na skupine, ki jih zastopajo podpisani sveti delavcev, in na letno kvoto do 500 oseb; potrebna sta dogovor v podjetju in dodatek za delo.",
         "de": "Die EVI-Veröffentlichung ist eine Sonderregelung für Wochenend- und Feiertagsarbeit 2026. Sie gilt nur für die von den unterzeichnenden Betriebsräten vertretenen Gruppen und ein Jahreskontingent bis 500 Personen; Betriebsvereinbarung und Zuschlag sind erforderlich.",
-        "en": "The EVI notice is a special rule for weekend and holiday work in 2026. It is limited to groups represented by the signing works councils and an annual quota of up to 500 people; a works agreement and allowance are required."
+        "en": "The EVI notice is a special rule for weekend and holiday work in 2026. It is limited to groups represented by the signing works councils and an annual quota of up to 500 people; a works agreement and allowance are required.",
+        "de-simple": "Die Veröffentlichung im EVI ist eine besondere Regel für Arbeit am Wochenende und an Feiertagen 2026. Sie gilt nur für bestimmte Gruppen. Das sind die Gruppen, die die unterschreibenden Betriebsräte vertreten. Sie gilt für höchstens 500 Personen pro Jahr. Es braucht eine Betriebsvereinbarung und einen Zuschlag.",
+        "sk": "Oznámenie EVI je osobitné pravidlo pre prácu cez víkendy a sviatky v roku 2026. Obmedzuje sa na skupiny, ktoré zastupujú podpísané závodné rady, a na ročnú kvótu najviac 500 osôb; vyžaduje sa podniková dohoda (Betriebsvereinbarung) a príplatok.",
+        "bg": "Обявата на EVI е специално правило за работа в събота, неделя и празници през 2026 г. Тя важи само за групите, представлявани от подписалите работнически съвети, и за годишна квота до 500 души; нужни са споразумение с работническия съвет и надбавка.",
+        "uk": "Повідомлення EVI — це особливе правило для роботи у вихідні та свята у 2026 році. Воно обмежене групами, яких представляють ради працівників, що його підписали, і річною квотою до 500 осіб; потрібні угода на підприємстві (Betriebsvereinbarung) і доплата.",
+        "pl": "Ogłoszenie EVI to specjalna zasada dla pracy w weekendy i święta w 2026 roku. Dotyczy tylko grup reprezentowanych przez rady zakładowe, które je podpisały, i rocznego limitu do 500 osób; wymagane są porozumienie zakładowe i dodatek.",
+        "sq": "Njoftimi i EVI është një rregull i veçantë për punën në fundjavë dhe në festa në vitin 2026. Ai vlen vetëm për grupet që përfaqësohen nga këshillat e punëtorëve që e nënshkruan dhe për një kuotë vjetore deri në 500 persona; duhen një marrëveshje me këshillin e punëtorëve (Betriebsvereinbarung) dhe një shtesë në pagë."
       },
       "sources": [
         {
@@ -183,7 +255,13 @@
         "hu": "A Salesianer saját jelentése szerint a mosodai dolgozókra az 'industrielle Wäschereien' KV, a gépkocsivezetőkre a Güterbeförderung KV vonatkozik. A jelentés 2019-es; ellenőrizze a Dienstzettelben, melyik vonatkozik Önre.",
         "sl": "Po Salesianerjevem poročilu za zaposlene v pralnici velja KV 'industrielle Wäschereien', za voznike pa KV Güterbeförderung. Poročilo je iz leta 2019; v Dienstzettlu preverite, katera pogodba velja za vas.",
         "de": "Laut SALESIANER-Bericht unterliegen die Beschäftigten der Wäscherei dem KV „industrielle Wäschereien“, die Beschäftigten im Fuhrpark dem KV Güterbeförderung. Der Bericht stammt von 2019; prüfen Sie im Dienstzettel, welcher KV für Sie gilt.",
-        "en": "According to SALESIANER's own report, laundry staff fall under the 'industrial laundries' agreement and fleet drivers under the goods transport agreement. The report dates from 2019; check your Dienstzettel to confirm which agreement applies to you."
+        "en": "According to SALESIANER's own report, laundry staff fall under the 'industrial laundries' agreement and fleet drivers under the goods transport agreement. The report dates from 2019; check your Dienstzettel to confirm which agreement applies to you.",
+        "de-simple": "Das sagt ein Bericht von SALESIANER: Für die Beschäftigten in der Wäscherei gilt der KV „industrielle Wäschereien“. Für die Beschäftigten im Fuhrpark gilt der KV Güterbeförderung. Der Bericht ist von 2019. Schau in deinen Dienstzettel: Welcher KV gilt für dich?",
+        "sk": "Podľa vlastnej správy SALESIANER spadajú zamestnanci práčovne pod zmluvu „priemyselné práčovne“ a vodiči vozového parku pod zmluvu pre nákladnú dopravu. Správa je z roku 2019; ktorá zmluva platí pre teba, si over v Dienstzettel.",
+        "bg": "Според собствения доклад на SALESIANER персоналът в перачницата попада под договора за „промишлени перални“, а шофьорите на автопарка — под договора за превоз на товари. Докладът е от 2019 г.; провери своя Dienstzettel, за да видиш кой договор важи за теб.",
+        "uk": "За власним звітом SALESIANER, працівники пральні підпадають під договір «промислові пральні», а водії автопарку — під договір для вантажних перевезень. Звіт датований 2019 роком; перевір свій Dienstzettel, щоб переконатися, який договір діє для тебе.",
+        "pl": "Według raportu samej firmy SALESIANER pracownicy pralni podlegają układowi „industrial laundries” (pralnie przemysłowe), a kierowcy floty układowi dla transportu towarów. Raport pochodzi z 2019 roku; sprawdź swój Dienstzettel, żeby potwierdzić, który układ cię obejmuje.",
+        "sq": "Sipas raportit të vetë SALESIANER, punëtorët e lavanderisë bien nën kontratën 'industrial laundries' (lavanderitë industriale), kurse shoferët e flotës nën kontratën e transportit të mallrave. Raporti është nga viti 2019; shiko Dienstzettel për të konfirmuar cila kontratë vlen për ty."
       },
       "sources": [
         {
@@ -206,7 +284,13 @@
         "hu": "A BILLA hirdetése szerint a kezdő fizetés „a KV szerint legalább 2535 € (38,5 óra)”, ami a kereskedelmi tábla E csoport 1. fokozatának felel meg. Ellenőrizze a Dienstzettelben, melyik vonatkozik Önre.",
         "sl": "Oglas BILLA navaja začetno plačo »po KV najmanj 2.535 € (38,5 ure)«, kar ustreza skupini E, stopnji 1 tabele za trgovino. V Dienstzettlu preverite, katera pogodba velja za vas.",
         "de": "Ein BILLA-Inserat nennt ein Einstiegsgehalt „laut Kollektivvertrag mindestens 2.535 € (38,5 Stunden)“ – das entspricht Beschäftigungsgruppe E, Stufe 1 der Handelstabelle. Prüfen Sie im Dienstzettel, welcher KV für Sie gilt.",
-        "en": "A BILLA job ad gives a starting salary 'according to the collective agreement of at least EUR 2,535 (38.5 hours)', which matches group E, step 1 of the retail table. Check your Dienstzettel to confirm which agreement applies to you."
+        "en": "A BILLA job ad gives a starting salary 'according to the collective agreement of at least EUR 2,535 (38.5 hours)', which matches group E, step 1 of the retail table. Check your Dienstzettel to confirm which agreement applies to you.",
+        "de-simple": "Eine Anzeige von BILLA nennt ein Einstiegsgehalt „laut Kollektivvertrag mindestens 2.535 € (38,5 Stunden)“. Das ist Beschäftigungsgruppe E, Stufe 1 in der Tabelle für den Handel. Schau in deinen Dienstzettel: Welcher KV gilt für dich?",
+        "sk": "Pracovný inzerát BILLA uvádza nástupný plat „podľa kolektívnej zmluvy najmenej EUR 2,535 (38,5 hodiny)“, čo zodpovedá skupine E, stupňu 1 tabuľky pre obchod. Ktorá zmluva platí pre teba, si over v Dienstzettel.",
+        "bg": "Обява за работа на BILLA посочва начална заплата „според колективния договор от поне EUR 2,535 (38.5 часа)“, което съответства на група E, стъпка 1 от таблицата за търговията. Провери своя Dienstzettel, за да видиш кой договор важи за теб.",
+        "uk": "Оголошення про вакансію BILLA вказує стартову зарплату «згідно з колективним договором щонайменше EUR 2,535 (38,5 години)», що відповідає групі E, ступеню 1 таблиці для торгівлі. Перевір свій Dienstzettel, щоб переконатися, який договір діє для тебе.",
+        "pl": "Ogłoszenie o pracę BILLA podaje pensję początkową „według układu zbiorowego co najmniej 2535 EUR (38,5 godziny)”, co odpowiada grupie E, stopień 1 tabeli dla handlu. Sprawdź swój Dienstzettel, żeby potwierdzić, który układ cię obejmuje.",
+        "sq": "Një shpallje pune e BILLA jep pagë fillestare 'sipas kontratës kolektive të paktën EUR 2,535 (38.5 orë)', që përputhet me grupin E, shkallën 1 të tabelës së tregtisë. Shiko Dienstzettel për të konfirmuar cila kontratë vlen për ty."
       },
       "sources": [
         {
@@ -233,7 +317,13 @@
         "hu": "A SPAR hirdetései „havi 2251 €-tól” induló fizetést adnak meg, ami a kereskedelmi tábla C csoport 1. fokozata. A hirdetés nem nevezi meg kifejezetten a KV-t; ellenőrizze a Dienstzettelben.",
         "sl": "Oglasi SPAR navajajo plačo »od 2.251 € mesečno«, kar je znesek skupine C, stopnje 1 tabele za trgovino. Oglas KV ne navaja izrecno; preverite v Dienstzettlu.",
         "de": "SPAR-Inserate nennen ein Gehalt „ab 2.251 € monatlich“ – der Betrag von Beschäftigungsgruppe C, Stufe 1 der Handelstabelle. Der KV wird im Inserat nicht ausdrücklich genannt; prüfen Sie den Dienstzettel.",
-        "en": "SPAR job ads give a salary 'from EUR 2,251 a month', the amount for group C, step 1 of the retail table. The ad does not name the agreement explicitly; check your Dienstzettel."
+        "en": "SPAR job ads give a salary 'from EUR 2,251 a month', the amount for group C, step 1 of the retail table. The ad does not name the agreement explicitly; check your Dienstzettel.",
+        "de-simple": "Anzeigen von SPAR nennen ein Gehalt „ab 2.251 € monatlich“. Das ist der Betrag von Beschäftigungsgruppe C, Stufe 1 in der Tabelle für den Handel. Die Anzeige nennt den KV nicht direkt. Schau in deinen Dienstzettel.",
+        "sk": "Pracovné inzeráty SPAR uvádzajú plat „od EUR 2,251 mesačne“, čo je suma pre skupinu C, stupeň 1 tabuľky pre obchod. Inzerát výslovne neuvádza zmluvu; over si to v Dienstzettel.",
+        "bg": "Обявите за работа на SPAR посочват заплата „от EUR 2,251 на месец“ — сумата за група C, стъпка 1 от таблицата за търговията. Обявата не посочва изрично договора; провери своя Dienstzettel.",
+        "uk": "Оголошення SPAR вказують зарплату «від EUR 2,251 на місяць» — це сума для групи C, ступеня 1 таблиці для торгівлі. Оголошення прямо не називає договір; перевір свій Dienstzettel.",
+        "pl": "Ogłoszenia o pracę SPAR podają pensję „od 2251 EUR miesięcznie”, czyli kwotę dla grupy C, stopień 1 tabeli dla handlu. Ogłoszenie nie wymienia wprost układu; sprawdź swój Dienstzettel.",
+        "sq": "Shpalljet e punës së SPAR japin pagë 'nga EUR 2,251 në muaj', shuma për grupin C, shkallën 1 të tabelës së tregtisë. Shpallja nuk e përmend qartë kontratën; shiko Dienstzettel."
       },
       "sources": [
         {
@@ -260,7 +350,13 @@
         "hu": "A Postának saját vállalati KV-ja van (szakszervezet: GPF). A kézbesítői hirdetések „átlagosan bruttó 2400 € útiköltséggel” összeget adnak meg. Volt köztisztviselőkre más szabályok vonatkozhatnak; ellenőrizze a Dienstzettelben.",
         "sl": "Pošta ima lastno podjetniško KV (sindikat GPF). Oglasi za dostavljavce navajajo »povprečno 2.400 € bruto vključno s potnimi stroški«. Za nekdanje uradnike lahko veljajo druga pravila; preverite v Dienstzettlu.",
         "de": "Die Post hat einen eigenen Unternehmens-KV (Gewerkschaft GPF). Zusteller-Inserate nennen „durchschnittlich 2.400 € brutto inkl. Reisespesen“. Für ehemals beamtete Beschäftigte können andere Regeln gelten; prüfen Sie den Dienstzettel.",
-        "en": "The Post has its own company agreement (union: GPF). Delivery job ads state 'on average EUR 2,400 gross including travel expenses'. Former civil servants may be under different rules; check your Dienstzettel."
+        "en": "The Post has its own company agreement (union: GPF). Delivery job ads state 'on average EUR 2,400 gross including travel expenses'. Former civil servants may be under different rules; check your Dienstzettel.",
+        "de-simple": "Die Post hat einen eigenen KV nur für die Firma (Gewerkschaft GPF). Anzeigen für Zusteller nennen „durchschnittlich 2.400 € brutto inkl. Reisespesen“. Für Beschäftigte, die früher Beamte waren, können andere Regeln gelten. Schau in deinen Dienstzettel.",
+        "sk": "Pošta (Post) má vlastnú podnikovú zmluvu (odbory: GPF). Inzeráty na doručovateľov uvádzajú „v priemere EUR 2,400 brutto vrátane cestovných náhrad“. Pre bývalých štátnych zamestnancov môžu platiť iné pravidlá; over si to v Dienstzettel.",
+        "bg": "Пощата има собствен фирмен договор (синдикат: GPF). Обявите за работа като доставчик посочват „средно EUR 2,400 бруто, включително пътни разходи“. За бивши държавни служители може да важат други правила; провери своя Dienstzettel.",
+        "uk": "Пошта (Post) має власний договір підприємства (профспілка: GPF). В оголошеннях для листонош вказано «в середньому EUR 2,400 брутто разом із транспортними витратами». Для колишніх державних службовців можуть діяти інші правила; перевір свій Dienstzettel.",
+        "pl": "Poczta (Post) ma własny układ zakładowy (związek zawodowy: GPF). Ogłoszenia o pracę dla doręczycieli podają „średnio 2400 EUR brutto razem ze zwrotem kosztów podróży”. Byli urzędnicy państwowi mogą podlegać innym zasadom; sprawdź swój Dienstzettel.",
+        "sq": "Posta (Post) ka kontratën e vet të firmës (sindikata: GPF). Shpalljet për shpërndarës thonë 'mesatarisht EUR 2,400 bruto bashkë me shpenzimet e udhëtimit'. Ish-nëpunësit shtetërorë mund të kenë rregulla të tjera; shiko Dienstzettel."
       },
       "sources": [
         {

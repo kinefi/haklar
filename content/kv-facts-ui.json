@@ -430,5 +430,293 @@
     },
     "allFigures": "All figures",
     "stale": "These figures may be out of date: they have not been re-checked recently or a newer pay round has probably been agreed. Check the source."
+  },
+  "de-simple": {
+    "title": "Wichtige Zahlen",
+    "checked": "Geprüft am",
+    "from": "gültig ab",
+    "group": "Gruppe",
+    "unreviewed": "Freiwillige haben das noch nicht geprüft. Schau in die Quelle, bevor du etwas entscheidest.",
+    "disclaimer": "Mindestlohn brutto bei Vollzeit. Höhere Stufen (Vorrückung) und besondere Fälle: siehe Quelle.",
+    "details": "Details",
+    "source": "Quelle",
+    "deadlineWarning": "Dieser KV hat Verfallsfristen. Das heißt: Du kannst Geld verlieren, zum Beispiel für unbezahlte Überstunden. Das passiert, wenn du es nicht innerhalb weniger Monate verlangst. Oft musst du es schriftlich verlangen.",
+    "facts": {
+      "min_pay_lowest": "Niedrigster Mindestlohn",
+      "min_pay_typical": "Fachkraft (Beispiel)",
+      "latest_raise": "Letzte Erhöhung",
+      "weekly_hours": "Arbeitszeit pro Woche",
+      "special_payments": "Sonderzahlungen",
+      "overtime_premium": "Zuschlag für Überstunden",
+      "claim_deadline": "Verfallsfrist",
+      "notice_period": "Kündigungsfrist",
+      "special_leave": "Bezahlt frei bei wichtigen Ereignissen"
+    },
+    "units": {
+      "eur_month": "{amount} brutto pro Monat",
+      "eur_hour": "{amount} brutto pro Stunde",
+      "percent": "{amount}",
+      "hours_week": "{n} Stunden pro Woche",
+      "months": "{n} Monate",
+      "weeks": "{n} Woche(n)",
+      "days": "{n} Tag(e)"
+    },
+    "items": {
+      "wedding": "Eigene Hochzeit",
+      "death_close": "Tod von nahen Angehörigen",
+      "moving": "Umzug"
+    },
+    "phrases": {
+      "sp_due_30_6_30_11": "Urlaubsgeld bis 30. Juni, Weihnachtsgeld bis 30. November (Höhe: siehe Details)",
+      "sp_one_month_each_handel": "Je ein Monatsgehalt: Urlaubsgeld (Urlaubsbeihilfe) bis 30. Juni, Weihnachtsgeld (Weihnachtsremuneration) bis 1. Dezember",
+      "sp_bau": "Weihnachtsgeld nach gearbeiteten Stunden. Urlaubsgeld (Urlaubszuschuss) über die BUAK",
+      "notice_law": "Steht im Gesetz (AngG/ABGB), nicht im KV",
+      "notice_bau": "für beide Seiten. Länger nach 10 und nach 15 Jahren",
+      "claim_hotel": "schriftlich. Überstunden: nach der Abrechnung. Anderes: nach dem Ende der Arbeit",
+      "claim_after_due_written": "ab dem Tag, an dem das Geld fällig ist. Schriftlich",
+      "claim_bau": "nach der Abrechnung (3 Monate nach dem Ende der Arbeit)"
+    },
+    "allFigures": "Alle Zahlen",
+    "stale": "Diese Zahlen sind vielleicht nicht mehr aktuell. Sie wurden lange nicht geprüft. Oder es gibt wahrscheinlich schon einen neuen KV-Abschluss. Bitte prüf die Quelle."
+  },
+  "sk": {
+    "title": "Hlavné údaje",
+    "checked": "Overené",
+    "from": "platí od",
+    "group": "Skupina",
+    "unreviewed": "Dobrovoľník to ešte neoveril. Skôr ako sa na to spoľahneš, pozri si zdroj.",
+    "disclaimer": "Hrubé minimálne sumy pri plnom úväzku. Stupne podľa odpracovaných rokov a osobitné prípady nájdeš v zdroji.",
+    "details": "Podrobnosti",
+    "source": "Zdroj",
+    "deadlineWarning": "Táto zmluva má lehoty na uplatnenie nárokov: nároky ako nezaplatené nadčasy môžeš stratiť, ak ich neuplatníš (často písomne) do niekoľkých mesiacov.",
+    "facts": {
+      "min_pay_lowest": "Najnižšia minimálna mzda",
+      "min_pay_typical": "Kvalifikovaný pracovník (príklad)",
+      "latest_raise": "Posledné zvýšenie",
+      "weekly_hours": "Týždenný pracovný čas",
+      "special_payments": "13. a 14. plat",
+      "overtime_premium": "Príplatok za nadčas",
+      "claim_deadline": "Lehota na uplatnenie nároku",
+      "notice_period": "Výpovedná lehota",
+      "special_leave": "Platené voľno pri osobných udalostiach"
+    },
+    "units": {
+      "eur_month": "{amount} brutto/mesiac",
+      "eur_hour": "{amount} brutto/hodinu",
+      "percent": "{amount}",
+      "hours_week": "{n} hodín týždenne",
+      "months": "{n} mesiacov",
+      "weeks": "{n} týžd.",
+      "days": "{n} dní"
+    },
+    "items": {
+      "wedding": "Vlastná svadba",
+      "death_close": "Úmrtie blízkeho člena rodiny",
+      "moving": "Sťahovanie"
+    },
+    "phrases": {
+      "sp_due_30_6_30_11": "Urlaubsgeld do 30. júna, Weihnachtsgeld do 30. novembra (suma: pozri podrobnosti)",
+      "sp_one_month_each_handel": "Po jednom mesačnom plate: Urlaubsgeld do 30. júna, Weihnachtsgeld do 1. decembra",
+      "sp_bau": "Weihnachtsgeld podľa odpracovaných hodín; Urlaubsgeld vypláca BUAK",
+      "notice_law": "Určuje zákon (AngG/ABGB), nie táto zmluva",
+      "notice_bau": "pre obe strany; dlhšia po 10 a 15 rokoch",
+      "claim_hotel": "písomne; nadčasy: od výplatnej pásky, ostatné nároky: od skončenia pracovného pomeru",
+      "claim_after_due_written": "od splatnosti, písomne",
+      "claim_bau": "od doručenia vyúčtovania mzdy (3 mesiace po skončení pracovného pomeru)"
+    },
+    "allFigures": "Všetky údaje",
+    "stale": "Tieto údaje môžu byť zastarané: v poslednom čase neboli znova overené alebo už pravdepodobne bolo dohodnuté nové zvýšenie miezd. Pozri si zdroj."
+  },
+  "bg": {
+    "title": "Основни данни",
+    "checked": "Проверено",
+    "from": "важи от",
+    "group": "Група",
+    "unreviewed": "Още не е проверено от доброволец. Виж източника, преди да разчиташ на това.",
+    "disclaimer": "Минимални бруто суми за пълно работно време. За стъпки според стажа и специални случаи виж източника.",
+    "details": "Подробности",
+    "source": "Източник",
+    "deadlineWarning": "Този договор има срокове за претенции: претенции като неплатен извънреден труд може да се загубят, ако не ги предявиш (често писмено) в рамките на няколко месеца.",
+    "facts": {
+      "min_pay_lowest": "Най-ниска минимална заплата",
+      "min_pay_typical": "Квалифициран работник (пример)",
+      "latest_raise": "Последно увеличение",
+      "weekly_hours": "Работни часове седмично",
+      "special_payments": "13-та и 14-та заплата",
+      "overtime_premium": "Надбавка за извънреден труд",
+      "claim_deadline": "Срок за претенции",
+      "notice_period": "Срок на предизвестие",
+      "special_leave": "Платен отпуск при лични събития"
+    },
+    "units": {
+      "eur_month": "{amount} бруто/месец",
+      "eur_hour": "{amount} бруто/час",
+      "percent": "{amount}",
+      "hours_week": "{n} часа седмично",
+      "months": "{n} месеца",
+      "weeks": "{n} седмица/и",
+      "days": "{n} ден/дни"
+    },
+    "items": {
+      "wedding": "Собствената ти сватба",
+      "death_close": "Смърт на близък член на семейството",
+      "moving": "Преместване на жилище"
+    },
+    "phrases": {
+      "sp_due_30_6_30_11": "Urlaubsgeld до 30 юни, Weihnachtsgeld до 30 ноември (сума: виж подробностите)",
+      "sp_one_month_each_handel": "По една месечна заплата: Urlaubsgeld до 30 юни, Weihnachtsgeld до 1 декември",
+      "sp_bau": "Weihnachtsgeld според изработените часове; Urlaubsgeld се плаща чрез BUAK",
+      "notice_law": "Определя се от закона (AngG/ABGB), а не от този договор",
+      "notice_bau": "за двете страни; по-дълъг след 10 и 15 години",
+      "claim_hotel": "писмено; извънреден труд: след фиша за заплата, други претенции: след края на работата",
+      "claim_after_due_written": "от датата на падежа, писмено",
+      "claim_bau": "след получаване на сметката за заплатата (3 месеца след края на работата)"
+    },
+    "allFigures": "Всички данни",
+    "stale": "Тези данни може да са остарели: не са проверявани скоро или вероятно вече е договорено ново увеличение на заплатите. Провери източника."
+  },
+  "uk": {
+    "title": "Основні цифри",
+    "checked": "Перевірено",
+    "from": "діє з",
+    "group": "Група",
+    "unreviewed": "Волонтер ще не перевірив. Подивись джерело, перш ніж покладатися на ці дані.",
+    "disclaimer": "Мінімальні суми брутто для повної зайнятості. Ступені за стажем і особливі випадки дивись у джерелі.",
+    "details": "Деталі",
+    "source": "Джерело",
+    "deadlineWarning": "У цьому договорі є строки для вимог: вимоги, наприклад за неоплачену понаднормову роботу, можна втратити, якщо не заявити їх (часто письмово) протягом кількох місяців.",
+    "facts": {
+      "min_pay_lowest": "Найнижча мінімальна оплата",
+      "min_pay_typical": "Кваліфікований працівник (приклад)",
+      "latest_raise": "Останнє підвищення",
+      "weekly_hours": "Робочих годин на тиждень",
+      "special_payments": "13-та і 14-та зарплата",
+      "overtime_premium": "Доплата за понаднормові",
+      "claim_deadline": "Строк для вимог",
+      "notice_period": "Строк попередження",
+      "special_leave": "Оплачувані вихідні з особистих причин"
+    },
+    "units": {
+      "eur_month": "{amount} брутто/місяць",
+      "eur_hour": "{amount} брутто/година",
+      "percent": "{amount}",
+      "hours_week": "{n} год. на тиждень",
+      "months": "{n} міс.",
+      "weeks": "{n} тиж.",
+      "days": "{n} дн."
+    },
+    "items": {
+      "wedding": "Твоє весілля",
+      "death_close": "Смерть близького члена сім’ї",
+      "moving": "Переїзд"
+    },
+    "phrases": {
+      "sp_due_30_6_30_11": "Відпускні — до 30 червня, різдвяні — до 30 листопада (сума: див. деталі)",
+      "sp_one_month_each_handel": "По одній місячній зарплаті: відпускні — до 30 червня, різдвяні — до 1 грудня",
+      "sp_bau": "Різдвяні залежать від відпрацьованих годин; відпускні виплачує BUAK",
+      "notice_law": "Встановлено законом (AngG/ABGB), а не цим договором",
+      "notice_bau": "для обох сторін; довше після 10 і 15 років",
+      "claim_hotel": "письмово; понаднормові — після отримання розрахункового листка, інші вимоги — після закінчення роботи",
+      "claim_after_due_written": "від дати, коли належить виплата, письмово",
+      "claim_bau": "після отримання розрахунку зарплати (3 місяці після закінчення роботи)"
+    },
+    "allFigures": "Усі цифри",
+    "stale": "Ці цифри можуть бути застарілими: їх давно не перевіряли або, ймовірно, вже узгоджено нове підвищення. Перевір джерело."
+  },
+  "pl": {
+    "title": "Najważniejsze dane",
+    "checked": "Sprawdzono",
+    "from": "obowiązuje od",
+    "group": "Grupa",
+    "unreviewed": "Jeszcze niesprawdzone przez wolontariusza. Zajrzyj do źródła, zanim na tym polegasz.",
+    "disclaimer": "Minimalne kwoty brutto za pracę na pełny etat. Stopnie za staż i przypadki szczególne znajdziesz w źródle.",
+    "details": "Szczegóły",
+    "source": "Źródło",
+    "deadlineWarning": "Ten układ ma terminy na roszczenia: roszczenia, np. za niezapłacone nadgodziny, mogą przepaść, jeśli nie zgłosisz ich (często na piśmie) w ciągu kilku miesięcy.",
+    "facts": {
+      "min_pay_lowest": "Najniższe wynagrodzenie minimalne",
+      "min_pay_typical": "Pracownik wykwalifikowany (przykład)",
+      "latest_raise": "Ostatnia podwyżka",
+      "weekly_hours": "Tygodniowy czas pracy",
+      "special_payments": "13. i 14. pensja",
+      "overtime_premium": "Dodatek za nadgodziny",
+      "claim_deadline": "Termin na roszczenia",
+      "notice_period": "Okres wypowiedzenia",
+      "special_leave": "Płatne wolne z powodów osobistych"
+    },
+    "units": {
+      "eur_month": "{amount} brutto/miesiąc",
+      "eur_hour": "{amount} brutto/godzinę",
+      "percent": "{amount}",
+      "hours_week": "{n} godz. tygodniowo",
+      "months": "{n} mies.",
+      "weeks": "{n} tydz.",
+      "days": "{n} dni"
+    },
+    "items": {
+      "wedding": "Twój ślub",
+      "death_close": "Śmierć bliskiego członka rodziny",
+      "moving": "Przeprowadzka"
+    },
+    "phrases": {
+      "sp_due_30_6_30_11": "Dodatek urlopowy do 30 czerwca, dodatek świąteczny do 30 listopada (kwota: zobacz szczegóły)",
+      "sp_one_month_each_handel": "Po jednej miesięcznej pensji: dodatek urlopowy do 30 czerwca, dodatek świąteczny do 1 grudnia",
+      "sp_bau": "Dodatek świąteczny zależny od przepracowanych godzin; dodatek urlopowy wypłaca BUAK",
+      "notice_law": "Określony w ustawie (AngG/ABGB), nie w tym układzie",
+      "notice_bau": "dla obu stron; dłuższy po 10 i 15 latach",
+      "claim_hotel": "na piśmie; nadgodziny: od otrzymania paska wypłaty, inne roszczenia: od zakończenia pracy",
+      "claim_after_due_written": "od dnia wymagalności, na piśmie",
+      "claim_bau": "od otrzymania rozliczenia wynagrodzenia (3 miesiące po zakończeniu pracy)"
+    },
+    "allFigures": "Wszystkie dane",
+    "stale": "Te dane mogą być nieaktualne: dawno ich nie sprawdzano albo prawdopodobnie uzgodniono już nowe podwyżki. Sprawdź źródło."
+  },
+  "sq": {
+    "title": "Shifrat kryesore",
+    "checked": "Kontrolluar",
+    "from": "vlen nga",
+    "group": "Grupi",
+    "unreviewed": "Ende pa u kontrolluar nga një vullnetar. Shiko burimin para se të mbështetesh në të.",
+    "disclaimer": "Shuma minimale bruto për punë me kohë të plotë. Për shkallët sipas viteve të punës dhe raste të veçanta, shiko burimin.",
+    "details": "Detaje",
+    "source": "Burimi",
+    "deadlineWarning": "Kjo kontratë ka afate për kërkesat: kërkesat si orët shtesë të papaguara mund të humbasin nëse nuk i kërkon (shpesh me shkrim) brenda disa muajve.",
+    "facts": {
+      "min_pay_lowest": "Paga minimale më e ulët",
+      "min_pay_typical": "Punëtor i kualifikuar (shembull)",
+      "latest_raise": "Rritja e fundit",
+      "weekly_hours": "Orët e punës në javë",
+      "special_payments": "Paga e 13-të dhe e 14-të",
+      "overtime_premium": "Shtesa për orët shtesë",
+      "claim_deadline": "Afati për kërkesat",
+      "notice_period": "Afati i njoftimit",
+      "special_leave": "Pushim me pagesë për ngjarje personale"
+    },
+    "units": {
+      "eur_month": "{amount} bruto/muaj",
+      "eur_hour": "{amount} bruto/orë",
+      "percent": "{amount}",
+      "hours_week": "{n} orë në javë",
+      "months": "{n} muaj",
+      "weeks": "{n} javë",
+      "days": "{n} ditë"
+    },
+    "items": {
+      "wedding": "Martesa jote",
+      "death_close": "Vdekja e një anëtari të afërt të familjes",
+      "moving": "Ndërrimi i banesës"
+    },
+    "phrases": {
+      "sp_due_30_6_30_11": "Urlaubsgeld deri më 30 qershor, Weihnachtsgeld deri më 30 nëntor (shuma: shiko detajet)",
+      "sp_one_month_each_handel": "Nga një pagë mujore secila: Urlaubsgeld deri më 30 qershor, Weihnachtsgeld deri më 1 dhjetor",
+      "sp_bau": "Weihnachtsgeld sipas orëve të punuara; Urlaubsgeld paguhet nga BUAK",
+      "notice_law": "Përcaktohet me ligj (AngG/ABGB), jo me këtë kontratë",
+      "notice_bau": "për të dyja palët; më i gjatë pas 10 dhe 15 vjetësh",
+      "claim_hotel": "me shkrim; orët shtesë: pas fletëpagesës, kërkesat e tjera: pas mbarimit të punës",
+      "claim_after_due_written": "nga data e pagesës, me shkrim",
+      "claim_bau": "pas marrjes së pasqyrës së pagës (3 muaj pas mbarimit të punës)"
+    },
+    "allFigures": "Të gjitha shifrat",
+    "stale": "Këto shifra mund të jenë të vjetruara: nuk janë rikontrolluar së fundi ose ndoshta është rënë dakord për një rritje të re të pagave. Kontrollo burimin."
   }
 }

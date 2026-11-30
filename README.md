@@ -3,7 +3,7 @@
 
 # Avusturya İşçi Hakları Rehberi
 
-Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, Hırvatça, Sırpça (Latin alfabesi), Boşnakça, Romence, Macarca, Slovence, Almanca ve İngilizce içerir. İlk dil tarayıcı ayarına göre seçilir; kullanıcı tercihi sonraki sayfalarda korunur. Konu kartlarını açarak kısa özetleri ve ilgili kaynakları görebilirsiniz.
+Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, Hırvatça, Sırpça (Latin alfabesi), Boşnakça, Arnavutça, Romence, Macarca, Slovence, Slovakça, Lehçe, Bulgarca, Ukraynaca, Almanca, Basit Almanca (Einfache Sprache) ve İngilizce içerir (15 dil). Dil listesi tek yerde: `assets/common.js` → `LANGUAGES`. İlk dil tarayıcı ayarına göre seçilir; kullanıcı tercihi sonraki sayfalarda korunur. Konu kartlarını açarak kısa özetleri ve ilgili kaynakları görebilirsiniz.
 
 ## Özellikler
 
@@ -19,7 +19,7 @@ Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, H
 - Arbeiterkammer (AK), ÖGB ve resmi Avusturya mevzuat sistemi RIS bağlantıları
 - Dil içeriklerinin ve ortak kart simgelerinin `content/` altındaki JSON dosyalarında saklanması
 - Diller arası kavram sözlüğü (62 kavram): "annelik" aratınca Mutterschutz, Wochengeld ve Karenz bulunur; Almanca karşılıklar arama kutusunun altında ipucu olarak gösterilir
-- KV konu başlıkları kavramlara bağlanır ve 9 dilde gösterilir (Almanca asıl başlık ipucu olarak); hak düşürücü süresi olan sözleşmelerde uyarı
+- KV konu başlıkları kavramlara bağlanır ve tüm arayüz dillerinde gösterilir (Almanca asıl başlık ipucu olarak); hak düşürücü süresi olan sözleşmelerde uyarı
 - 21 yaygın sözleşmede kaynaklı "önemli rakamlar" (asgari ücret, son zam, fazla mesai zammı, hak düşürücü süre, ücretli mazeret izni…); ana sayfa arama sonuçlarında kısa önizleme; eskiyen rakamlar için uyarı
 - Sözleşme kutularında sorumlu sendika (bağlantılı) ve sayfa altında uygulama sürümü ile veri güncelleme tarihi
 - Aradığını bulamayan kullanıcı için "bize bildirin" bağlantısı (sorguyla önceden doldurulmuş GitHub issue, `search-gap` etiketi)
@@ -45,7 +45,7 @@ Yeni bir terim eklemek için ilgili dilin listesine yazmanız yeterlidir. Eşle�
 
 **KV konu başlıkları:** `scripts/build-topic-map.mjs` katalogdaki ~1.500 konu başlığını kavramlara bağlar ve `content/topic-concepts.json` yazar (eşlenemeyenleri listeler). Otomatik eşleme yanlışsa `content/topic-overrides.json` içine elle düzeltme yazın.
 
-**Önemli rakamlar:** `content/kv-facts.json` (rakamlar + kaynak URL'si) ve `content/kv-facts-ui.json` (9 dilde metinler). Sözleşme metni kopyalanmaz; yalnızca rakamlar ve kendi cümlelerimiz. Bir gönüllü kaynağı kontrol edince ilgili kayıtta `"reviewed": true` yapın; o zamana kadar sayfada "henüz kontrol edilmedi" notu görünür.
+**Önemli rakamlar:** `content/kv-facts.json` (rakamlar + kaynak URL'si) ve `content/kv-facts-ui.json` (tüm dillerde metinler). Sözleşme metni kopyalanmaz; yalnızca rakamlar ve kendi cümlelerimiz. Bir gönüllü kaynağı kontrol edince ilgili kayıtta `"reviewed": true` yapın; o zamana kadar sayfada "henüz kontrol edilmedi" notu görünür.
 
 **Üretilen veri depoda tutulmaz.** `content/collective-agreements.json`, `content/search-index.json` ve `content/topic-concepts.json` her yayında GitHub Actions'ta yeniden üretilir ve yalnızca GitHub Pages'e yüklenir (`.gitignore`'da). Yerelde ilk kez ve sözlüğü veya içeriği değiştirdikten sonra:
 
@@ -60,6 +60,16 @@ node --test tests/*.test.mjs              # altın sorgular dahil tüm testler
 İki sayfada ortak metinler (gönüllü uyarısı, arama başlıkları, "sık arananlar" önerileri) `content/shared-ui.json` içindedir. Toplu sözleşmeler `search-index.json` içinde değil, doğrudan `content/collective-agreements.json` üzerinden aranır; rehber kartları da ayrıca puanlandığından indeks küçüktür (~55 KB). Arama yapay zekâ yanıtı üretmez; yalnızca ilgili kaynakları bulur.
 
 ### Terimleri gönüllülerle gözden geçirme
+
+### Yeni dil eklemek
+
+1. `python3 scripts/i18n-tool.py extract <kod> paket.json` (Basit Almanca gibi Almancadan türetilen bir dil için `--source de`) tüm çevrilecek metinleri tek pakete toplar: rehber (`content/en.json`), 7 dosyadaki arayüz metinleri ve arama terimleri.
+2. Paket çevrilir (`guide`, `ui` aynı yapıda; `terms` yolu başına o dildeki arama sözcükleri listesi).
+3. `python3 scripts/i18n-tool.py merge <kod> ceviri.json` metinleri doğru yerlere yazar (`--term-lang ""` terimleri atlar).
+4. `assets/common.js` → `LANGUAGES`'a girdiyi ekleyin (ana dili konuşan biri kontrol edene kadar `unreviewed` notuyla), `sw.js` PRECACHE'e `content/<kod>.json`, `tests/languages.mjs` → `TERM_LANGUAGES`'a terim anahtarını; `tests/golden-queries.json`'a birkaç örnek arama.
+5. `scripts/build-data.sh && node --test tests/*.test.mjs`.
+
+Kontrol edilmemiş çevirilerde (`unreviewed`) sayfada kısa bir uyarı görünür; dil kontrol edilince alanı silin.
 
 `python3 scripts/export-terminology.py` her dil için `docs/terminology-review/<dil>.md` dosyası üretir (Hırvatça, Sırpça ve Boşnakça tek dosyada). Dosyayı o dili konuşan bir gönüllüye verin; düzeltmeler `content/concepts.json`'a işlenir ve testler çalıştırılır.
 
@@ -99,7 +109,7 @@ Bir gönüllü rakamları kaynakla karşılaştırınca `checkedAt`'i günceller
 
 ## Meslek adları
 
-`content/job-aliases.json` meslek adlarını (7 dil anahtarı: de, tr, sh, ro, hu, sl, en) sözleşme gruplarına (`groupId`) bağlar. Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme en üste çıkar. Yalnızca o sektöre özgü kelimeler ekleyin; testler (`tests/search.test.mjs`) her `groupId`'nin katalogda var olduğunu ve örnek sorguları denetler.
+`content/job-aliases.json` meslek adlarını (dil anahtarları: de, tr, sh, ro, hu, sl, en, sq, pl, sk, bg, uk; Basit Almanca `de` terimlerini kullanır) sözleşme gruplarına (`groupId`) bağlar. Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme en üste çıkar. Yalnızca o sektöre özgü kelimeler ekleyin; testler (`tests/search.test.mjs`) her `groupId`'nin katalogda var olduğunu ve örnek sorguları denetler.
 
 ## Yeni ücret tablosu uyarısı ve rakam önerileri
 

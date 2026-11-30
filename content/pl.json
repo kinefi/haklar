@@ -1,0 +1,286 @@
+{
+  "brand": "Moje prawa w pracy",
+  "guideLink": "Moje prawa w pracy",
+  "payLink": "Wynagrodzenie i podatki",
+  "languageLabel": "Wybierz język",
+  "catalogLink": "Układy zbiorowe",
+  "eyebrow": "Austria · Życie zawodowe",
+  "title": "Poznaj swoje prawa w pracy.",
+  "intro": "Krótkie, jasne informacje. Otwórz kartę, żeby zobaczyć szczegóły i wyjątki.",
+  "tip": "Otwórz kartę, żeby zobaczyć szczegóły",
+  "sectionTitle": "Częste pytania",
+  "sectionIntro": "Zasady mogą się różnić w zależności od branży i układu zbiorowego (Kollektivvertrag).",
+  "helpTitle": "Masz problem?",
+  "helpText": "Zachowaj swoje dokumenty i poproś o bezpłatną poradę. Pytaj, zanim podpiszesz coś, czego nie rozumiesz.",
+  "disclaimer": "Ta strona podaje ogólne informacje, a nie poradę prawną. Omów swoją sytuację z Arbeiterkammer (AK, Izba Pracy) albo ze związkiem zawodowym.",
+  "footer": "Źródła: Arbeiterkammer (AK), Österreichischer Gewerkschaftsbund (ÖGB), kollektivvertrag.at i RIS. Zasady mogą się zmieniać. Aktualne informacje uzyskasz u przedstawiciela pracowników w firmie, w związku zawodowym albo w źródle. RIS publikuje oficjalne austriackie ustawy po niemiecku.",
+  "open": "Otwórz szczegóły",
+  "close": "Zamknij szczegóły",
+  "sources": "Źródła",
+  "helpLinks": [
+    {
+      "label": "AK Styria (Steiermark)",
+      "url": "https://stmk.arbeiterkammer.at/ueberuns/kontakt/Kontakt.html"
+    },
+    {
+      "label": "ÖGB",
+      "url": "https://www.oegb.at/themen/arbeitsrecht"
+    },
+    {
+      "label": "RIS · Austriackie ustawy (po niemiecku)",
+      "url": "https://www.ris.bka.gv.at/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Układy zbiorowe (Kollektivvertrag)",
+      "teaser": "Sprawdź minimalne wynagrodzenie i warunki pracy.",
+      "intro": "Układy zbiorowe ustalają minimalne wynagrodzenie i warunki pracy w wielu branżach.",
+      "bullets": [
+        "To, który układ obowiązuje, zależy głównie od branży pracodawcy i twojej kategorii pracownika. Zapytaj pracodawcę, który układ cię obejmuje.",
+        "Szukaj według branży, regionu i rodzaju zatrudnienia. Sama nazwa twojego stanowiska może nie wystarczyć, żeby znaleźć właściwy układ.",
+        "W Austrii nie ma jednej ustawowej płacy minimalnej dla wszystkich. Sprawdź tabelę płac w układzie, który cię obejmuje.",
+        "13. i 14. pensja jest w wielu branżach przewidziana w układach zbiorowych albo w umowach o pracę. Ustawa nie gwarantuje jej automatycznie wszystkim."
+      ],
+      "links": [
+        {
+          "label": "Szukaj wszystkich układów · kollektivvertrag.at",
+          "url": "https://www.kollektivvertrag.at/"
+        },
+        {
+          "label": "Wyszukiwarka układów zbiorowych · WKO",
+          "url": "https://www.wko.at/oe/kollektivvertraege"
+        },
+        {
+          "label": "AK · Prawo pracy",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        }
+      ],
+      "id": "collective-agreements"
+    },
+    {
+      "title": "Czas pracy",
+      "teaser": "Zapisuj, kiedy zaczynasz i kończysz pracę.",
+      "intro": "Ustawowa norma to 40 godzin tygodniowo i 8 godzin dziennie. Wiele układów zbiorowych ustala mniej; często jest to 38,5 godziny.",
+      "bullets": [
+        "38,5 godziny nie obowiązuje wszystkich. Godziny zależą od układu w branży i kategorii pracownika. W niektórych zawodach są też specjalne zasady pracy zmianowej.",
+        "Pracodawca musi zapisywać czas pracy. Prowadź też własne zapiski i poproś o kopię.",
+        "Jeśli pracujesz dłużej niż 6 godzin dziennie, zwykle przysługuje ci przerwa co najmniej 30 minut.",
+        "Między zmianami przysługuje ci zwykle 11 godzin odpoczynku. W niektórych branżach są wyjątki i zasady odpoczynku zastępczego."
+      ],
+      "links": [
+        {
+          "label": "AK · Czas pracy",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "working-hours"
+    },
+    {
+      "title": "Nadgodziny i przerwy",
+      "teaser": "Dodatkowe godziny muszą być wyrównane.",
+      "intro": "Dodatkowa praca nie powinna być bezpłatna. Zapisuj swoje godziny i polecenia przełożonego.",
+      "bullets": [
+        "Za nadgodziny zwykle należy ci się dodatek co najmniej 50% albo odpowiedni czas wolny. Układ zbiorowy może dawać więcej.",
+        "Są ustawowe limity i wyjątki. Ogólne maksimum, razem z nadgodzinami, to 12 godzin dziennie i 60 godzin tygodniowo; średnio w dłuższym okresie zwykle nie więcej niż 48 godzin tygodniowo.",
+        "Przy pracy w niepełnym wymiarze dodatkowe godziny nie zawsze są nadgodzinami w sensie prawnym. Mogą obowiązywać inne zasady.",
+        "Zachowuj paski wypłat (Lohnzettel), grafiki zmian i zapisy czasu pracy."
+      ],
+      "links": [
+        {
+          "label": "AK · Czas pracy",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "overtime"
+    },
+    {
+      "title": "Urlop wypoczynkowy i święta",
+      "teaser": "Sprawdź swój urlop i wynagrodzenie za święta.",
+      "intro": "Większości pracowników przysługuje 5 tygodni płatnego urlopu w roku.",
+      "bullets": [
+        "Przy pięciodniowym tygodniu pracy to zwykle 25 dni roboczych. Pod pewnymi warunkami, po długim stażu, urlop rośnie do 6 tygodni.",
+        "Ustal terminy urlopu z pracodawcą. Nie bierz urlopu bez zgody. Niewykorzystane dni nie przepadają automatycznie.",
+        "Jeśli nie pracujesz w święto, zwykle dalej dostajesz wynagrodzenie. Specjalne zasady za pracę w święto zależą od ustawy i układu zbiorowego.",
+        "Gdy praca się kończy, mogą ci się należeć pieniądze za niewykorzystany urlop."
+      ],
+      "links": [
+        {
+          "label": "AK · Urlop",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Urlaub/index.html"
+        }
+      ],
+      "id": "leave"
+    },
+    {
+      "title": "Zwolnienie lekarskie i opieka nad bliskimi",
+      "teaser": "Powiadom pracodawcę jak najszybciej.",
+      "intro": "Jeśli nie możesz pracować, od razu powiadom pracodawcę.",
+      "bullets": [
+        "Pracodawca może żądać zaświadczenia lekarskiego od pierwszego dnia. Załatw je na czas.",
+        "Podczas choroby wynagrodzenie może być wypłacane jeszcze przez pewien czas. Jak długo, zależy od stażu pracy i twojej sytuacji.",
+        "Pflegefreistellung to krótkie, płatne zwolnienie z pracy na opiekę nad bliskim. Pflegekarenz i Pflegeteilzeit to osobne, dłuższe formy urlopu opiekuńczego albo zmniejszenia godzin pracy. Poproś AK o sprawdzenie warunków w twojej sprawie.",
+        "Zachowuj wiadomości do pracodawcy i dokumenty lekarskie."
+      ],
+      "links": [
+        {
+          "label": "AK · Prawo pracy",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        },
+        {
+          "label": "RIS · Austriackie ustawy (po niemiecku)",
+          "url": "https://www.ris.bka.gv.at/"
+        }
+      ],
+      "id": "care"
+    },
+    {
+      "title": "Początek pracy, wynagrodzenie i odejście z pracy",
+      "teaser": "Bierz kopie dokumentów i je zachowuj.",
+      "intro": "Zanim zaczniesz pracę, potwierdź wynagrodzenie, godziny pracy i obowiązki.",
+      "bullets": [
+        "Pracodawca musi zgłosić cię do ubezpieczenia społecznego, zanim zaczniesz pracę. Poproś o kopię zgłoszenia.",
+        "Jeśli nie ma pisemnej umowy o pracę, pracodawca musi ci dać Dienstzettel (pisemne potwierdzenie najważniejszych warunków pracy). Pytaj, zanim podpiszesz coś, czego nie rozumiesz.",
+        "Sprawdzaj paski wypłat i przelewy na konto. Jeśli brakuje pieniędzy, upomnij się na piśmie i zachowaj dokumenty.",
+        "Przy zwolnieniu albo odejściu z pracy mogą obowiązywać okresy wypowiedzenia i zasady formalne. Skontaktuj się z AK albo związkiem zawodowym, zanim minie termin."
+      ],
+      "links": [
+        {
+          "label": "AK · Prawo pracy",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/index.html"
+        }
+      ],
+      "id": "employment"
+    },
+    {
+      "id": "sonderzahlungen",
+      "title": "Premia, 13. i 14. pensja (Sonderzahlungen)",
+      "teaser": "Sprawdź zasady dodatku urlopowego i świątecznego.",
+      "intro": "W Austrii 13. pensja (Urlaubsgeld, dodatek urlopowy) i 14. pensja (Weihnachtsgeld, dodatek świąteczny) wynikają z układów zbiorowych (KV) albo umów o pracę, a nie z ogólnej ustawy.",
+      "keywords": [
+        "premia",
+        "13. pensja",
+        "14. pensja",
+        "sonderzahlungen",
+        "urlaubsgeld",
+        "weihnachtsgeld"
+      ],
+      "bullets": [
+        "Większość układów zbiorowych daje pracownikom dwie specjalne wypłaty w roku (zwykle latem i w listopadzie/grudniu).",
+        "Jeśli twoja praca nie trwała przez cały rok kalendarzowy, specjalne wypłaty liczy się proporcjonalnie (Aliquotierung).",
+        "W granicach rocznej szóstej części (Jahressechstel) 13. i 14. pensja są opodatkowane dużo niżej niż zwykła miesięczna pensja.",
+        "Sprawdź w swoim układzie zbiorowym zasady zwrotu tych pieniędzy, jeśli odejdziesz z pracy bez ważnego powodu albo pracodawca zwolni cię dyscyplinarnie."
+      ],
+      "links": [
+        {
+          "label": "AK · Dodatek urlopowy i świąteczny",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitsentgelt/Urlaubs-_und_Weihnachtsgeld.html"
+        }
+      ]
+    },
+    {
+      "id": "vorsorge",
+      "title": "Odprawa i Vorsorgekasse (Abfertigung Neu)",
+      "teaser": "Sprawdzaj składkę 1,53%, którą pracodawca płaci za ciebie.",
+      "intro": "Przy wszystkich umowach o pracę zawartych od 2003 roku pracodawca co miesiąc wpłaca składki do pracowniczej kasy zapobiegawczej (Betriebliche Vorsorgekasse).",
+      "keywords": [
+        "vorsorge",
+        "vorsorgekasse",
+        "odprawa",
+        "abfertigung neu"
+      ],
+      "bullets": [
+        "Od drugiego miesiąca pracy pracodawca wpłaca do kasy 1,53% twojego wynagrodzenia brutto (razem z dodatkami). Nie jest to potrącane z twojej pensji.",
+        "Zebrane pieniądze nigdy nie przepadają, nawet jeśli to ty złożysz wypowiedzenie. Zostają na twoim koncie w kasie.",
+        "Wypłata gotówki wymaga co najmniej 3 lat (36 miesięcy) składek oraz odpowiedniego sposobu zakończenia pracy (np. zwolnienie przez pracodawcę albo rozwiązanie za porozumieniem stron).",
+        "Co roku dostajesz wyciąg z konta. Widać na nim, która Vorsorgekasse ma twoje pieniądze i ile masz na koncie."
+      ],
+      "links": [
+        {
+          "label": "AK · Abfertigung Neu",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/abfertigung/Abfertigung_neu.html"
+        }
+      ]
+    },
+    {
+      "id": "termination",
+      "title": "Wypowiedzenie i zwolnienie dyscyplinarne (Kündigung & Entlassung)",
+      "teaser": "Nigdy nie podpisuj niczego w pośpiechu i pod presją.",
+      "intro": "Praca może się skończyć przez wypowiedzenie ze strony pracodawcy (Kündigung), zwolnienie dyscyplinarne bez wypowiedzenia (Entlassung), twoje odejście albo porozumienie stron (einvernehmliche Lösung).",
+      "keywords": [
+        "zwolnienie",
+        "zwolnili mnie",
+        "wypowiedzenie",
+        "kundigung",
+        "entlassung",
+        "okres wypowiedzenia"
+      ],
+      "bullets": [
+        "Nie podpisuj porozumienia o rozwiązaniu umowy (einvernehmliche Lösung) pod presją. Podpisując je, zwykle tracisz prawo do zaskarżenia zakończenia pracy.",
+        "Pracodawca musi przestrzegać ustawowych albo wynikających z układu zbiorowego okresów wypowiedzenia (Kündigungsfristen) i terminów zakończenia pracy.",
+        "Terminy na zaskarżenie niesprawiedliwego zwolnienia są bardzo krótkie (często 1 do 2 tygodni). Od razu skontaktuj się z AK albo ze swoim związkiem zawodowym.",
+        "Sprawdź ostatni pasek wypłaty, pieniądze za niewykorzystany urlop (Urlaubsersatzleistung) i świadectwo pracy (Dienstzeugnis). Szybko zarejestruj się w AMS (urząd pracy)."
+      ],
+      "links": [
+        {
+          "label": "AK · Zakończenie pracy",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/beendigung/index.html"
+        }
+      ]
+    },
+    {
+      "title": "Odzież robocza i czas przebierania się",
+      "teaser": "Obowiązkowe przebieranie się może się liczyć jako czas pracy.",
+      "intro": "Jeśli pracodawca wymaga określonej odzieży albo sprzętu ochronnego i musisz się przebrać w pracy, czas przebierania się może się liczyć jako czas pracy.",
+      "bullets": [
+        "Nie dotyczy to automatycznie każdej pracy. Liczy się, czy odzież jest obowiązkowa i czy musisz się przebierać w miejscu pracy.",
+        "Zapisuj czas przebierania się oraz godziny rozpoczęcia i zakończenia pracy.",
+        "Układ zbiorowy albo zasady w firmie mogą dodawać warunki. Zapytaj AK albo związek zawodowy o swoją sytuację."
+      ],
+      "links": [
+        {
+          "label": "AK · Czas pracy",
+          "url": "https://www.arbeiterkammer.at/beratung/arbeitundrecht/Arbeitszeit/index.html"
+        }
+      ],
+      "id": "workwear"
+    },
+    {
+      "title": "Dzieci i prawa rodzinne",
+      "teaser": "Sprawdź ochronę macierzyństwa, urlop rodzicielski i świadczenia rodzinne.",
+      "intro": "Gdy masz dziecko, mogą ci przysługiwać różne urlopy i świadczenia rodzinne.",
+      "bullets": [
+        "Mutterschutz (ochrona macierzyństwa), Elternkarenz (urlop rodzicielski) i Elternteilzeit (praca w niepełnym wymiarze dla rodziców) to różne prawa. Obowiązują terminy zgłoszenia; zapytaj AK, zanim wyślesz pisemne zgłoszenie pracodawcy.",
+        "Kinderbetreuungsgeld (zasiłek na opiekę nad dzieckiem) i Familienbeihilfe (zasiłek rodzinny) to osobne świadczenia rodzinne. Prawo do nich może zależeć od miejsca zamieszkania i innych warunków.",
+        "Papamonat (miesiąc dla taty) i urlop na opiekę nad dzieckiem mają określone warunki. Sprawdź aktualne zasady w AK."
+      ],
+      "links": [
+        {
+          "label": "AK · Rodzina i praca",
+          "url": "https://www.arbeiterkammer.at/beratung/berufundfamilie/index.html"
+        }
+      ],
+      "id": "family"
+    },
+    {
+      "title": "Podatki i paski wypłat",
+      "teaser": "Sprawdź, czy należy ci się zwrot podatku.",
+      "intro": "Z twojego wynagrodzenia potrącane są podatek i składki na ubezpieczenie społeczne. Regularnie sprawdzaj pasek wypłaty.",
+      "bullets": [
+        "Dzięki Arbeitnehmerveranlagung (rozliczenie roczne podatku pracownika) możesz odzyskać część nadpłaconego podatku od wynagrodzenia.",
+        "Ulgi podatkowe, takie jak Familienbonus i Pendlerpauschale, zależą od spełnienia warunków i nie przysługują automatycznie wszystkim.",
+        "Wynagrodzenie brutto, netto, podatek i składki na ubezpieczenie społeczne to różne pozycje. Zapytaj AK, jeśli nie rozumiesz swojego paska wypłaty."
+      ],
+      "links": [
+        {
+          "label": "AK · Podatki i dochody",
+          "url": "https://www.arbeiterkammer.at/beratung/steuerundeinkommen/index.html"
+        }
+      ],
+      "id": "tax"
+    }
+  ],
+  "searchLabel": "Szukaj tematów lub słów",
+  "searchPlaceholder": "Np. premia, odprawa, wypowiedzenie, próg podatkowy...",
+  "noResults": "Nie znaleziono pasujących tematów."
+}

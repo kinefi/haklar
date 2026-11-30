@@ -56,7 +56,7 @@ def normalize_text(text: str) -> str:
 
 def words(text: str) -> str:
     """Mirrors `words()` in assets/common.js: 'Annelik, izni!' -> 'annelik izni'."""
-    return re.sub(r"[^a-z0-9]+", " ", normalize_text(text)).strip()
+    return re.sub(r"[^a-z0-9\u0400-\u04ff]+", " ", re.sub(r"['’ʼ]", "", normalize_text(text))).strip()
 
 
 def term_variants(raw: str) -> set[str]:
@@ -126,7 +126,7 @@ def term_matches(padded: str, term: str, concept_id: str, index: ConceptIndex) -
 
 def tokenize(text: str) -> list[str]:
     norm = normalize_text(text)
-    raw_tokens = re.findall(r"[a-z0-9]{2,}", norm)
+    raw_tokens = re.findall(r"[a-z0-9\u0400-\u04ff]{2,}", re.sub(r"['’ʼ]", "", norm))
     return [t for t in raw_tokens if t not in STOPWORDS]
 
 

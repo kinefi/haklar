@@ -23,9 +23,13 @@ const args = process.argv.slice(2);
 const option = (name, fallback) => (args.includes(name) ? args[args.indexOf(name) + 1] : fallback);
 const OUT = option("--out", new URL("..", import.meta.url).pathname);
 const BASE = option("--base", "https://kinefi.github.io/haklar/").replace(/\/?$/, "/");
-const LANGS = ["tr", "hr", "sr", "bs", "ro", "hu", "sl", "de", "en"];
-const NAMES = { tr: "Türkçe", hr: "Hrvatski", sr: "Srpski", bs: "Bosanski", ro: "Română", hu: "Magyar", sl: "Slovenščina", de: "Deutsch", en: "English" };
-const HREFLANG = { tr: "tr", hr: "hr", sr: "sr-Latn", bs: "bs", ro: "ro", hu: "hu", sl: "sl", de: "de", en: "en" };
+// Dil listesi tek yerden: assets/common.js LANGUAGES.
+const { LANGUAGES } = require("../assets/common.js");
+const LANGS = Object.keys(LANGUAGES);
+const NAMES = Object.fromEntries(LANGS.map((code) => [code, LANGUAGES[code].name]));
+const HREFLANG = Object.fromEntries(LANGS.map((code) => [code, LANGUAGES[code].html]));
+// "de-simple" de html dili "de"; arama motorları için ayrı bir hreflang alternatifi değil (de ile çakışırdı).
+const HAS_HREFLANG = (code) => code !== "de-simple";
 
 const read = (path) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), "utf8"));
 const concepts = read("content/concepts.json");
@@ -65,7 +69,7 @@ function agreementsByConcept() {
 
 function page({ lang, title, description, path, alternates, body }) {
   const s = ui[lang];
-  const links = alternates.map(([code, href]) => `<link rel="alternate" hreflang="${HREFLANG[code]}" href="${esc(BASE + href)}">`).join("\n  ");
+  const links = alternates.filter(([code]) => HAS_HREFLANG(code)).map(([code, href]) => `<link rel="alternate" hreflang="${HREFLANG[code]}" href="${esc(BASE + href)}">`).join("\n  ");
   const others = alternates.filter(([code]) => code !== lang)
     .map(([code, href]) => `<a href="${esc("../../" + href)}" hreflang="${HREFLANG[code]}" lang="${HREFLANG[code]}">${esc(NAMES[code])}</a>`).join(" · ");
   return `<!DOCTYPE html>

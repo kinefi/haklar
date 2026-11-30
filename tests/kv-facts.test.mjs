@@ -11,8 +11,7 @@ const read = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url),
 const facts = read("content/kv-facts.json");
 const ui = read("content/kv-facts-ui.json");
 const { agreements } = read("content/collective-agreements.json");
-const LANGUAGES = ["tr", "hr", "sr", "bs", "ro", "hu", "sl", "de", "en"];
-const LOCALES = { tr: "tr-TR", hr: "hr-HR", sr: "sr-Latn-RS", bs: "bs-BA", ro: "ro-RO", hu: "hu-HU", sl: "sl-SI", de: "de-AT", en: "en-GB" };
+import { UI_LANGUAGES as LANGUAGES, LOCALES } from "./languages.mjs";
 
 test("her bilginin https kaynağı, kontrol tarihi ve bilinen birimi var", () => {
   const units = new Set(Object.keys(ui.en.units));

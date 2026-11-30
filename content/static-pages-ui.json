@@ -107,5 +107,77 @@
     "otherLanguages": "Other languages",
     "sections": "Sections",
     "disclaimer": "Volunteer project; not legal advice. The agreement text is binding. For questions, contact the Chamber of Labour (AK) or your union."
+  },
+  "de-simple": {
+    "topicsTitle": "Kollektivverträge nach Themen",
+    "topicsIntro": "Hier findest du: Welcher österreichische Kollektivvertrag regelt welches Thema?",
+    "topicIntro": "{count} Kollektivverträge regeln das Thema „{label}“. Die Namen der Abschnitte sind die Überschriften im Kollektivvertrag. Der Link öffnet den Abschnitt auf kollektivvertrag.at.",
+    "guidesTitle": "Ratgeber",
+    "openApp": "In der App öffnen",
+    "searchCatalog": "Kollektivverträge durchsuchen",
+    "allTopics": "Alle Themen",
+    "otherLanguages": "Andere Sprachen",
+    "sections": "Abschnitte",
+    "disclaimer": "Ein Projekt von Freiwilligen. Keine Rechtsberatung. Gültig ist nur der Text vom Kollektivvertrag. Hast du Fragen? Dann geh zur Arbeiterkammer (AK) oder zu deiner Gewerkschaft."
+  },
+  "sk": {
+    "topicsTitle": "Kolektívne zmluvy podľa tém",
+    "topicsIntro": "Zisti, ktorá rakúska kolektívna zmluva (Kollektivvertrag) upravuje ktorú tému.",
+    "topicIntro": "Tému „{label}“ upravuje {count} kolektívnych zmlúv. Názvy častí sú nemecké nadpisy v zmluve; odkaz otvorí danú časť na kollektivvertrag.at.",
+    "guidesTitle": "Sprievodca",
+    "openApp": "Otvoriť v aplikácii",
+    "searchCatalog": "Hľadať zmluvy",
+    "allTopics": "Všetky témy",
+    "otherLanguages": "Iné jazyky",
+    "sections": "Časti",
+    "disclaimer": "Dobrovoľnícky projekt; nie je to právne poradenstvo. Záväzný je text zmluvy. S otázkami sa obráť na Arbeiterkammer (AK, Komora práce) alebo na odbory."
+  },
+  "bg": {
+    "topicsTitle": "Колективни договори по теми",
+    "topicsIntro": "Виж кой австрийски колективен договор (Kollektivvertrag) обхваща коя тема.",
+    "topicIntro": "{count} колективни договора обхващат „{label}“. Имената на разделите са немските заглавия в договора; връзката отваря този раздел в kollektivvertrag.at.",
+    "guidesTitle": "Ръководство",
+    "openApp": "Отвори в приложението",
+    "searchCatalog": "Търси договори",
+    "allTopics": "Всички теми",
+    "otherLanguages": "Други езици",
+    "sections": "Раздели",
+    "disclaimer": "Доброволчески проект; не е правен съвет. Задължителен е текстът на договора. За въпроси се обърни към Arbeiterkammer (AK) или към синдиката си."
+  },
+  "uk": {
+    "topicsTitle": "Колективні договори за темами",
+    "topicsIntro": "Дізнайся, який австрійський колективний договір (Kollektivvertrag) охоплює яку тему.",
+    "topicIntro": "Тему «{label}» охоплюють колективні договори: {count}. Назви розділів — це німецькі заголовки з договору; посилання відкриває цей розділ на kollektivvertrag.at.",
+    "guidesTitle": "Довідник",
+    "openApp": "Відкрити в застосунку",
+    "searchCatalog": "Шукати договори",
+    "allTopics": "Усі теми",
+    "otherLanguages": "Інші мови",
+    "sections": "Розділи",
+    "disclaimer": "Волонтерський проєкт; не юридична консультація. Обов’язковим є текст договору. З питаннями звертайся до Arbeiterkammer (AK) або своєї профспілки."
+  },
+  "pl": {
+    "topicsTitle": "Układy zbiorowe według tematów",
+    "topicsIntro": "Sprawdź, który austriacki układ zbiorowy (Kollektivvertrag) obejmuje jaki temat.",
+    "topicIntro": "Temat „{label}” obejmuje {count} układów zbiorowych. Nazwy rozdziałów to niemieckie nagłówki z układu; link otwiera ten rozdział na kollektivvertrag.at.",
+    "guidesTitle": "Poradnik",
+    "openApp": "Otwórz w aplikacji",
+    "searchCatalog": "Szukaj układów",
+    "allTopics": "Wszystkie tematy",
+    "otherLanguages": "Inne języki",
+    "sections": "Rozdziały",
+    "disclaimer": "Projekt wolontariuszy; to nie jest porada prawna. Wiążący jest tekst układu. W razie pytań zwróć się do Izby Pracy (AK) albo swojego związku zawodowego."
+  },
+  "sq": {
+    "topicsTitle": "Kontratat kolektive sipas temës",
+    "topicsIntro": "Gjej cila kontratë kolektive austriake (Kollektivvertrag) përfshin cilën temë.",
+    "topicIntro": "{count} kontrata kolektive përfshijnë “{label}”. Emrat e pjesëve janë titujt gjermanisht në kontratë; lidhja e hap atë pjesë në kollektivvertrag.at.",
+    "guidesTitle": "Udhëzues",
+    "openApp": "Hape në aplikacion",
+    "searchCatalog": "Kërko kontrata",
+    "allTopics": "Të gjitha temat",
+    "otherLanguages": "Gjuhë të tjera",
+    "sections": "Pjesët",
+    "disclaimer": "Projekt vullnetar; nuk është këshillë juridike. Teksti i kontratës është i detyrueshëm. Për pyetje, kontakto Dhomën e Punës (AK) ose sindikatën tënde."
   }
 }

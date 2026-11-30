@@ -11,10 +11,17 @@
     hr: { name: "Hrvatski", short: "HR", html: "hr", locale: "hr-HR", error: "Sadržaj na hrvatskom nije moguće učitati. Osvježite stranicu." },
     sr: { name: "Srpski", short: "SR", html: "sr-Latn", locale: "sr-Latn-RS", error: "Sadržaj na srpskom nije moguće učitati. Osvežite stranicu." },
     bs: { name: "Bosanski", short: "BS", html: "bs", locale: "bs-BA", error: "Sadržaj na bosanskom nije moguće učitati. Osvježite stranicu." },
+    sq: { name: "Shqip", short: "SQ", html: "sq", locale: "sq-AL", error: "Përmbajtja në shqip nuk u ngarkua. Rifresko faqen.", unreviewed: "Ky përkthim është bërë me ndihmën e makinës dhe ende nuk është kontrolluar nga një folës amtar. Në rast dyshimi, shiko versionin gjermanisht ose anglisht." },
     ro: { name: "Română", short: "RO", html: "ro", locale: "ro-RO", error: "Conținutul în română nu s-a putut încărca. Reîncărcați pagina." },
     hu: { name: "Magyar", short: "HU", html: "hu", locale: "hu-HU", error: "A magyar tartalom nem tölthető be. Frissítse az oldalt." },
     sl: { name: "Slovenščina", short: "SL", html: "sl", locale: "sl-SI", error: "Vsebine v slovenščini ni bilo mogoče naložiti. Osvežite stran." },
+    sk: { name: "Slovenčina", short: "SK", html: "sk", locale: "sk-SK", error: "Obsah v slovenčine sa nepodarilo načítať. Obnov stránku.", unreviewed: "Tento preklad vznikol strojovo a ešte ho neskontroloval rodený hovoriaci. Ak si nie si istý, pozri nemeckú alebo anglickú verziu." },
+    pl: { name: "Polski", short: "PL", html: "pl", locale: "pl-PL", error: "Nie udało się wczytać treści po polsku. Odśwież stronę.", unreviewed: "To tłumaczenie powstało maszynowo i nie zostało jeszcze sprawdzone przez rodzimego użytkownika języka. W razie wątpliwości zajrzyj do wersji niemieckiej lub angielskiej." },
+    bg: { name: "Български", short: "BG", html: "bg", locale: "bg-BG", error: "Съдържанието на български не можа да се зареди. Презареди страницата.", unreviewed: "Този превод е машинен и още не е проверен от носител на езика. Ако се съмняваш, виж немската или английската версия." },
+    uk: { name: "Українська", short: "UK", html: "uk", locale: "uk-UA", error: "Не вдалося завантажити вміст українською. Онови сторінку.", unreviewed: "Цей переклад зроблено машинно, і його ще не перевірив носій мови. Якщо сумніваєшся, подивись німецьку або англійську версію." },
     de: { name: "Deutsch", short: "DE", html: "de", locale: "de-AT", error: "Deutsche Inhalte konnten nicht geladen werden. Bitte laden Sie die Seite neu." },
+    // Einfache Sprache (A2/B1); arama "de" terimlerini kullanır. Tarayıcı dili "de" ise standart Almanca seçilir.
+    "de-simple": { name: "Einfaches Deutsch", short: "DE+", html: "de", locale: "de-AT", error: "Die Seite konnte nicht laden. Lade die Seite neu.", unreviewed: "Diesen Text hat eine Maschine in einfache Sprache übertragen. Ein Mensch hat ihn noch nicht geprüft. Im Zweifel lies die normale deutsche Version." },
     en: { name: "English", short: "EN", html: "en", locale: "en-GB", error: "English content could not be loaded. Please reload the page." }
   };
   const DEFAULT_LANGUAGE = "tr";
@@ -31,9 +38,10 @@
       .trim();
   }
 
-  // "Annelik, izni!" -> "annelik izni" (yalnızca a-z0-9 sözcükleri, tek boşlukla)
+  // "Annelik, izni!" -> "annelik izni" (a-z0-9 ve Kiril sözcükleri, tek boşlukla).
+  // Ukraynaca kesme işareti sözcüğün parçasıdır: "м’ясник" -> "мясник".
   function words(value) {
-    return normalize(value).replace(/[^a-z0-9]+/g, " ").trim();
+    return normalize(value).replace(/['’ʼ]/g, "").replace(/[^a-z0-9\u0400-\u04ff]+/g, " ").trim();
   }
 
   // ---- JSON yükleme (önbellekli, hata olunca yeniden denenebilir) ----
@@ -89,20 +97,26 @@
     }
   }
 
+  // 15 dil düğme sırasına sığmadığı için yerel bir açılır liste: her dil kendi adıyla, telefonda sistem seçicisi açılır.
   function renderLanguageSwitcher(container, activeLanguage, onSelect) {
-    container.replaceChildren(...Object.entries(LANGUAGES).map(([code, details]) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.lang = details.html;
-      button.textContent = details.short;
-      button.setAttribute("aria-label", details.name);
-      button.setAttribute("aria-pressed", String(code === activeLanguage));
-      button.addEventListener("click", () => {
-        rememberLanguage(code);
-        onSelect(code);
-      });
-      return button;
-    }));
+    const select = document.createElement("select");
+    select.className = "language-select";
+    select.setAttribute("aria-label", "Language · Dil · Jezik · Sprache · Gjuha · Мова");
+    for (const [code, details] of Object.entries(LANGUAGES)) {
+      const option = new Option(details.name, code, false, code === activeLanguage);
+      option.lang = details.html;
+      select.add(option);
+    }
+    select.addEventListener("change", () => {
+      rememberLanguage(select.value);
+      onSelect(select.value);
+    });
+    const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    icon.setAttribute("viewBox", "0 0 24 24");
+    icon.setAttribute("aria-hidden", "true");
+    icon.classList.add("language-icon");
+    icon.innerHTML = '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>';
+    container.replaceChildren(icon, select);
   }
 
   // ---- "Bulamadınız mı?" bildirimi ----
@@ -217,10 +231,29 @@
     try {
       const shared = await loadJson("content/shared-ui.json");
       applyStrings("shared", shared[language] || shared.en || {});
+      renderTranslationNote(language);
       await renderAppInfo(language, shared[language] || shared.en || {});
     } catch (error) {
       console.warn("Could not load shared UI strings.", error);
     }
+  }
+
+  // Henüz ana dili konuşan biri tarafından kontrol edilmemiş dillerde gönüllü notunun altında kısa bir uyarı.
+  // Kontrol edilince LANGUAGES girdisinden "unreviewed" alanını silmek yeterli.
+  function renderTranslationNote(language) {
+    const anchor = document.querySelector(".volunteer-note");
+    if (!anchor) return;
+    let note = document.querySelector(".translation-note");
+    const text = LANGUAGES[language]?.unreviewed;
+    if (!text) {
+      note?.remove();
+      return;
+    }
+    if (!note) {
+      note = el("p", { class: "translation-note", role: "note" });
+      anchor.before(note);
+    }
+    note.textContent = text;
   }
 
   // Sayfa altındaki "Sürüm 1.9.0 (29.11.2026) · Sözleşme verileri: 23.11.2026" satırı.
@@ -229,7 +262,7 @@
   async function renderAppInfo(language, strings) {
     const node = document.querySelector("#appInfo");
     if (!node) return;
-    const locale = { tr: "tr-TR", hr: "hr-HR", sr: "sr-Latn-RS", bs: "bs-BA", ro: "ro-RO", hu: "hu-HU", sl: "sl-SI", de: "de-AT", en: "en-GB" }[language] || "de-AT";
+    const locale = LANGUAGES[language]?.locale || "de-AT";
     const day = (value) => {
       const date = value ? new Date(value) : null;
       return date && !Number.isNaN(date.getTime())

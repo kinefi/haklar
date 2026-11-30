@@ -7,7 +7,7 @@ import { join } from "node:path";
 
 const out = mkdtempSync(join(tmpdir(), "haklar-static-"));
 execFileSync("node", ["scripts/build-static-pages.mjs", "--out", out], { cwd: new URL("..", import.meta.url).pathname });
-const LANGS = ["tr", "hr", "sr", "bs", "ro", "hu", "sl", "de", "en"];
+import { UI_LANGUAGES as LANGS } from "./languages.mjs";
 const ui = JSON.parse(readFileSync(new URL("../content/static-pages-ui.json", import.meta.url), "utf8"));
 
 test("static-pages-ui has every key in every language", () => {

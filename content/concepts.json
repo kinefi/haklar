@@ -23,7 +23,13 @@
         "hu": "Felmondás",
         "sl": "Odpoved",
         "de": "Kündigung",
-        "en": "Dismissal and notice"
+        "en": "Dismissal and notice",
+        "de-simple": "Kündigung",
+        "sk": "Výpoveď a výpovedná lehota",
+        "bg": "Уволнение и предизвестие",
+        "uk": "Звільнення і строк попередження",
+        "pl": "Wypowiedzenie i zwolnienie",
+        "sq": "Pushimi nga puna dhe afati i njoftimit"
       },
       "terms": {
         "de": [
@@ -112,6 +118,73 @@
           "quit",
           "notice period",
           "end of employment"
+        ],
+        "sk": [
+          "výpoveď",
+          "dostal som výpoveď",
+          "dostala som výpoveď",
+          "vyhodili ma",
+          "prepustenie",
+          "prepustili ma",
+          "ukončenie pracovného pomeru",
+          "výpovedná lehota",
+          "dohoda o skončení",
+          "chcem dať výpoveď",
+          "vypoved",
+          "dostal som vypoved"
+        ],
+        "bg": [
+          "уволнение",
+          "уволниха ме",
+          "уволнен",
+          "съкращение",
+          "съкратиха ме",
+          "напускане",
+          "напуснах",
+          "искам да напусна",
+          "предизвестие",
+          "прекратяване на договора",
+          "изгониха ме от работа"
+        ],
+        "uk": [
+          "звільнення",
+          "мене звільнили",
+          "звільнили",
+          "звільнитися",
+          "звільнення за власним бажанням",
+          "скорочення",
+          "скоротили",
+          "розірвання договору",
+          "строк попередження",
+          "хочу звільнитися",
+          "увольнение"
+        ],
+        "pl": [
+          "wypowiedzenie",
+          "zwolnienie z pracy",
+          "zwolnili mnie",
+          "zwolniony",
+          "zwolniona",
+          "okres wypowiedzenia",
+          "rozwiązanie umowy",
+          "wypowiedzenie umowy",
+          "zwolnienie dyscyplinarne",
+          "wypowiedzenie umowy o pracę",
+          "wypowiedzenie umowy o prace",
+          "rozwiazanie umowy"
+        ],
+        "sq": [
+          "pushim nga puna",
+          "pushimi nga puna",
+          "më pushuan nga puna",
+          "me pushuan nga puna",
+          "largim nga puna",
+          "dorëheqje",
+          "doreheqje",
+          "ndërprerje e kontratës",
+          "afati i njoftimit",
+          "më nxorën nga puna",
+          "jap dorëheqjen"
         ]
       }
     },
@@ -133,7 +206,13 @@
         "hu": "Végkielégítés (Abfertigung)",
         "sl": "Odpravnina (Abfertigung)",
         "de": "Abfertigung",
-        "en": "Severance pay (Abfertigung)"
+        "en": "Severance pay (Abfertigung)",
+        "de-simple": "Abfertigung",
+        "sk": "Odchodné (Abfertigung)",
+        "bg": "Обезщетение при напускане (Abfertigung)",
+        "uk": "Вихідна допомога (Abfertigung)",
+        "pl": "Odprawa (Abfertigung)",
+        "sq": "Shpërblimi i largimit (Abfertigung)"
       },
       "terms": {
         "de": [
@@ -193,6 +272,56 @@
           "pension fund",
           "redundancy pay",
           "end of service pay"
+        ],
+        "sk": [
+          "odstupné",
+          "odchodné",
+          "nárok na odstupné",
+          "abfertigung odstupné",
+          "odstupné pri výpovedi",
+          "zamestnanecký fond",
+          "odstupne",
+          "odchodne",
+          "narok na odstupne",
+          "abfertigung odstupne",
+          "odstupne pri vypovedi",
+          "zamestnanecky fond"
+        ],
+        "bg": [
+          "обезщетение",
+          "обезщетение при напускане",
+          "обезщетение при уволнение",
+          "пари при напускане",
+          "фонд за обезщетения",
+          "абфертигунг"
+        ],
+        "uk": [
+          "вихідна допомога",
+          "вихідна допомога при звільненні",
+          "компенсація при звільненні",
+          "виплата при звільненні",
+          "пенсійна каса",
+          "выходное пособие"
+        ],
+        "pl": [
+          "odprawa",
+          "odprawy",
+          "odprawa pieniężna",
+          "odprawa pieniezna",
+          "odprawa po zwolnieniu",
+          "kasa zapomogowa",
+          "kasa odpraw",
+          "fundusz odpraw"
+        ],
+        "sq": [
+          "kompensim për largim",
+          "pagesë largimi",
+          "pagese largimi",
+          "shpërblim largimi",
+          "shperblim largimi",
+          "kompensimi në fund të punës",
+          "fondi i pensionit të punonjësit",
+          "kompensim pas pushimit"
         ]
       }
     },
@@ -215,7 +344,13 @@
         "hu": "13. és 14. havi fizetés",
         "sl": "13. in 14. plača",
         "de": "Sonderzahlungen",
-        "en": "13th and 14th salary"
+        "en": "13th and 14th salary",
+        "de-simple": "Sonderzahlungen",
+        "sk": "13. a 14. plat",
+        "bg": "13-та и 14-та заплата",
+        "uk": "13-та і 14-та зарплата",
+        "pl": "13. i 14. pensja",
+        "sq": "Paga e 13-të dhe e 14-të"
       },
       "terms": {
         "de": [
@@ -329,6 +464,66 @@
           "14th month",
           "special payment",
           "special payments"
+        ],
+        "sk": [
+          "13. plat",
+          "14. plat",
+          "trinásty plat",
+          "štrnásty plat",
+          "vianočné",
+          "vianočný príspevok",
+          "dovolenkový príspevok",
+          "prémia",
+          "odmena",
+          "trinasty plat",
+          "strnasty plat",
+          "vianocne"
+        ],
+        "bg": [
+          "бонус",
+          "13-та заплата",
+          "14-та заплата",
+          "тринадесета заплата",
+          "четиринадесета заплата",
+          "коледни пари",
+          "коледна заплата",
+          "отпускарски пари",
+          "отпускарски",
+          "коледен бонус"
+        ],
+        "uk": [
+          "13-та зарплата",
+          "14-та зарплата",
+          "тринадцята зарплата",
+          "чотирнадцята зарплата",
+          "різдвяні",
+          "різдвяна премія",
+          "відпускні",
+          "премія",
+          "бонус"
+        ],
+        "pl": [
+          "premia",
+          "premie",
+          "trzynastka",
+          "czternastka",
+          "dodatek urlopowy",
+          "dodatek świąteczny",
+          "dodatek swiateczny",
+          "trzynasta pensja",
+          "czternasta pensja",
+          "wczasy pod gruszą"
+        ],
+        "sq": [
+          "paga e 13",
+          "paga e 14",
+          "rroga e 13",
+          "rroga e 14",
+          "shpërblim i krishtlindjes",
+          "shperblim krishtlindje",
+          "shtesa e pushimeve",
+          "paga e trembëdhjetë",
+          "bonusi vjetor"
         ]
       }
     },
@@ -354,7 +549,13 @@
         "hu": "Bér és bértábla",
         "sl": "Plača in plačne tabele",
         "de": "Löhne und Gehälter",
-        "en": "Pay and pay tables"
+        "en": "Pay and pay tables",
+        "de-simple": "Lohn und Gehalt",
+        "sk": "Mzda a mzdové tabuľky",
+        "bg": "Заплата и таблици на заплатите",
+        "uk": "Зарплата і таблиці оплати",
+        "pl": "Wynagrodzenie i tabele płac",
+        "sq": "Paga dhe tabelat e pagave"
       },
       "terms": {
         "de": [
@@ -464,6 +665,69 @@
           "wage table",
           "commission",
           "sales commission"
+        ],
+        "sk": [
+          "minimálna mzda",
+          "hrubá mzda",
+          "čistá mzda",
+          "hodinová mzda",
+          "mesačná mzda",
+          "základná mzda",
+          "výplata",
+          "koľko zarobím",
+          "nízka mzda",
+          "minimalna mzda",
+          "hruba mzda",
+          "cista mzda"
+        ],
+        "bg": [
+          "заплата",
+          "минимална заплата",
+          "основна заплата",
+          "надница",
+          "почасова заплата",
+          "месечна заплата",
+          "колко се плаща",
+          "тарифа на заплатите",
+          "ниска заплата"
+        ],
+        "uk": [
+          "зарплата",
+          "мінімальна зарплата",
+          "заробітна плата",
+          "оклад",
+          "погодинна оплата",
+          "скільки платять",
+          "низька зарплата",
+          "тарифна сітка",
+          "зарплата брутто",
+          "зарплата нетто"
+        ],
+        "pl": [
+          "płaca minimalna",
+          "placa minimalna",
+          "najniższa krajowa",
+          "najnizsza krajowa",
+          "stawka godzinowa",
+          "wynagrodzenie",
+          "pensja",
+          "wypłata",
+          "wyplata",
+          "ile zarabia",
+          "minimalne wynagrodzenie",
+          "tabela płac"
+        ],
+        "sq": [
+          "paga minimale",
+          "rroga minimale",
+          "paga bazë",
+          "paga baze",
+          "rroga",
+          "paga për orë",
+          "paga mujore",
+          "sa është paga",
+          "tabela e pagave",
+          "paga neto"
         ]
       }
     },
@@ -489,7 +753,13 @@
         "hu": "Munkaidő",
         "sl": "Delovni čas",
         "de": "Arbeitszeit",
-        "en": "Working hours"
+        "en": "Working hours",
+        "de-simple": "Arbeitszeit",
+        "sk": "Pracovný čas",
+        "bg": "Работно време",
+        "uk": "Робочий час",
+        "pl": "Czas pracy",
+        "sq": "Orari i punës"
       },
       "terms": {
         "de": [
@@ -567,6 +837,64 @@
           "time records",
           "hours of work",
           "four-day week"
+        ],
+        "sk": [
+          "pracovný čas",
+          "pracovná doba",
+          "plný úväzok",
+          "hodiny týždenne",
+          "koľko hodín",
+          "pohyblivý pracovný čas",
+          "rozpis služieb",
+          "evidencia dochádzky",
+          "pracovny cas",
+          "pracovna doba",
+          "plny uvazok",
+          "hodiny tyzdenne"
+        ],
+        "bg": [
+          "работно време",
+          "работни часове",
+          "пълно работно време",
+          "часове седмично",
+          "график",
+          "гъвкаво работно време",
+          "колко часа работя",
+          "отчитане на часовете"
+        ],
+        "uk": [
+          "робочий час",
+          "робочі години",
+          "повний робочий день",
+          "годин на тиждень",
+          "графік роботи",
+          "гнучкий графік",
+          "облік робочого часу",
+          "скільки годин працювати"
+        ],
+        "pl": [
+          "czas pracy",
+          "godziny pracy",
+          "pełny etat",
+          "pelny etat",
+          "grafik",
+          "grafik pracy",
+          "ruchomy czas pracy",
+          "ewidencja czasu pracy",
+          "ile godzin pracy",
+          "tygodniowy czas pracy"
+        ],
+        "sq": [
+          "orari i punës",
+          "orari i punes",
+          "orët e punës",
+          "oret e punes",
+          "orar i plotë",
+          "orar i plote",
+          "sa orë punoj",
+          "orari fleksibël",
+          "evidenca e orëve",
+          "orë në javë"
         ]
       }
     },
@@ -590,7 +918,13 @@
         "hu": "Éves szabadság",
         "sl": "Letni dopust",
         "de": "Urlaub",
-        "en": "Annual leave"
+        "en": "Annual leave",
+        "de-simple": "Urlaub",
+        "sk": "Dovolenka",
+        "bg": "Годишен отпуск",
+        "uk": "Щорічна відпустка",
+        "pl": "Urlop wypoczynkowy",
+        "sq": "Pushimi vjetor"
       },
       "terms": {
         "de": [
@@ -653,6 +987,64 @@
           "time off",
           "days off",
           "unused leave"
+        ],
+        "sk": [
+          "dovolenka",
+          "nárok na dovolenku",
+          "platená dovolenka",
+          "nevyčerpaná dovolenka",
+          "voľno",
+          "koľko dní dovolenky",
+          "preplatenie dovolenky",
+          "narok na dovolenku",
+          "platena dovolenka",
+          "nevycerpana dovolenka",
+          "volno",
+          "kolko dni dovolenky"
+        ],
+        "bg": [
+          "отпуск",
+          "годишен отпуск",
+          "платен отпуск",
+          "почивни дни",
+          "неизползван отпуск",
+          "дни отпуск",
+          "искам отпуск",
+          "ваканция"
+        ],
+        "uk": [
+          "відпустка",
+          "щорічна відпустка",
+          "оплачувана відпустка",
+          "дні відпустки",
+          "невикористана відпустка",
+          "хочу у відпустку",
+          "отпуск"
+        ],
+        "pl": [
+          "urlop",
+          "urlop wypoczynkowy",
+          "dni urlopu",
+          "urlop płatny",
+          "urlop platny",
+          "zaległy urlop",
+          "zalegly urlop",
+          "wolne",
+          "dni wolne",
+          "ekwiwalent za urlop",
+          "ile dni urlopu"
+        ],
+        "sq": [
+          "pushim vjetor",
+          "pushimi vjetor",
+          "pushimet vjetore",
+          "ditë pushimi",
+          "dite pushimi",
+          "pushim me pagesë",
+          "pushim me pagese",
+          "sa ditë pushim kam",
+          "pushimet e verës",
+          "ditët e papërdorura"
         ]
       }
     },
@@ -675,7 +1067,13 @@
         "hu": "Betegség és bérfizetés",
         "sl": "Bolniška in nadomestilo",
         "de": "Krankenstand und Entgeltfortzahlung",
-        "en": "Sick leave and sick pay"
+        "en": "Sick leave and sick pay",
+        "de-simple": "Krankenstand und Lohn bei Krankheit",
+        "sk": "PN a náhrada mzdy počas choroby",
+        "bg": "Болнични и заплащане при болест",
+        "uk": "Лікарняний і оплата під час хвороби",
+        "pl": "Zwolnienie lekarskie i wynagrodzenie w czasie choroby",
+        "sq": "Sëmundja dhe paga gjatë sëmundjes"
       },
       "terms": {
         "de": [
@@ -753,6 +1151,70 @@
           "medical certificate",
           "sick pay",
           "health insurance"
+        ],
+        "sk": [
+          "práceneschopnosť",
+          "péenka",
+          "som chorý",
+          "som chorá",
+          "choroba",
+          "lekárske potvrdenie",
+          "nemocenské",
+          "zdravotné poistenie",
+          "chorobná",
+          "praceneschopnost",
+          "peenka",
+          "som chory"
+        ],
+        "bg": [
+          "болничен",
+          "болничен лист",
+          "болен съм",
+          "болест",
+          "разболях се",
+          "медицинска бележка",
+          "лекар",
+          "здравна осигуровка",
+          "заплащане при болест"
+        ],
+        "uk": [
+          "лікарняний",
+          "захворів",
+          "захворіла",
+          "хвороба",
+          "довідка від лікаря",
+          "лікарняний лист",
+          "я хворий",
+          "оплата лікарняного",
+          "больничный"
+        ],
+        "pl": [
+          "zwolnienie lekarskie",
+          "chorobowe",
+          "na l4",
+          "jestem na l4",
+          "zwolnienie chorobowe",
+          "choroba",
+          "lekarz",
+          "zaświadczenie lekarskie",
+          "zaswiadczenie lekarskie",
+          "zasiłek chorobowy",
+          "zasilek chorobowy",
+          "jestem chory"
+        ],
+        "sq": [
+          "pushim mjekësor",
+          "pushim mjekesor",
+          "jam i sëmurë",
+          "jam i semure",
+          "jam e sëmurë",
+          "raport mjekësor",
+          "raport mjekesor",
+          "sëmundje",
+          "semundje",
+          "pagesa gjatë sëmundjes",
+          "sigurimi shëndetësor",
+          "sigurimi shendetesor"
         ]
       }
     },
@@ -774,7 +1236,13 @@
         "hu": "Anyaság védelme",
         "sl": "Varstvo materinstva",
         "de": "Mutterschutz",
-        "en": "Maternity protection"
+        "en": "Maternity protection",
+        "de-simple": "Mutterschutz",
+        "sk": "Ochrana matiek (Mutterschutz)",
+        "bg": "Защита при майчинство",
+        "uk": "Захист материнства",
+        "pl": "Ochrona macierzyństwa",
+        "sq": "Mbrojtja e nënës (Mutterschutz)"
       },
       "terms": {
         "de": [
@@ -887,6 +1355,67 @@
           "breastfeeding",
           "mother",
           "expecting"
+        ],
+        "sk": [
+          "materská dovolenka",
+          "materská",
+          "tehotenstvo",
+          "tehotná",
+          "som tehotná",
+          "ochrana matiek",
+          "pôrod",
+          "materské",
+          "materska dovolenka",
+          "materska",
+          "tehotna",
+          "som tehotna"
+        ],
+        "bg": [
+          "майчинство",
+          "бременност",
+          "бременна",
+          "раждане",
+          "родих",
+          "защита при майчинство",
+          "отпуск по майчинство",
+          "майчинство пари"
+        ],
+        "uk": [
+          "декрет",
+          "декретна відпустка",
+          "вагітність",
+          "вагітна",
+          "материнство",
+          "захист материнства",
+          "пологи",
+          "декретні"
+        ],
+        "pl": [
+          "urlop macierzyński",
+          "urlop macierzynski",
+          "macierzyński",
+          "macierzynski",
+          "ciąża",
+          "ciaza",
+          "w ciąży",
+          "w ciazy",
+          "ochrona ciąży",
+          "poród",
+          "porod",
+          "zasiłek macierzyński"
+        ],
+        "sq": [
+          "pushim lindjeje",
+          "pushimi i lindjes",
+          "pushim lindje",
+          "shtatzëni",
+          "shtatzeni",
+          "shtatzënë",
+          "shtatzene",
+          "jam shtatzënë",
+          "lindja e fëmijës",
+          "mbrojtja e nënës",
+          "leje lindjeje"
         ]
       }
     },
@@ -910,7 +1439,13 @@
         "hu": "Szülői szabadság (Karenz)",
         "sl": "Starševski dopust (Karenz)",
         "de": "Karenz und Elternteilzeit",
-        "en": "Parental leave (Karenz)"
+        "en": "Parental leave (Karenz)",
+        "de-simple": "Karenz und Elternteilzeit",
+        "sk": "Rodičovská dovolenka (Karenz)",
+        "bg": "Отпуск за отглеждане на дете (Karenz)",
+        "uk": "Відпустка по догляду за дитиною (Karenz)",
+        "pl": "Urlop rodzicielski (Karenz)",
+        "sq": "Pushimi prindëror (Karenz)"
       },
       "terms": {
         "de": [
@@ -1016,6 +1551,64 @@
           "daddy month",
           "child",
           "children"
+        ],
+        "sk": [
+          "rodičovská dovolenka",
+          "rodičovský príspevok",
+          "otcovská dovolenka",
+          "otcovská",
+          "prídavky na deti",
+          "rodinné prídavky",
+          "príspevok na starostlivosť o dieťa",
+          "skrátený úväzok pre rodičov",
+          "rodicovska dovolenka",
+          "rodicovsky prispevok",
+          "otcovska dovolenka",
+          "otcovska"
+        ],
+        "bg": [
+          "отпуск за отглеждане на дете",
+          "отглеждане на дете",
+          "бащинство",
+          "отпуск по бащинство",
+          "детски",
+          "детски надбавки",
+          "помощи за деца",
+          "карენц"
+        ],
+        "uk": [
+          "відпустка по догляду за дитиною",
+          "батьківська відпустка",
+          "догляд за дитиною",
+          "дитячі гроші",
+          "батьківські",
+          "тато у відпустці",
+          "неповний день для батьків"
+        ],
+        "pl": [
+          "urlop rodzicielski",
+          "urlop wychowawczy",
+          "wychowawczy",
+          "urlop ojcowski",
+          "tacierzyński",
+          "tacierzynski",
+          "zasiłek rodzinny",
+          "zasilek rodzinny",
+          "becikowe",
+          "świadczenie na dziecko",
+          "zasiłek na dziecko"
+        ],
+        "sq": [
+          "pushim prindëror",
+          "pushim prinderor",
+          "leje prindërore",
+          "leje prinderore",
+          "pushim atësie",
+          "pushim atesie",
+          "shtesa për fëmijë",
+          "shtesa per femije",
+          "pagesa për kujdesin e fëmijës",
+          "kohë e pjesshme prindërore"
         ]
       }
     },
@@ -1038,7 +1631,13 @@
         "hu": "Adó és bérjegyzék",
         "sl": "Davek in plačilna lista",
         "de": "Steuer und Lohnzettel",
-        "en": "Tax and payslip"
+        "en": "Tax and payslip",
+        "de-simple": "Steuer und Lohnzettel",
+        "sk": "Dane a výplatná páska",
+        "bg": "Данъци и фиш за заплата",
+        "uk": "Податки і розрахунковий листок",
+        "pl": "Podatki i pasek wypłaty",
+        "sq": "Tatimi dhe fletëpagesa"
       },
       "terms": {
         "de": [
@@ -1146,6 +1745,69 @@
           "social insurance",
           "commuter allowance",
           "tax credit"
+        ],
+        "sk": [
+          "daň",
+          "daň z príjmu",
+          "daňové pásma",
+          "daňové pásmo",
+          "výplatná páska",
+          "výplatný lístok",
+          "zdanenie",
+          "vrátenie dane",
+          "daňové priznanie",
+          "dan",
+          "dan z prijmu",
+          "danove pasma"
+        ],
+        "bg": [
+          "данък",
+          "данъци",
+          "данък върху доходите",
+          "данъчни ставки",
+          "данъчна ставка",
+          "фиш за заплата",
+          "фиш",
+          "връщане на данък",
+          "данъчна декларация",
+          "бруто нето"
+        ],
+        "uk": [
+          "податок",
+          "податки",
+          "податок на доходи",
+          "ставки податку",
+          "розрахунковий листок",
+          "повернення податку",
+          "податкова декларація",
+          "податкова ставка"
+        ],
+        "pl": [
+          "podatek",
+          "podatki",
+          "podatek dochodowy",
+          "progi podatkowe",
+          "próg podatkowy",
+          "prog podatkowy",
+          "pasek wypłaty",
+          "pasek wyplaty",
+          "odcinek wypłaty",
+          "rozliczenie podatku",
+          "zwrot podatku",
+          "pit"
+        ],
+        "sq": [
+          "shkallët e tatimit",
+          "shkallet e tatimit",
+          "tatimi në të ardhura",
+          "tatimi ne te ardhura",
+          "tatimi",
+          "tatime",
+          "fletëpagesa",
+          "fletepagesa",
+          "lista e pagës",
+          "lista e pageses",
+          "taksat"
         ]
       }
     },
@@ -1167,7 +1829,13 @@
         "hu": "Munkaruha és munkaeszközök",
         "sl": "Delovna obleka in oprema",
         "de": "Arbeitskleidung und Arbeitsmittel",
-        "en": "Work clothing and equipment"
+        "en": "Work clothing and equipment",
+        "de-simple": "Arbeitskleidung und Arbeitsmittel",
+        "sk": "Pracovné oblečenie a pomôcky",
+        "bg": "Работно облекло и екипировка",
+        "uk": "Робочий одяг і спорядження",
+        "pl": "Odzież i sprzęt roboczy",
+        "sq": "Rrobat dhe pajisjet e punës"
       },
       "terms": {
         "de": [
@@ -1242,6 +1910,62 @@
           "changing time",
           "work shoes",
           "dress code"
+        ],
+        "sk": [
+          "pracovné oblečenie",
+          "pracovný odev",
+          "uniforma",
+          "ochranné pomôcky",
+          "prezliekanie",
+          "pracovná obuv",
+          "čas na prezlečenie",
+          "pracovne oblecenie",
+          "pracovny odev",
+          "ochranne pomocky",
+          "pracovna obuv",
+          "cas na prezlecenie"
+        ],
+        "bg": [
+          "работно облекло",
+          "работни дрехи",
+          "униформа",
+          "предпазно облекло",
+          "преобличане",
+          "време за преобличане",
+          "работни обувки",
+          "каска"
+        ],
+        "uk": [
+          "робочий одяг",
+          "спецодяг",
+          "уніформа",
+          "захисний одяг",
+          "робоче взуття",
+          "час на переодягання",
+          "засоби захисту"
+        ],
+        "pl": [
+          "odzież robocza",
+          "odziez robocza",
+          "ubranie robocze",
+          "strój służbowy",
+          "stroj sluzbowy",
+          "odzież ochronna",
+          "odziez ochronna",
+          "buty robocze",
+          "przebieranie się",
+          "pranie odzieży"
+        ],
+        "sq": [
+          "rroba pune",
+          "rrobat e punës",
+          "rrobat e punes",
+          "uniforma",
+          "veshje mbrojtëse",
+          "veshje mbrojtese",
+          "këpucë pune",
+          "kepuce pune",
+          "koha e ndërrimit të rrobave"
         ]
       }
     },
@@ -1267,7 +1991,13 @@
         "hu": "Munkaszerződés és munkakezdés",
         "sl": "Pogodba o zaposlitvi in začetek dela",
         "de": "Dienstvertrag und Arbeitsbeginn",
-        "en": "Employment contract and starting work"
+        "en": "Employment contract and starting work",
+        "de-simple": "Dienstvertrag und Arbeitsbeginn",
+        "sk": "Pracovná zmluva a nástup do práce",
+        "bg": "Трудов договор и започване на работа",
+        "uk": "Трудовий договір і початок роботи",
+        "pl": "Umowa o pracę i początek pracy",
+        "sq": "Kontrata e punës dhe fillimi i punës"
       },
       "terms": {
         "de": [
@@ -1346,6 +2076,65 @@
           "hiring",
           "job interview",
           "starting a job"
+        ],
+        "sk": [
+          "pracovná zmluva",
+          "zmluva o práci",
+          "skúšobná doba",
+          "zmluva na dobu určitú",
+          "prihlásenie do poisťovne",
+          "nástup do práce",
+          "nová práca",
+          "nemám zmluvu",
+          "pracovna zmluva",
+          "zmluva o praci",
+          "skusobna doba",
+          "zmluva na dobu urcitu"
+        ],
+        "bg": [
+          "трудов договор",
+          "договор за работа",
+          "изпитателен срок",
+          "срочен договор",
+          "безсрочен договор",
+          "първи работен ден",
+          "назначаване",
+          "регистрация в осигуровките"
+        ],
+        "uk": [
+          "трудовий договір",
+          "контракт",
+          "випробувальний термін",
+          "випробувальний строк",
+          "строковий договір",
+          "договір на певний строк",
+          "початок роботи",
+          "підписати договір"
+        ],
+        "pl": [
+          "umowa o pracę",
+          "umowa o prace",
+          "umowa",
+          "okres próbny",
+          "okres probny",
+          "umowa na czas określony",
+          "umowa na czas okreslony",
+          "umowa na okres próbny",
+          "zgłoszenie do ubezpieczenia",
+          "zatrudnienie",
+          "przyjęcie do pracy"
+        ],
+        "sq": [
+          "kontrata e punës",
+          "kontrata e punes",
+          "kontratë pune",
+          "kontrate pune",
+          "periudha provuese",
+          "puna provë",
+          "kontratë me afat",
+          "kontrate me afat",
+          "regjistrimi në sigurime",
+          "fillimi i punës"
         ]
       }
     },
@@ -1366,7 +2155,13 @@
         "hu": "Üzemi tanács és szakszervezet",
         "sl": "Svet delavcev in sindikat",
         "de": "Betriebsrat und Gewerkschaft",
-        "en": "Works council and union"
+        "en": "Works council and union",
+        "de-simple": "Betriebsrat und Gewerkschaft",
+        "sk": "Závodná rada a odbory",
+        "bg": "Работнически съвет и синдикат",
+        "uk": "Рада працівників і профспілка",
+        "pl": "Rada zakładowa i związek zawodowy",
+        "sq": "Këshilli i punëtorëve (Betriebsrat) dhe sindikata"
       },
       "terms": {
         "de": [
@@ -1431,6 +2226,61 @@
           "chamber of labour",
           "legal protection",
           "employee representative"
+        ],
+        "sk": [
+          "závodná rada",
+          "odbory",
+          "odborová organizácia",
+          "robotnícka komora",
+          "pracovná komora",
+          "zástupca zamestnancov",
+          "právna ochrana",
+          "zavodna rada",
+          "odborova organizacia",
+          "robotnicka komora",
+          "pracovna komora",
+          "zastupca zamestnancov"
+        ],
+        "bg": [
+          "синдикат",
+          "профсъюз",
+          "работнически съвет",
+          "работническа камара",
+          "представител на работниците",
+          "правна защита",
+          "безплатен съвет"
+        ],
+        "uk": [
+          "рада працівників",
+          "профспілка",
+          "профспілки",
+          "палата праці",
+          "представник працівників",
+          "юридичний захист",
+          "профсоюз"
+        ],
+        "pl": [
+          "rada zakładowa",
+          "rada pracownicza",
+          "związek zawodowy",
+          "zwiazek zawodowy",
+          "związki zawodowe",
+          "izba pracy",
+          "przedstawiciel pracowników",
+          "ochrona prawna",
+          "pomoc prawna",
+          "rada zakladowa"
+        ],
+        "sq": [
+          "sindikata",
+          "sindikatë",
+          "sindikate",
+          "këshilli i punëtorëve",
+          "keshilli i punetoreve",
+          "dhoma e punës",
+          "dhoma e punes",
+          "përfaqësuesi i punëtorëve",
+          "mbrojtje juridike"
         ]
       }
     },
@@ -1454,7 +2304,13 @@
         "hu": "Munkabaleset, egészség és munkavédelem",
         "sl": "Nesreča pri delu, zdravje in varnost",
         "de": "Arbeitsunfall und Arbeitnehmerschutz",
-        "en": "Work accidents, health and safety"
+        "en": "Work accidents, health and safety",
+        "de-simple": "Arbeitsunfall und Schutz bei der Arbeit",
+        "sk": "Pracovné úrazy a bezpečnosť pri práci",
+        "bg": "Трудови злополуки, здраве и безопасност",
+        "uk": "Нещасні випадки на роботі, охорона праці",
+        "pl": "Wypadki przy pracy, BHP i zdrowie",
+        "sq": "Aksidentet në punë, shëndeti dhe siguria"
       },
       "terms": {
         "de": [
@@ -1534,6 +2390,65 @@
           "accident insurance",
           "mental health at work",
           "occupational health"
+        ],
+        "sk": [
+          "pracovný úraz",
+          "úraz v práci",
+          "choroba z povolania",
+          "bezpečnosť pri práci",
+          "bozp",
+          "inšpektorát práce",
+          "úrazové poistenie",
+          "stres v práci",
+          "pracovny uraz",
+          "uraz v praci",
+          "bezpecnost pri praci",
+          "inspektorat prace"
+        ],
+        "bg": [
+          "трудова злополука",
+          "злополука на работа",
+          "нараних се на работа",
+          "професионална болест",
+          "безопасност на труда",
+          "инспекция по труда",
+          "травма на работа",
+          "застраховка злополука"
+        ],
+        "uk": [
+          "нещасний випадок на роботі",
+          "травма на роботі",
+          "травмувався на роботі",
+          "професійне захворювання",
+          "охорона праці",
+          "техніка безпеки",
+          "трудова інспекція"
+        ],
+        "pl": [
+          "wypadek w pracy",
+          "wypadek przy pracy",
+          "wypadek w drodze do pracy",
+          "choroba zawodowa",
+          "bhp",
+          "bezpieczeństwo pracy",
+          "bezpieczenstwo pracy",
+          "inspekcja pracy",
+          "ubezpieczenie wypadkowe",
+          "stres w pracy"
+        ],
+        "sq": [
+          "aksident në punë",
+          "aksident ne pune",
+          "aksident pune",
+          "lëndim në punë",
+          "lendim ne pune",
+          "sëmundje profesionale",
+          "semundje profesionale",
+          "siguria në punë",
+          "siguria ne pune",
+          "inspektorati i punës",
+          "sigurimi nga aksidentet",
+          "stresi në punë"
         ]
       }
     },
@@ -1554,7 +2469,13 @@
         "hu": "Útiköltség",
         "sl": "Potni stroški",
         "de": "Reisekosten",
-        "en": "Travel expenses"
+        "en": "Travel expenses",
+        "de-simple": "Reisekosten",
+        "sk": "Cestovné náhrady",
+        "bg": "Пътни разходи",
+        "uk": "Витрати на відрядження і проїзд",
+        "pl": "Koszty podróży",
+        "sq": "Shpenzimet e udhëtimit"
       },
       "terms": {
         "de": [
@@ -1650,6 +2571,65 @@
           "accommodation allowance",
           "daily allowance",
           "travel allowance"
+        ],
+        "sk": [
+          "cestovné náhrady",
+          "cestovné",
+          "služobná cesta",
+          "diéty",
+          "stravné na cestách",
+          "náhrada za kilometre",
+          "náhrada za ubytovanie",
+          "cestovné do práce",
+          "cestovne nahrady",
+          "cestovne",
+          "sluzobna cesta",
+          "diety"
+        ],
+        "bg": [
+          "пътни разходи",
+          "командировка",
+          "командировъчни",
+          "дневни",
+          "пътни пари",
+          "разходи за път",
+          "километри",
+          "нощувка"
+        ],
+        "uk": [
+          "відрядження",
+          "витрати на проїзд",
+          "добові",
+          "компенсація проїзду",
+          "кілометраж",
+          "проживання у відрядженні",
+          "дорожні витрати"
+        ],
+        "pl": [
+          "koszty podróży",
+          "koszty podrozy",
+          "delegacja",
+          "delegacje",
+          "podróż służbowa",
+          "podroz sluzbowa",
+          "dieta",
+          "diety",
+          "kilometrówka",
+          "kilometrowka",
+          "zwrot kosztów",
+          "nocleg"
+        ],
+        "sq": [
+          "shpenzime udhëtimi",
+          "shpenzime udhetimi",
+          "udhëtim pune",
+          "udhetim pune",
+          "dieta ditore",
+          "mëditje",
+          "meditje",
+          "shpenzimet e rrugës",
+          "kilometrazhi",
+          "akomodimi në udhëtim"
         ]
       }
     },
@@ -1671,7 +2651,13 @@
         "hu": "Otthoni munka",
         "sl": "Delo od doma",
         "de": "Homeoffice",
-        "en": "Working from home"
+        "en": "Working from home",
+        "de-simple": "Homeoffice",
+        "sk": "Práca z domu",
+        "bg": "Работа от вкъщи",
+        "uk": "Робота з дому",
+        "pl": "Praca z domu",
+        "sq": "Puna nga shtëpia"
       },
       "terms": {
         "de": [
@@ -1739,6 +2725,54 @@
           "telework",
           "teleworking",
           "hybrid work"
+        ],
+        "sk": [
+          "práca z domu",
+          "práca na diaľku",
+          "home office",
+          "homeoffice",
+          "telepráca",
+          "hybridná práca",
+          "praca z domu",
+          "praca na dialku",
+          "telepraca",
+          "hybridna praca"
+        ],
+        "bg": [
+          "работа от вкъщи",
+          "работа от дома",
+          "дистанционна работа",
+          "хоум офис",
+          "хибридна работа"
+        ],
+        "uk": [
+          "робота з дому",
+          "віддалена робота",
+          "дистанційна робота",
+          "хоумофіс",
+          "удаленка",
+          "працювати вдома"
+        ],
+        "pl": [
+          "praca zdalna",
+          "zdalnie",
+          "praca z domu",
+          "pracuję z domu",
+          "home office",
+          "telepraca",
+          "praca hybrydowa",
+          "hybrydowo"
+        ],
+        "sq": [
+          "punë nga shtëpia",
+          "pune nga shtepia",
+          "punoj nga shtëpia",
+          "punoj nga shtepia",
+          "punë në distancë",
+          "pune ne distance",
+          "punë hibride",
+          "pune hibride",
+          "punë online"
         ]
       }
     },
@@ -1762,7 +2796,13 @@
         "hu": "Pótlékok",
         "sl": "Dodatki",
         "de": "Zulagen und Zuschläge",
-        "en": "Allowances and supplements"
+        "en": "Allowances and supplements",
+        "de-simple": "Zulagen und Zuschläge",
+        "sk": "Príplatky a prídavky",
+        "bg": "Надбавки и добавки",
+        "uk": "Доплати і надбавки",
+        "pl": "Dodatki i zulagi",
+        "sq": "Shtesat në pagë"
       },
       "terms": {
         "de": [
@@ -1859,6 +2899,63 @@
           "overtime premium",
           "travel time pay",
           "allowance"
+        ],
+        "sk": [
+          "príplatky",
+          "príplatok",
+          "nočný príplatok",
+          "príplatok za nedeľu",
+          "príplatok za zmeny",
+          "príplatok za sťažené podmienky",
+          "príplatok za špinavú prácu",
+          "rizikový príplatok",
+          "priplatky",
+          "priplatok",
+          "nocny priplatok",
+          "priplatok za nedelu"
+        ],
+        "bg": [
+          "надбавка",
+          "надбавки",
+          "добавка",
+          "нощна надбавка",
+          "надбавка за неделя",
+          "надбавка за смени",
+          "опасна работа",
+          "мръсна работа",
+          "надбавка за мръсотия"
+        ],
+        "uk": [
+          "доплати",
+          "надбавки",
+          "нічна доплата",
+          "доплата за неділю",
+          "доплата за зміни",
+          "надбавка за шкідливість",
+          "доплата за роботу"
+        ],
+        "pl": [
+          "dodatki",
+          "dodatek",
+          "dodatek nocny",
+          "dodatek za pracę w nocy",
+          "dodatek niedzielny",
+          "dodatek zmianowy",
+          "dodatek za brud",
+          "dodatek za warunki szkodliwe",
+          "dodatek za trudne warunki",
+          "dodatki do pensji"
+        ],
+        "sq": [
+          "shtesa në pagë",
+          "shtesa ne page",
+          "shtesa për natën",
+          "shtesa e së dielës",
+          "shtesa për turne",
+          "shtesa për rrezik",
+          "shtesa per rrezik",
+          "shtesa për punë të ndotur",
+          "shtesat"
         ]
       }
     },
@@ -1881,7 +2978,13 @@
         "hu": "Munkanélküliség",
         "sl": "Brezposelnost",
         "de": "Arbeitslosigkeit",
-        "en": "Unemployment"
+        "en": "Unemployment",
+        "de-simple": "Arbeitslosigkeit",
+        "sk": "Nezamestnanosť",
+        "bg": "Безработица",
+        "uk": "Безробіття",
+        "pl": "Bezrobocie",
+        "sq": "Papunësia"
       },
       "terms": {
         "de": [
@@ -1945,6 +3048,66 @@
           "jobseeker",
           "unemployment insurance",
           "AMS"
+        ],
+        "sk": [
+          "nezamestnanosť",
+          "podpora v nezamestnanosti",
+          "nezamestnaný",
+          "nezamestnaná",
+          "úrad práce",
+          "uchádzač o zamestnanie",
+          "poistenie v nezamestnanosti",
+          "ams úrad",
+          "nezamestnanost",
+          "nezamestnany",
+          "nezamestnana",
+          "urad prace"
+        ],
+        "bg": [
+          "безработица",
+          "безработен",
+          "безработна",
+          "помощи за безработица",
+          "борса",
+          "бюро по труда",
+          "търся работа",
+          "обезщетение за безработица"
+        ],
+        "uk": [
+          "безробіття",
+          "безробітний",
+          "допомога по безробіттю",
+          "втратив роботу",
+          "шукаю роботу",
+          "страхування від безробіття",
+          "біржа праці",
+          "пособие по безработице"
+        ],
+        "pl": [
+          "bezrobocie",
+          "bezrobotny",
+          "bezrobotna",
+          "zasiłek dla bezrobotnych",
+          "zasilek dla bezrobotnych",
+          "urząd pracy",
+          "urzad pracy",
+          "szukam pracy",
+          "ubezpieczenie od bezrobocia",
+          "kuroniówka",
+          "kuroniowka"
+        ],
+        "sq": [
+          "papunësi",
+          "papunesi",
+          "i papunë",
+          "i papune",
+          "ndihma për papunësi",
+          "ndihma per papunesi",
+          "pagesa e papunësisë",
+          "kërkues pune",
+          "kerkues pune",
+          "sigurimi i papunësisë",
+          "zyra e punësimit"
         ]
       }
     },
@@ -1966,7 +3129,13 @@
         "hu": "Nyugdíj",
         "sl": "Pokojnina",
         "de": "Pension",
-        "en": "Retirement"
+        "en": "Retirement",
+        "de-simple": "Pension",
+        "sk": "Dôchodok",
+        "bg": "Пенсия",
+        "uk": "Пенсія",
+        "pl": "Emerytura",
+        "sq": "Pensioni"
       },
       "terms": {
         "de": [
@@ -2028,6 +3197,59 @@
           "old-age pension",
           "pension insurance",
           "partial retirement"
+        ],
+        "sk": [
+          "dôchodok",
+          "penzia",
+          "starobný dôchodok",
+          "odchod do dôchodku",
+          "dôchodkové poistenie",
+          "čiastočný dôchodok",
+          "dôchodca",
+          "dochodok",
+          "starobny dochodok",
+          "odchod do dochodku",
+          "dochodkove poistenie",
+          "ciastocny dochodok"
+        ],
+        "bg": [
+          "пенсия",
+          "пенсиониране",
+          "пенсионер",
+          "пенсионна осигуровка",
+          "частична пенсия",
+          "пенсия за възраст"
+        ],
+        "uk": [
+          "пенсія",
+          "на пенсію",
+          "пенсійний вік",
+          "пенсійне страхування",
+          "вихід на пенсію",
+          "часткова пенсія",
+          "пенсионный"
+        ],
+        "pl": [
+          "emerytura",
+          "emerytury",
+          "emeryt",
+          "przejście na emeryturę",
+          "wiek emerytalny",
+          "ubezpieczenie emerytalne",
+          "emerytura częściowa",
+          "emerytura czesciowa",
+          "przejscie na emeryture"
+        ],
+        "sq": [
+          "pensioni",
+          "pensionim",
+          "pensionimi",
+          "dal në pension",
+          "dal ne pension",
+          "pensioni i pleqërisë",
+          "pensioni i pleqerise",
+          "sigurimi pensional",
+          "pension i pjesshëm"
         ]
       }
     },
@@ -2050,7 +3272,13 @@
         "hu": "Diszkrimináció és egyenlő bánásmód",
         "sl": "Diskriminacija in enako obravnavanje",
         "de": "Diskriminierung und Gleichbehandlung",
-        "en": "Discrimination and equal treatment"
+        "en": "Discrimination and equal treatment",
+        "de-simple": "Diskriminierung und Gleichbehandlung",
+        "sk": "Diskriminácia a rovnaké zaobchádzanie",
+        "bg": "Дискриминация и равно третиране",
+        "uk": "Дискримінація і рівне ставлення",
+        "pl": "Dyskryminacja i równe traktowanie",
+        "sq": "Diskriminimi dhe trajtimi i barabartë"
       },
       "terms": {
         "de": [
@@ -2107,6 +3335,61 @@
           "equal pay",
           "racism",
           "unfair treatment"
+        ],
+        "sk": [
+          "diskriminácia",
+          "rovnaké zaobchádzanie",
+          "rovnaká mzda",
+          "rasizmus",
+          "nespravodlivé zaobchádzanie",
+          "znevýhodňovanie",
+          "diskriminacia",
+          "rovnake zaobchadzanie",
+          "rovnaka mzda",
+          "nespravodlive zaobchadzanie",
+          "znevyhodnovanie"
+        ],
+        "bg": [
+          "дискриминация",
+          "равно третиране",
+          "равно заплащане",
+          "расизъм",
+          "несправедливо отношение",
+          "дискриминират ме"
+        ],
+        "uk": [
+          "дискримінація",
+          "рівне ставлення",
+          "рівна оплата",
+          "расизм",
+          "несправедливе ставлення",
+          "дискримінують",
+          "через національність"
+        ],
+        "pl": [
+          "dyskryminacja",
+          "równe traktowanie",
+          "rowne traktowanie",
+          "rasizm",
+          "nierówne traktowanie",
+          "nierowne traktowanie",
+          "równa płaca",
+          "rowna placa",
+          "dyskryminowany",
+          "nierówna płaca"
+        ],
+        "sq": [
+          "diskriminim",
+          "diskriminimi",
+          "trajtim i barabartë",
+          "trajtim i barabarte",
+          "pagë e barabartë",
+          "page e barabarte",
+          "racizëm",
+          "racizem",
+          "trajtim i padrejtë",
+          "trajtim i padrejte",
+          "më diskriminojnë"
         ]
       }
     },
@@ -2130,7 +3413,13 @@
         "hu": "Kifizetetlen bér",
         "sl": "Neizplačana plača",
         "de": "Lohnrückstand und Insolvenz",
-        "en": "Unpaid wages"
+        "en": "Unpaid wages",
+        "de-simple": "Lohn nicht bezahlt und Insolvenz",
+        "sk": "Nevyplatená mzda",
+        "bg": "Неплатени заплати",
+        "uk": "Невиплачена зарплата",
+        "pl": "Niewypłacone wynagrodzenie",
+        "sq": "Paga e papaguar"
       },
       "terms": {
         "de": [
@@ -2206,6 +3495,68 @@
           "limitation period",
           "underpayment",
           "wage claim"
+        ],
+        "sk": [
+          "nevyplatená mzda",
+          "nezaplatili mi",
+          "nedostal som výplatu",
+          "dlžná mzda",
+          "doplatok mzdy",
+          "insolvencia",
+          "konkurz",
+          "premlčanie",
+          "podhodnotená mzda",
+          "neplatia mi",
+          "nevyplatena mzda",
+          "nedostal som vyplatu"
+        ],
+        "bg": [
+          "неплатена заплата",
+          "не ми платиха",
+          "не ми плащат",
+          "дължат ми пари",
+          "забавена заплата",
+          "фалит",
+          "несъстоятелност",
+          "по-малко пари",
+          "неизплатени заплати"
+        ],
+        "uk": [
+          "не виплатили зарплату",
+          "не платять зарплату",
+          "невиплачена зарплата",
+          "борг по зарплаті",
+          "затримка зарплати",
+          "банкрутство роботодавця",
+          "неплатоспроможність",
+          "не заплатили"
+        ],
+        "pl": [
+          "niewypłacone wynagrodzenie",
+          "niewyplacone wynagrodzenie",
+          "nie zapłacili",
+          "nie zaplacili",
+          "brak wypłaty",
+          "brak wyplaty",
+          "zaległa wypłata",
+          "zalegla wyplata",
+          "upadłość",
+          "upadlosc",
+          "niewypłacalność",
+          "przedawnienie"
+        ],
+        "sq": [
+          "paga e papaguar",
+          "rroga e papaguar",
+          "nuk më paguajnë",
+          "nuk me paguajne",
+          "nuk më ka paguar",
+          "s'më ka dhënë rrogën",
+          "paga e prapambetur",
+          "falimentim",
+          "falimentimi",
+          "borxh page",
+          "pagë më e ulët"
         ]
       }
     },
@@ -2225,7 +3576,13 @@
         "hu": "Képzés és tanfolyamok",
         "sl": "Izobraževanje in tečaji",
         "de": "Weiterbildung",
-        "en": "Training and courses"
+        "en": "Training and courses",
+        "de-simple": "Weiterbildung",
+        "sk": "Vzdelávanie a kurzy",
+        "bg": "Обучение и курсове",
+        "uk": "Навчання і курси",
+        "pl": "Szkolenia i kursy",
+        "sq": "Trajnime dhe kurse"
       },
       "terms": {
         "de": [
@@ -2304,6 +3661,63 @@
           "upskilling",
           "educational leave",
           "study leave"
+        ],
+        "sk": [
+          "školenie",
+          "ďalšie vzdelávanie",
+          "vzdelávacie voľno",
+          "kurz",
+          "kurz nemčiny",
+          "nemčina",
+          "kvalifikácia",
+          "rekvalifikácia",
+          "skolenie",
+          "dalsie vzdelavanie",
+          "vzdelavacie volno",
+          "kurz nemciny"
+        ],
+        "bg": [
+          "обучение",
+          "курс",
+          "курсове",
+          "курс по немски",
+          "квалификация",
+          "преквалификация",
+          "отпуск за обучение",
+          "образование"
+        ],
+        "uk": [
+          "навчання",
+          "курси",
+          "курси німецької",
+          "підвищення кваліфікації",
+          "освітня відпустка",
+          "кваліфікація",
+          "перекваліфікація"
+        ],
+        "pl": [
+          "szkolenie",
+          "szkolenia",
+          "kurs",
+          "kurs niemieckiego",
+          "kurs języka",
+          "dokształcanie",
+          "urlop szkoleniowy",
+          "kwalifikacje",
+          "podnoszenie kwalifikacji",
+          "doksztalcanie"
+        ],
+        "sq": [
+          "trajnim",
+          "trajnimi",
+          "kurs",
+          "kurs gjermanishteje",
+          "kursi i gjermanishtes",
+          "kualifikim",
+          "kualifikimi",
+          "arsimim i mëtejshëm",
+          "leje për arsimim",
+          "leje per arsimim"
         ]
       }
     },
@@ -2328,7 +3742,13 @@
         "hu": "Túlóra",
         "sl": "Nadure",
         "de": "Überstunden",
-        "en": "Overtime"
+        "en": "Overtime",
+        "de-simple": "Überstunden",
+        "sk": "Nadčasy",
+        "bg": "Извънреден труд",
+        "uk": "Понаднормова робота",
+        "pl": "Nadgodziny",
+        "sq": "Orët shtesë"
       },
       "terms": {
         "de": [
@@ -2376,6 +3796,61 @@
           "overtime pay",
           "time off in lieu",
           "overtime"
+        ],
+        "sk": [
+          "nadčasy",
+          "nadčas",
+          "nadčasové hodiny",
+          "príplatok za nadčas",
+          "preplatenie nadčasov",
+          "náhradné voľno",
+          "práca navyše",
+          "nadcasy",
+          "nadcas",
+          "nadcasove hodiny",
+          "priplatok za nadcas",
+          "preplatenie nadcasov"
+        ],
+        "bg": [
+          "извънреден труд",
+          "извънредни часове",
+          "извънредни",
+          "допълнителни часове",
+          "плащане за извънреден",
+          "компенсация с почивка"
+        ],
+        "uk": [
+          "понаднормові",
+          "понаднормова робота",
+          "переробка",
+          "переробки",
+          "оплата понаднормових",
+          "відгул",
+          "додаткові години",
+          "сверхурочные"
+        ],
+        "pl": [
+          "nadgodziny",
+          "nadgodzin",
+          "nadgodzina",
+          "praca w nadgodzinach",
+          "dodatek za nadgodziny",
+          "płatne nadgodziny",
+          "platne nadgodziny",
+          "odbiór nadgodzin",
+          "odbior nadgodzin",
+          "godziny nadliczbowe"
+        ],
+        "sq": [
+          "orë shtesë",
+          "ore shtese",
+          "orët shtesë",
+          "oret shtese",
+          "punë jashtë orarit",
+          "pune jashte orarit",
+          "pagesa e orëve shtesë",
+          "kohë e lirë për orët shtesë",
+          "orë jashtë orarit"
         ]
       }
     },
@@ -2398,7 +3873,13 @@
         "hu": "Éjszakai és műszakos munka",
         "sl": "Nočno in izmensko delo",
         "de": "Nacht- und Schichtarbeit",
-        "en": "Night and shift work"
+        "en": "Night and shift work",
+        "de-simple": "Nachtarbeit und Schichtarbeit",
+        "sk": "Nočná a zmenová práca",
+        "bg": "Нощен труд и работа на смени",
+        "uk": "Нічна і змінна робота",
+        "pl": "Praca nocna i zmianowa",
+        "sq": "Puna natën dhe me ndërrime"
       },
       "terms": {
         "de": [
@@ -2457,6 +3938,62 @@
           "shift",
           "shift work",
           "night work"
+        ],
+        "sk": [
+          "nočná zmena",
+          "nočná práca",
+          "zmeny",
+          "zmenová práca",
+          "striedavé zmeny",
+          "trojzmenná prevádzka",
+          "nočné",
+          "nocna zmena",
+          "nocna praca",
+          "zmenova praca",
+          "striedave zmeny",
+          "trojzmenna prevadzka"
+        ],
+        "bg": [
+          "нощна смяна",
+          "нощен труд",
+          "смени",
+          "смяна",
+          "работа на смени",
+          "сменен режим",
+          "нощни смени"
+        ],
+        "uk": [
+          "нічна зміна",
+          "нічні зміни",
+          "змінна робота",
+          "робота позмінно",
+          "зміни",
+          "нічна робота",
+          "ротаційний графік"
+        ],
+        "pl": [
+          "nocna zmiana",
+          "nocki",
+          "na nocki",
+          "praca zmianowa",
+          "zmiany",
+          "zmiana",
+          "praca w nocy",
+          "system zmianowy",
+          "grafik zmian",
+          "praca nocna"
+        ],
+        "sq": [
+          "turni i natës",
+          "turni i nates",
+          "turn nate",
+          "punë nate",
+          "pune nate",
+          "punë me turne",
+          "pune me turne",
+          "turne",
+          "ndërrimi i natës",
+          "turne rrotative"
         ]
       }
     },
@@ -2481,7 +4018,13 @@
         "hu": "Vasárnapi és ünnepnapi munka",
         "sl": "Delo ob nedeljah in praznikih",
         "de": "Sonn- und Feiertagsarbeit",
-        "en": "Sunday and holiday work"
+        "en": "Sunday and holiday work",
+        "de-simple": "Arbeit am Sonntag und Feiertag",
+        "sk": "Práca v nedeľu a vo sviatok",
+        "bg": "Работа в неделя и на празници",
+        "uk": "Робота в неділю і свята",
+        "pl": "Praca w niedziele i święta",
+        "sq": "Puna të dielave dhe në festa"
       },
       "terms": {
         "de": [
@@ -2532,6 +4075,55 @@
           "weekend work",
           "working on public holidays",
           "weekly rest"
+        ],
+        "sk": [
+          "práca v nedeľu",
+          "práca cez víkend",
+          "víkendová práca",
+          "práca vo sviatok",
+          "týždenný odpočinok",
+          "nedeľná práca",
+          "praca v nedelu",
+          "praca cez vikend",
+          "vikendova praca",
+          "praca vo sviatok",
+          "tyzdenny odpocinok",
+          "nedelna praca"
+        ],
+        "bg": [
+          "работа в неделя",
+          "работа през уикенда",
+          "работа на празник",
+          "работа в събота",
+          "седмична почивка"
+        ],
+        "uk": [
+          "робота в неділю",
+          "робота у вихідні",
+          "робота у свята",
+          "працюю у вихідні",
+          "щотижневий відпочинок",
+          "робота в суботу"
+        ],
+        "pl": [
+          "praca w niedzielę",
+          "praca w niedziele",
+          "praca w weekend",
+          "praca w weekendy",
+          "odpoczynek tygodniowy",
+          "praca w święto",
+          "praca w swieto",
+          "niedziela"
+        ],
+        "sq": [
+          "punë të dielën",
+          "pune te dielen",
+          "punoj të dielën",
+          "punë në fundjavë",
+          "pune ne fundjave",
+          "punë në festa",
+          "pune ne festa",
+          "pushimi javor"
         ]
       }
     },
@@ -2553,7 +4145,13 @@
         "hu": "Szünetek és pihenőidő",
         "sl": "Odmori in počitek",
         "de": "Pausen und Ruhezeiten",
-        "en": "Breaks and rest periods"
+        "en": "Breaks and rest periods",
+        "de-simple": "Pausen und Ruhezeiten",
+        "sk": "Prestávky a odpočinok",
+        "bg": "Почивки и време за отдих",
+        "uk": "Перерви і час відпочинку",
+        "pl": "Przerwy i odpoczynek",
+        "sq": "Pauzat dhe koha e pushimit"
       },
       "terms": {
         "de": [
@@ -2610,6 +4208,58 @@
           "daily rest",
           "break",
           "rest period"
+        ],
+        "sk": [
+          "prestávka",
+          "prestávka na obed",
+          "obedňajšia prestávka",
+          "prestávky",
+          "denný odpočinok",
+          "doba odpočinku",
+          "pauza",
+          "prestavka",
+          "prestavka na obed",
+          "obednajsia prestavka",
+          "prestavky",
+          "denny odpocinok"
+        ],
+        "bg": [
+          "почивка",
+          "почивки",
+          "обедна почивка",
+          "почивка за обяд",
+          "дневна почивка",
+          "почивка между смените"
+        ],
+        "uk": [
+          "перерва",
+          "обідня перерва",
+          "перерви",
+          "час відпочинку",
+          "щоденний відпочинок",
+          "без перерви",
+          "відпочинок між змінами"
+        ],
+        "pl": [
+          "przerwa",
+          "przerwy",
+          "przerwa w pracy",
+          "przerwa obiadowa",
+          "przerwa na lunch",
+          "odpoczynek dobowy",
+          "czas odpoczynku",
+          "przerwa na posiłek"
+        ],
+        "sq": [
+          "pauza",
+          "pauzë",
+          "pauze",
+          "pauza e drekës",
+          "pauza e drekes",
+          "pushimi ditor",
+          "pushim gjatë punës",
+          "pushim gjate punes",
+          "pushimi i drekës"
         ]
       }
     },
@@ -2632,7 +4282,13 @@
         "hu": "Részmunkaidő",
         "sl": "Krajši delovni čas",
         "de": "Teilzeit und Mehrarbeit",
-        "en": "Part-time work"
+        "en": "Part-time work",
+        "de-simple": "Teilzeit und Mehrarbeit",
+        "sk": "Čiastočný úväzok",
+        "bg": "Непълно работно време",
+        "uk": "Неповний робочий день",
+        "pl": "Praca w niepełnym wymiarze",
+        "sq": "Puna me kohë të pjesshme"
       },
       "terms": {
         "de": [
@@ -2679,6 +4335,55 @@
           "part time",
           "reduced hours",
           "part-time"
+        ],
+        "sk": [
+          "čiastočný úväzok",
+          "polovičný úväzok",
+          "skrátený úväzok",
+          "kratší úväzok",
+          "na polovicu",
+          "menej hodín",
+          "ciastocny uvazok",
+          "polovicny uvazok",
+          "skrateny uvazok",
+          "kratsi uvazok",
+          "menej hodin"
+        ],
+        "bg": [
+          "непълно работно време",
+          "половин ден",
+          "на половин работен ден",
+          "намалено работно време",
+          "четири часа"
+        ],
+        "uk": [
+          "неповний робочий день",
+          "неповна зайнятість",
+          "часткова зайнятість",
+          "півставки",
+          "скорочені години",
+          "пів дня"
+        ],
+        "pl": [
+          "pół etatu",
+          "pol etatu",
+          "niepełny etat",
+          "niepelny etat",
+          "część etatu",
+          "czesc etatu",
+          "praca na pół etatu",
+          "godziny ponadwymiarowe",
+          "zmniejszenie etatu"
+        ],
+        "sq": [
+          "kohë e pjesshme",
+          "kohe e pjesshme",
+          "me kohë të pjesshme",
+          "me kohe te pjesshme",
+          "gjysmë orari",
+          "gjysme orari",
+          "orar i shkurtuar",
+          "orar i reduktuar"
         ]
       }
     },
@@ -2700,7 +4405,13 @@
         "hu": "Készenlét és ügyelet",
         "sl": "Pripravljenost in dežurstvo",
         "de": "Rufbereitschaft",
-        "en": "On-call duty"
+        "en": "On-call duty",
+        "de-simple": "Rufbereitschaft",
+        "sk": "Pracovná pohotovosť",
+        "bg": "Дежурство на повикване",
+        "uk": "Чергування на виклик",
+        "pl": "Dyżur pod telefonem",
+        "sq": "Gatishmëria (Bereitschaft)"
       },
       "terms": {
         "de": [
@@ -2741,6 +4452,53 @@
           "standby",
           "on call duty",
           "on call"
+        ],
+        "sk": [
+          "pohotovosť",
+          "pracovná pohotovosť",
+          "byť na telefóne",
+          "držať pohotovosť",
+          "stand by",
+          "pohotovostná služba",
+          "pohotovost",
+          "pracovna pohotovost",
+          "byt na telefone",
+          "drzat pohotovost",
+          "pohotovostna sluzba"
+        ],
+        "bg": [
+          "дежурство",
+          "дежурства",
+          "на повикване",
+          "в готовност",
+          "разположение"
+        ],
+        "uk": [
+          "чергування",
+          "на виклику",
+          "чергування вдома",
+          "готовність до виклику",
+          "дежурство"
+        ],
+        "pl": [
+          "dyżur",
+          "dyzur",
+          "dyżury",
+          "dyzury",
+          "gotowość do pracy",
+          "gotowosc do pracy",
+          "pod telefonem",
+          "dyżur domowy"
+        ],
+        "sq": [
+          "në gatishmëri",
+          "ne gatishmeri",
+          "gatishmëri",
+          "gatishmeri",
+          "kujdestari",
+          "kujdestaria",
+          "në thirrje",
+          "ne thirrje"
         ]
       }
     },
@@ -2763,7 +4521,13 @@
         "hu": "Ünnepnapok",
         "sl": "Prazniki",
         "de": "Feiertage",
-        "en": "Public holidays"
+        "en": "Public holidays",
+        "de-simple": "Feiertage",
+        "sk": "Sviatky",
+        "bg": "Официални празници",
+        "uk": "Державні свята",
+        "pl": "Święta",
+        "sq": "Festat zyrtare"
       },
       "terms": {
         "de": [
@@ -2824,6 +4588,61 @@
           "public holiday",
           "christmas eve",
           "new year's eve"
+        ],
+        "sk": [
+          "sviatky",
+          "štátny sviatok",
+          "štátne sviatky",
+          "sviatok",
+          "štedrý deň",
+          "silvester",
+          "platený sviatok",
+          "voľno vo sviatok",
+          "statny sviatok",
+          "statne sviatky",
+          "stedry den",
+          "plateny sviatok"
+        ],
+        "bg": [
+          "празник",
+          "празници",
+          "официален празник",
+          "официални празници",
+          "бъдни вечер",
+          "нова година",
+          "почивен ден празник"
+        ],
+        "uk": [
+          "свята",
+          "святковий день",
+          "державні свята",
+          "святкові дні",
+          "новий рік",
+          "святвечір",
+          "вихідний на свято"
+        ],
+        "pl": [
+          "święto",
+          "swieto",
+          "święta",
+          "swieta",
+          "dzień wolny ustawowo",
+          "święto państwowe",
+          "wigilia",
+          "sylwester",
+          "wielki piątek",
+          "dni ustawowo wolne"
+        ],
+        "sq": [
+          "festa zyrtare",
+          "festat zyrtare",
+          "ditë feste",
+          "dite feste",
+          "festë shtetërore",
+          "feste shteterore",
+          "nata e vitit të ri",
+          "nata e krishtlindjes",
+          "ditët e festave"
         ]
       }
     },
@@ -2847,7 +4666,13 @@
         "hu": "Fizetett távollét (esküvő, haláleset, költözés)",
         "sl": "Plačana odsotnost (poroka, smrt, selitev)",
         "de": "Bezahlte Dienstverhinderung",
-        "en": "Paid leave for personal events (wedding, death, moving)"
+        "en": "Paid leave for personal events (wedding, death, moving)",
+        "de-simple": "Bezahlte Dienstverhinderung",
+        "sk": "Platené voľno pri osobných udalostiach (svadba, úmrtie, sťahovanie)",
+        "bg": "Платен отпуск при лични събития (сватба, смърт, преместване)",
+        "uk": "Оплачувані вихідні з особистих причин (весілля, смерть, переїзд)",
+        "pl": "Płatne wolne z powodów osobistych (ślub, śmierć, przeprowadzka)",
+        "sq": "Pushim me pagesë për ngjarje personale (martesë, vdekje, ndërrim banese)"
       },
       "terms": {
         "de": [
@@ -2946,6 +4771,64 @@
           "funeral",
           "moving house",
           "paid time off for personal events"
+        ],
+        "sk": [
+          "mimoriadne voľno",
+          "platené voľno",
+          "voľno na svadbu",
+          "svadba",
+          "pohreb",
+          "úmrtie v rodine",
+          "sťahovanie",
+          "voľno na pohreb",
+          "mimoriadne volno",
+          "platene volno",
+          "volno na svadbu",
+          "umrtie v rodine"
+        ],
+        "bg": [
+          "сватба",
+          "погребение",
+          "смърт в семейството",
+          "преместване",
+          "отпуск за сватба",
+          "отпуск при смърт",
+          "специален отпуск",
+          "лични събития"
+        ],
+        "uk": [
+          "вихідний на весілля",
+          "весілля",
+          "похорон",
+          "смерть родича",
+          "переїзд",
+          "особливий вихідний",
+          "відгул на похорон"
+        ],
+        "pl": [
+          "urlop okolicznościowy",
+          "urlop okolicznosciowy",
+          "wolne na ślub",
+          "wolne na slub",
+          "pogrzeb",
+          "wolne na pogrzeb",
+          "przeprowadzka",
+          "dzień wolny na ślub",
+          "zwolnienie od pracy",
+          "ślub"
+        ],
+        "sq": [
+          "leje e veçantë",
+          "leje e vecante",
+          "pushim i veçantë",
+          "leje për martesë",
+          "leje per martese",
+          "leje për vdekje",
+          "leje per vdekje",
+          "varrim",
+          "zhvendosje banese",
+          "leje për dasmë",
+          "pushim familjar i paguar"
         ]
       }
     },
@@ -2969,7 +4852,13 @@
         "hu": "Ápolási szabadság",
         "sl": "Odsotnost za nego družinskega člana",
         "de": "Pflegefreistellung",
-        "en": "Leave to care for a family member"
+        "en": "Leave to care for a family member",
+        "de-simple": "Pflegefreistellung",
+        "sk": "Voľno na starostlivosť o člena rodiny",
+        "bg": "Отпуск за грижа за член на семейството",
+        "uk": "Відпустка для догляду за членом сім’ї",
+        "pl": "Wolne na opiekę nad członkiem rodziny",
+        "sq": "Pushim për të kujdesur për një anëtar të familjes"
       },
       "terms": {
         "de": [
@@ -3018,6 +4907,57 @@
           "family care leave",
           "care leave",
           "caring leave"
+        ],
+        "sk": [
+          "choré dieťa",
+          "ošetrovanie člena rodiny",
+          "ošetrovné",
+          "opatrovanie príbuzného",
+          "voľno na opatrovanie",
+          "starostlivosť o rodiča",
+          "chore dieta",
+          "osetrovanie clena rodiny",
+          "osetrovne",
+          "opatrovanie pribuzneho",
+          "volno na opatrovanie",
+          "starostlivost o rodica"
+        ],
+        "bg": [
+          "болно дете",
+          "грижа за близък",
+          "грижа за болен",
+          "отпуск за грижа",
+          "гледане на дете",
+          "болен родител"
+        ],
+        "uk": [
+          "хвора дитина",
+          "догляд за родичем",
+          "відпустка по догляду",
+          "догляд за хворим",
+          "дитина захворіла",
+          "догляд за батьками"
+        ],
+        "pl": [
+          "opieka nad dzieckiem",
+          "chore dziecko",
+          "opieka nad chorym",
+          "opieka nad rodzicem",
+          "zwolnienie na dziecko",
+          "urlop opiekuńczy",
+          "urlop opiekunczy",
+          "opieka nad członkiem rodziny"
+        ],
+        "sq": [
+          "fëmija i sëmurë",
+          "femija i semure",
+          "kujdes për familjarin",
+          "kujdes per familjarin",
+          "leje kujdesi",
+          "leje për kujdes",
+          "leje per kujdes",
+          "kujdes për prindin e sëmurë",
+          "pushim kujdesi"
         ]
       }
     },
@@ -3040,7 +4980,13 @@
         "hu": "Besorolás és előrelépés",
         "sl": "Plačni razred in napredovanje",
         "de": "Einstufung und Vorrückung",
-        "en": "Pay grade and seniority steps"
+        "en": "Pay grade and seniority steps",
+        "de-simple": "Einstufung und Vorrückung",
+        "sk": "Mzdová trieda a stupne podľa odpracovaných rokov",
+        "bg": "Група на заплащане и стъпки според стажа",
+        "uk": "Група оплати і ступені за стажем",
+        "pl": "Grupa zaszeregowania i stopnie za staż",
+        "sq": "Grupi i pagës dhe shkallët sipas viteve të punës"
       },
       "terms": {
         "de": [
@@ -3119,6 +5065,61 @@
           "grading",
           "seniority step",
           "pay band"
+        ],
+        "sk": [
+          "zaradenie",
+          "mzdová skupina",
+          "mzdová trieda",
+          "tarifná trieda",
+          "zaradenie do skupiny",
+          "odpracované roky",
+          "stupeň praxe",
+          "mzdova skupina",
+          "mzdova trieda",
+          "tarifna trieda",
+          "odpracovane roky",
+          "stupen praxe"
+        ],
+        "bg": [
+          "група на заплащане",
+          "класификация",
+          "категория",
+          "стъпка",
+          "стаж",
+          "трудов стаж",
+          "разряд"
+        ],
+        "uk": [
+          "група оплати",
+          "тарифна група",
+          "розряд",
+          "класифікація посади",
+          "стаж",
+          "надбавка за стаж",
+          "підвищення за стажем",
+          "ступінь оплати"
+        ],
+        "pl": [
+          "grupa zaszeregowania",
+          "zaszeregowanie",
+          "kategoria zaszeregowania",
+          "stopień wynagrodzenia",
+          "grupa płacowa",
+          "grupa placowa",
+          "staż pracy",
+          "staz pracy",
+          "awans płacowy"
+        ],
+        "sq": [
+          "grupi i pagës",
+          "grupi i pages",
+          "kategoria e pagës",
+          "kategoria e pages",
+          "klasifikimi",
+          "klasifikim",
+          "shkalla e pagës",
+          "vitet e përvojës",
+          "grada e pagës"
         ]
       }
     },
@@ -3142,7 +5143,13 @@
         "hu": "Jogvesztő határidők",
         "sl": "Roki za uveljavljanje zahtevkov",
         "de": "Verfall von Ansprüchen",
-        "en": "Deadlines for claims"
+        "en": "Deadlines for claims",
+        "de-simple": "Verfall von Ansprüchen",
+        "sk": "Lehoty na uplatnenie nárokov",
+        "bg": "Срокове за претенции",
+        "uk": "Строки для вимог",
+        "pl": "Terminy na roszczenia",
+        "sq": "Afatet për kërkesat"
       },
       "terms": {
         "de": [
@@ -3197,6 +5204,55 @@
           "forfeiture",
           "lapse of claims",
           "deadline to claim"
+        ],
+        "sk": [
+          "lehota na uplatnenie",
+          "prepadnutie nároku",
+          "prepadnutie",
+          "termín na nárok",
+          "dokedy môžem žiadať",
+          "zánik nároku",
+          "prepadnutie naroku",
+          "termin na narok",
+          "dokedy mozem ziadat",
+          "zanik naroku"
+        ],
+        "bg": [
+          "срок за претенции",
+          "срокове",
+          "краен срок",
+          "изтекъл срок",
+          "погасяване",
+          "давност"
+        ],
+        "uk": [
+          "строк для вимог",
+          "строк давності",
+          "пропустив строк",
+          "втрата права на виплату",
+          "до якого часу вимагати",
+          "прострочена вимога"
+        ],
+        "pl": [
+          "termin roszczeń",
+          "termin roszczen",
+          "wygaśnięcie roszczeń",
+          "wygasniecie roszczen",
+          "przepadek roszczeń",
+          "termin zgłoszenia",
+          "do kiedy można żądać",
+          "ile mam czasu"
+        ],
+        "sq": [
+          "afati i kërkesës",
+          "afati i kerkeses",
+          "afati për kërkesa",
+          "afati per kerkesa",
+          "parashkrimi",
+          "parashkrim",
+          "humbja e të drejtës",
+          "afati për ankesë",
+          "kërkesa e vonuar"
         ]
       }
     },
@@ -3220,7 +5276,13 @@
         "hu": "Tanoncidő és gyakorlat",
         "sl": "Vajeništvo in praksa",
         "de": "Lehre und Praktikum",
-        "en": "Apprenticeship and internship"
+        "en": "Apprenticeship and internship",
+        "de-simple": "Lehre und Praktikum",
+        "sk": "Učňovské vzdelávanie a stáž",
+        "bg": "Чиракуване и стаж",
+        "uk": "Учнівство (Lehre) і практика",
+        "pl": "Nauka zawodu i praktyki",
+        "sq": "Mësimi i zanatit (Lehre) dhe praktika"
       },
       "terms": {
         "de": [
@@ -3295,6 +5357,62 @@
           "apprenticeship",
           "internship",
           "intern"
+        ],
+        "sk": [
+          "učeň",
+          "učňovka",
+          "učňovská mzda",
+          "odborná škola",
+          "stáž",
+          "praktikant",
+          "stážista",
+          "odborné vzdelávanie",
+          "ucen",
+          "ucnovka",
+          "ucnovska mzda",
+          "odborna skola"
+        ],
+        "bg": [
+          "чирак",
+          "чиракуване",
+          "стажант",
+          "стаж в чужбина",
+          "практика",
+          "професионално училище",
+          "заплата на чирак"
+        ],
+        "uk": [
+          "учень",
+          "учнівство",
+          "професійне училище",
+          "практика",
+          "практикант",
+          "стажування",
+          "оплата учня"
+        ],
+        "pl": [
+          "praktyka zawodowa",
+          "praktykant",
+          "praktykantka",
+          "praktyki",
+          "staż",
+          "staz",
+          "stażysta",
+          "uczeń zawodu",
+          "szkoła zawodowa",
+          "nauka zawodu"
+        ],
+        "sq": [
+          "praktikante",
+          "praktika",
+          "praktikë",
+          "praktike",
+          "nxënës zanati",
+          "nxenes zanati",
+          "shkollë profesionale",
+          "shkolle profesionale",
+          "paga e praktikantit",
+          "mësim zanati"
         ]
       }
     },
@@ -3318,7 +5436,13 @@
         "hu": "Megbízási szerződés és színlelt vállalkozás",
         "sl": "Podjemna pogodba in navidezna samozaposlitev",
         "de": "Freier Dienstvertrag und Werkvertrag",
-        "en": "Freelance contracts and bogus self-employment"
+        "en": "Freelance contracts and bogus self-employment",
+        "de-simple": "Freier Dienstvertrag und Werkvertrag",
+        "sk": "Voľné zmluvy a zdanlivá samostatná zárobková činnosť",
+        "bg": "Свободни договори и фиктивна самостоятелна заетост",
+        "uk": "Договори з фрилансерами і фіктивна самозайнятість",
+        "pl": "Umowy freelance i fikcyjne samozatrudnienie",
+        "sq": "Kontrata të lira dhe vetëpunësim i rremë"
       },
       "terms": {
         "de": [
@@ -3380,6 +5504,62 @@
           "contractor",
           "platform work",
           "gig work"
+        ],
+        "sk": [
+          "živnosť",
+          "živnostník",
+          "samostatne zárobkovo činný",
+          "švarcsystém",
+          "fiktívna živnosť",
+          "voľná zmluva o dielo",
+          "platformová práca",
+          "práca cez aplikáciu",
+          "zivnost",
+          "zivnostnik",
+          "samostatne zarobkovo cinny",
+          "svarcsystem"
+        ],
+        "bg": [
+          "свободна професия",
+          "самоосигуряващ",
+          "фиктивна самостоятелна заетост",
+          "фрийлансър",
+          "работа чрез платформа",
+          "граждански договор",
+          "фирма на мое име"
+        ],
+        "uk": [
+          "фіктивна самозайнятість",
+          "самозайнятий",
+          "фрилансер",
+          "договір підряду",
+          "підрядник",
+          "платформна робота",
+          "робота через додаток"
+        ],
+        "pl": [
+          "umowa zlecenie",
+          "umowa o dzieło",
+          "umowa o dzielo",
+          "samozatrudnienie",
+          "własna działalność",
+          "wlasna dzialalnosc",
+          "fikcyjne samozatrudnienie",
+          "działalność gospodarcza",
+          "freelancer",
+          "b2b"
+        ],
+        "sq": [
+          "kontratë vepre",
+          "kontrate vepre",
+          "i vetëpunësuar",
+          "i vetepunesuar",
+          "vetëpunësim",
+          "vetepunesim",
+          "punë si freelancer",
+          "punë platforme",
+          "punë përmes aplikacionit",
+          "vetëpunësim fiktiv"
         ]
       }
     },
@@ -3403,7 +5583,13 @@
         "hu": "Munkaerő-kölcsönzés",
         "sl": "Agencijsko delo",
         "de": "Arbeitskräfteüberlassung",
-        "en": "Agency work"
+        "en": "Agency work",
+        "de-simple": "Leiharbeit (Arbeitskräfteüberlassung)",
+        "sk": "Agentúrne zamestnávanie",
+        "bg": "Работа чрез агенция",
+        "uk": "Робота через агенцію",
+        "pl": "Praca przez agencję",
+        "sq": "Punë përmes agjencisë"
       },
       "terms": {
         "de": [
@@ -3466,6 +5652,59 @@
           "agency worker",
           "labour leasing",
           "temp work"
+        ],
+        "sk": [
+          "agentúra",
+          "personálna agentúra",
+          "agentúrny zamestnanec",
+          "cez agentúru",
+          "prenájom pracovnej sily",
+          "dočasné pridelenie",
+          "pracovná agentúra",
+          "agentura",
+          "personalna agentura",
+          "agenturny zamestnanec",
+          "cez agenturu",
+          "prenajom pracovnej sily"
+        ],
+        "bg": [
+          "агенция",
+          "агенция за временна работа",
+          "работа чрез агенция",
+          "лизинг на персонал",
+          "временна работа",
+          "фирма посредник"
+        ],
+        "uk": [
+          "агенція з працевлаштування",
+          "кадрове агентство",
+          "робота через агенцію",
+          "лізинг персоналу",
+          "тимчасова робота",
+          "працівник агенції",
+          "агентство"
+        ],
+        "pl": [
+          "agencja pracy",
+          "agencja pracy tymczasowej",
+          "praca tymczasowa",
+          "pracownik tymczasowy",
+          "praca przez agencję",
+          "praca przez agencje",
+          "leasing pracowniczy",
+          "pracownik agencyjny"
+        ],
+        "sq": [
+          "agjenci punësimi",
+          "agjenci punesimi",
+          "punë përmes agjencisë",
+          "pune permes agjencise",
+          "agjenci pune",
+          "punëtor agjencie",
+          "punetor agjencie",
+          "punë e përkohshme",
+          "pune e perkohshme",
+          "huazim punëtorësh"
         ]
       }
     },
@@ -3488,7 +5727,13 @@
         "hu": "Minimális foglalkoztatás (geringfügig)",
         "sl": "Mini zaposlitev (geringfügig)",
         "de": "Geringfügige Beschäftigung",
-        "en": "Marginal employment (geringfügig)"
+        "en": "Marginal employment (geringfügig)",
+        "de-simple": "Geringfügige Beschäftigung",
+        "sk": "Zamestnanie s nízkym príjmom (geringfügig)",
+        "bg": "Минимална заетост (geringfügig)",
+        "uk": "Мінімальна зайнятість (geringfügig)",
+        "pl": "Zatrudnienie marginalne (geringfügig)",
+        "sq": "Punë me pagë të vogël (geringfügig)"
       },
       "terms": {
         "de": [
@@ -3542,6 +5787,57 @@
           "side job",
           "casual work",
           "small job"
+        ],
+        "sk": [
+          "brigáda",
+          "brigádnik",
+          "vedľajšia práca",
+          "malý úväzok",
+          "práca popri",
+          "príležitostná práca",
+          "minijob",
+          "brigada",
+          "brigadnik",
+          "vedlajsia praca",
+          "maly uvazok",
+          "praca popri"
+        ],
+        "bg": [
+          "минимална заетост",
+          "мини работа",
+          "допълнителна работа",
+          "почасова работа",
+          "малка работа",
+          "втора работа"
+        ],
+        "uk": [
+          "мінімальна зайнятість",
+          "міні-робота",
+          "підробіток",
+          "маленька робота",
+          "додатковий заробіток",
+          "робота на кілька годин"
+        ],
+        "pl": [
+          "dorywcza praca",
+          "praca dorywcza",
+          "fucha",
+          "mini job",
+          "drobna praca",
+          "dodatkowa praca",
+          "praca na kilka godzin",
+          "niewielkie zatrudnienie"
+        ],
+        "sq": [
+          "punë e vogël",
+          "pune e vogel",
+          "punë anësore",
+          "pune anesore",
+          "punë shtesë",
+          "pune shtese",
+          "punë me pak orë",
+          "punë rastësore",
+          "pune rastesore"
         ]
       }
     },
@@ -3564,7 +5860,13 @@
         "hu": "Feketemunka és bejelentés",
         "sl": "Delo na črno in prijava",
         "de": "Schwarzarbeit und Anmeldung",
-        "en": "Undeclared work and registration"
+        "en": "Undeclared work and registration",
+        "de-simple": "Schwarzarbeit und Anmeldung",
+        "sk": "Práca načierno a prihlásenie do poistenia",
+        "bg": "Работа на черно и регистрация",
+        "uk": "Нелегальна робота і реєстрація",
+        "pl": "Praca na czarno i zgłoszenie do ubezpieczenia",
+        "sq": "Puna e zezë dhe paraqitja në sigurime"
       },
       "terms": {
         "de": [
@@ -3636,6 +5938,67 @@
           "uninsured",
           "no insurance",
           "working without papers"
+        ],
+        "sk": [
+          "práca na čierno",
+          "na čierno",
+          "načierno",
+          "bez zmluvy",
+          "nelegálna práca",
+          "neprihlásený",
+          "bez poistenia",
+          "v hotovosti na ruku",
+          "nie som prihlásený",
+          "praca na cierno",
+          "na cierno",
+          "nacierno"
+        ],
+        "bg": [
+          "на черно",
+          "работа на черно",
+          "без договор",
+          "незаконна работа",
+          "без осигуровки",
+          "неосигурен",
+          "пари на ръка",
+          "не съм регистриран",
+          "без документи"
+        ],
+        "uk": [
+          "нелегальна робота",
+          "робота без документів",
+          "робота неофіційно",
+          "зарплата в конверті",
+          "без реєстрації",
+          "без страховки",
+          "чорна робота",
+          "неофіційно"
+        ],
+        "pl": [
+          "praca na czarno",
+          "na czarno",
+          "bez umowy",
+          "bez ubezpieczenia",
+          "nielegalna praca",
+          "niezgłoszony",
+          "niezgloszony",
+          "nie zgłoszony do ubezpieczenia",
+          "praca bez papierów",
+          "pod stołem"
+        ],
+        "sq": [
+          "punë e zezë",
+          "pune e zeze",
+          "punë pa kontratë",
+          "pune pa kontrate",
+          "punë pa letra",
+          "pune pa letra",
+          "pa sigurime",
+          "jo i regjistruar",
+          "pagesa në dorë",
+          "punë ilegale",
+          "pune ilegale",
+          "punoj pa sigurim"
         ]
       }
     },
@@ -3659,7 +6022,13 @@
         "hu": "All-in szerződés",
         "sl": "All-in pogodba",
         "de": "All-in-Vertrag",
-        "en": "All-in contract"
+        "en": "All-in contract",
+        "de-simple": "All-in-Vertrag",
+        "sk": "All-in zmluva",
+        "bg": "All-in договор",
+        "uk": "Договір All-in",
+        "pl": "Umowa all-in",
+        "sq": "Kontratë All-in"
       },
       "terms": {
         "de": [
@@ -3707,6 +6076,50 @@
           "all-inclusive salary",
           "flat-rate overtime",
           "lump sum"
+        ],
+        "sk": [
+          "all-in zmluva",
+          "paušálna mzda",
+          "nadčasy v plate",
+          "paušál",
+          "všetko v cene",
+          "pausalna mzda",
+          "nadcasy v plate",
+          "pausal",
+          "vsetko v cene"
+        ],
+        "bg": [
+          "all-in договор",
+          "олин",
+          "всичко включено",
+          "заплата с всичко включено",
+          "паушал за извънреден"
+        ],
+        "uk": [
+          "олл-ін",
+          "договір олл-ін",
+          "паушальна оплата",
+          "понаднормові включені",
+          "все включено"
+        ],
+        "pl": [
+          "umowa all-in",
+          "all in",
+          "ryczałt",
+          "ryczalt",
+          "ryczałt za nadgodziny",
+          "wynagrodzenie ryczałtowe",
+          "wynagrodzenie ryczaltowe",
+          "pensja ze wszystkim"
+        ],
+        "sq": [
+          "kontratë all-in",
+          "paga gjithëpërfshirëse",
+          "paga gjithperfshirese",
+          "orë shtesë të përfshira",
+          "pagë paushall",
+          "page paushall",
+          "paushall"
         ]
       }
     },
@@ -3729,7 +6142,13 @@
         "hu": "Borravaló",
         "sl": "Napitnina",
         "de": "Trinkgeld",
-        "en": "Tips"
+        "en": "Tips",
+        "de-simple": "Trinkgeld",
+        "sk": "Prepitné",
+        "bg": "Бакшиши",
+        "uk": "Чайові",
+        "pl": "Napiwki",
+        "sq": "Bakshishi"
       },
       "terms": {
         "de": [
@@ -3771,6 +6190,48 @@
           "gratuity",
           "gratuities",
           "service charge"
+        ],
+        "sk": [
+          "sprepitné",
+          "tringelt",
+          "dýško",
+          "prepitné",
+          "servisný poplatok",
+          "sprepitne",
+          "dysko",
+          "prepitne",
+          "servisny poplatok"
+        ],
+        "bg": [
+          "бакшиш",
+          "бакшиши",
+          "тип",
+          "сервизна такса"
+        ],
+        "uk": [
+          "чайові",
+          "на чай",
+          "сервісний збір",
+          "чаєві",
+          "чаевые"
+        ],
+        "pl": [
+          "napiwki",
+          "napiwek",
+          "napiwkow",
+          "napiwków",
+          "opłata serwisowa",
+          "oplata serwisowa",
+          "serwis",
+          "podział napiwków"
+        ],
+        "sq": [
+          "bakshish",
+          "bakshishi",
+          "bakshishe",
+          "bakshish i kartës",
+          "tarifa e shërbimit",
+          "tarifa e sherbimit"
         ]
       }
     },
@@ -3794,7 +6255,13 @@
         "hu": "Versenytilalom és képzési költség",
         "sl": "Konkurenčna klavzula in povračilo stroškov",
         "de": "Konkurrenzklausel und Ausbildungskosten",
-        "en": "Non-compete and training cost clauses"
+        "en": "Non-compete and training cost clauses",
+        "de-simple": "Konkurrenzklausel und Ausbildungskosten",
+        "sk": "Zákaz konkurencie a doložky o nákladoch na vzdelávanie",
+        "bg": "Забрана за конкуренция и клаузи за разходи за обучение",
+        "uk": "Заборона конкуренції і відшкодування витрат на навчання",
+        "pl": "Zakaz konkurencji i zwrot kosztów szkolenia",
+        "sq": "Ndalimi i konkurrencës dhe kthimi i shpenzimeve të trajnimit"
       },
       "terms": {
         "de": [
@@ -3848,6 +6315,55 @@
           "training cost repayment",
           "repay training costs",
           "contractual penalty"
+        ],
+        "sk": [
+          "konkurenčná doložka",
+          "zákaz konkurencie",
+          "vrátenie nákladov na školenie",
+          "zmluvná pokuta",
+          "pokuta v zmluve",
+          "doložka v zmluve",
+          "konkurencna dolozka",
+          "zakaz konkurencie",
+          "vratenie nakladov na skolenie",
+          "zmluvna pokuta",
+          "dolozka v zmluve"
+        ],
+        "bg": [
+          "забрана за конкуренция",
+          "клауза за конкуренция",
+          "връщане на разходи за обучение",
+          "да върна парите за курса",
+          "неустойка",
+          "договорна неустойка"
+        ],
+        "uk": [
+          "заборона конкуренції",
+          "повернути гроші за навчання",
+          "витрати на навчання",
+          "штраф за договором",
+          "неустойка",
+          "не можна працювати в конкурентів"
+        ],
+        "pl": [
+          "zakaz konkurencji",
+          "klauzula konkurencyjna",
+          "zwrot kosztów szkolenia",
+          "zwrot kosztow szkolenia",
+          "kara umowna",
+          "lojalka",
+          "umowa lojalnościowa",
+          "umowa lojalnosciowa"
+        ],
+        "sq": [
+          "klauzola e konkurrencës",
+          "klauzola e konkurrences",
+          "ndalim konkurrence",
+          "kthimi i shpenzimeve të trajnimit",
+          "kthim i kostos së kursit",
+          "dënim kontraktual",
+          "denim kontraktual",
+          "gjobë në kontratë"
         ]
       }
     },
@@ -3869,7 +6385,13 @@
         "hu": "Munkáltatói igazolás (Dienstzeugnis)",
         "sl": "Potrdilo o zaposlitvi (Dienstzeugnis)",
         "de": "Dienstzeugnis",
-        "en": "Employment certificate (Dienstzeugnis)"
+        "en": "Employment certificate (Dienstzeugnis)",
+        "de-simple": "Dienstzeugnis",
+        "sk": "Pracovný posudok (Dienstzeugnis)",
+        "bg": "Удостоверение за работа (Dienstzeugnis)",
+        "uk": "Довідка з місця роботи (Dienstzeugnis)",
+        "pl": "Świadectwo pracy (Dienstzeugnis)",
+        "sq": "Vërtetimi i punës (Dienstzeugnis)"
       },
       "terms": {
         "de": [
@@ -3912,6 +6434,52 @@
           "job reference",
           "reference letter",
           "certificate of employment"
+        ],
+        "sk": [
+          "pracovný posudok",
+          "potvrdenie o zamestnaní",
+          "referencie",
+          "odporúčanie od zamestnávateľa",
+          "zápočtový list",
+          "pracovny posudok",
+          "potvrdenie o zamestnani",
+          "odporucanie od zamestnavatela",
+          "zapoctovy list"
+        ],
+        "bg": [
+          "удостоверение за работа",
+          "препоръка",
+          "характеристика",
+          "служебна бележка",
+          "референция"
+        ],
+        "uk": [
+          "довідка з роботи",
+          "характеристика",
+          "рекомендаційний лист",
+          "довідка про роботу",
+          "трудова довідка"
+        ],
+        "pl": [
+          "świadectwo pracy",
+          "swiadectwo pracy",
+          "referencje",
+          "zaświadczenie o zatrudnieniu",
+          "zaswiadczenie o zatrudnieniu",
+          "list referencyjny",
+          "opinia o pracy",
+          "dokumenty z pracy"
+        ],
+        "sq": [
+          "vërtetim pune",
+          "vertetim pune",
+          "vërtetimi i punës",
+          "vertetimi i punes",
+          "letër rekomandimi",
+          "leter rekomandimi",
+          "certifikatë pune",
+          "certifikate pune",
+          "referenca nga punëdhënësi"
         ]
       }
     },
@@ -3935,7 +6503,13 @@
         "hu": "Tartózkodási és munkavállalási engedély",
         "sl": "Dovoljenje za prebivanje in delo",
         "de": "Aufenthaltstitel und Arbeitserlaubnis",
-        "en": "Residence and work permits"
+        "en": "Residence and work permits",
+        "de-simple": "Aufenthaltstitel und Arbeitserlaubnis",
+        "sk": "Povolenie na pobyt a na prácu",
+        "bg": "Разрешения за пребиваване и работа",
+        "uk": "Дозвіл на проживання і роботу",
+        "pl": "Pobyt i zezwolenie na pracę",
+        "sq": "Leja e qëndrimit dhe leja e punës"
       },
       "terms": {
         "de": [
@@ -4013,6 +6587,68 @@
           "eu blue card",
           "permanent residence",
           "right to work"
+        ],
+        "sk": [
+          "povolenie na pobyt",
+          "pracovné povolenie",
+          "vízum",
+          "červeno-bielo-červená karta",
+          "rwr karta",
+          "modrá karta eú",
+          "trvalý pobyt",
+          "pobyt v rakúsku",
+          "pracovne povolenie",
+          "vizum",
+          "cerveno-bielo-cervena karta",
+          "modra karta eu"
+        ],
+        "bg": [
+          "разрешение за пребиваване",
+          "разрешение за работа",
+          "виза",
+          "червено-бяло-червена карта",
+          "синя карта",
+          "постоянно пребиваване",
+          "право на работа",
+          "регистрация по адрес"
+        ],
+        "uk": [
+          "дозвіл на проживання",
+          "дозвіл на роботу",
+          "віза",
+          "червоно-біло-червона карта",
+          "блакитна карта",
+          "посвідка на проживання",
+          "статус переселенця",
+          "тимчасовий захист",
+          "вид на жительство"
+        ],
+        "pl": [
+          "pozwolenie na pobyt",
+          "pozwolenie na pracę",
+          "pozwolenie na prace",
+          "wiza",
+          "karta pobytu",
+          "czerwono-biało-czerwona karta",
+          "niebieska karta",
+          "pobyt stały",
+          "pobyt staly",
+          "prawo do pracy",
+          "tytuł pobytowy"
+        ],
+        "sq": [
+          "leje qëndrimi",
+          "leje qendrimi",
+          "leja e qëndrimit",
+          "leje pune",
+          "leja e punës",
+          "leja e punes",
+          "vizë",
+          "vize",
+          "viza",
+          "karta kuq-bardhë-kuq",
+          "karta e kaltër",
+          "qëndrim i përhershëm"
         ]
       }
     },
@@ -4036,7 +6672,13 @@
         "hu": "Mobbing és zaklatás",
         "sl": "Mobing in nadlegovanje",
         "de": "Mobbing und Belästigung",
-        "en": "Bullying and harassment"
+        "en": "Bullying and harassment",
+        "de-simple": "Mobbing und Belästigung",
+        "sk": "Šikana a obťažovanie",
+        "bg": "Тормоз и малтретиране",
+        "uk": "Цькування і домагання",
+        "pl": "Mobbing i molestowanie",
+        "sq": "Mobingu dhe ngacmimi"
       },
       "terms": {
         "de": [
@@ -4104,6 +6746,67 @@
           "mobbing",
           "harassment",
           "sexual harassment"
+        ],
+        "sk": [
+          "šikana",
+          "šikanovanie",
+          "mobbing",
+          "obťažovanie",
+          "sexuálne obťažovanie",
+          "vyhrážky",
+          "zastrašovanie",
+          "ponižovanie",
+          "kričí na mňa",
+          "bossing",
+          "sikana",
+          "sikanovanie"
+        ],
+        "bg": [
+          "тормоз",
+          "тормоз на работа",
+          "заплахи",
+          "заплашват ме",
+          "сексуален тормоз",
+          "обиждат ме",
+          "малтретиране",
+          "крещи ми",
+          "унижение"
+        ],
+        "uk": [
+          "цькування",
+          "булінг",
+          "мобінг",
+          "домагання",
+          "погрози",
+          "приниження",
+          "сексуальні домагання",
+          "кричить начальник"
+        ],
+        "pl": [
+          "mobbing",
+          "molestowanie",
+          "molestowanie seksualne",
+          "nękanie",
+          "nekanie",
+          "zastraszanie",
+          "groźby",
+          "grozby",
+          "przemoc w pracy",
+          "obrażanie",
+          "szef krzyczy"
+        ],
+        "sq": [
+          "ngacmim",
+          "ngacmimi",
+          "ngacmim seksual",
+          "ngacmim seksual në punë",
+          "maltretim në punë",
+          "maltretim ne pune",
+          "kërcënime",
+          "kercenime",
+          "frikësim",
+          "më ngacmojnë",
+          "më maltretojnë"
         ]
       }
     },
@@ -4124,7 +6827,13 @@
         "hu": "Hatály és időtartam",
         "sl": "Področje uporabe in veljavnost",
         "de": "Geltungsbereich und Laufzeit",
-        "en": "Scope and duration"
+        "en": "Scope and duration",
+        "de-simple": "Für wen und wie lange der KV gilt",
+        "sk": "Rozsah platnosti a trvanie",
+        "bg": "Обхват и срок на действие",
+        "uk": "Сфера дії і строк дії",
+        "pl": "Zakres i okres obowiązywania",
+        "sq": "Fusha e zbatimit dhe kohëzgjatja"
       },
       "terms": {
         "de": [
@@ -4183,6 +6892,53 @@
           "coverage",
           "entry into force",
           "duration of the agreement"
+        ],
+        "sk": [
+          "rozsah platnosti",
+          "platí pre mňa kolektívna zmluva",
+          "ktorá kolektívna zmluva",
+          "účinnosť",
+          "platnosť zmluvy",
+          "kto spadá",
+          "plati pre mna kolektivna zmluva",
+          "ktora kolektivna zmluva",
+          "ucinnost",
+          "platnost zmluvy",
+          "kto spada"
+        ],
+        "bg": [
+          "обхват",
+          "кой договор важи",
+          "влизане в сила",
+          "срок на действие",
+          "приложно поле"
+        ],
+        "uk": [
+          "сфера дії",
+          "який договір діє",
+          "дія договору",
+          "набрання чинності",
+          "строк дії договору",
+          "дійсність договору"
+        ],
+        "pl": [
+          "zakres obowiązywania",
+          "który układ zbiorowy",
+          "ktory uklad zbiorowy",
+          "obowiązywanie",
+          "wejście w życie",
+          "okres obowiązywania",
+          "kogo dotyczy",
+          "układ zbiorowy"
+        ],
+        "sq": [
+          "fusha e zbatimit",
+          "fushëveprimi",
+          "cila kontratë kolektive vlen",
+          "cila marreveshje vlen",
+          "hyrja në fuqi",
+          "kohëzgjatja e kontratës kolektive",
+          "për kë vlen"
         ]
       }
     },
@@ -4205,7 +6961,13 @@
         "hu": "Darabbér és teljesítménybér",
         "sl": "Akord in plača po učinku",
         "de": "Akkord- und Prämienlohn",
-        "en": "Piecework and performance pay"
+        "en": "Piecework and performance pay",
+        "de-simple": "Akkordlohn und Prämienlohn",
+        "sk": "Úkolová práca a mzda podľa výkonu",
+        "bg": "Работа на парче и заплащане според резултата",
+        "uk": "Відрядна оплата і оплата за результат",
+        "pl": "Akord i wynagrodzenie za wyniki",
+        "sq": "Puna me copë (Akkord) dhe paga sipas rezultatit"
       },
       "terms": {
         "de": [
@@ -4258,6 +7020,55 @@
           "piece rate",
           "performance pay",
           "bonus pay system"
+        ],
+        "sk": [
+          "úkolová mzda",
+          "práca od kusu",
+          "od kusa",
+          "výkonová mzda",
+          "prémiový systém",
+          "úkolovka",
+          "ukolova mzda",
+          "praca od kusu",
+          "vykonova mzda",
+          "premiovy system",
+          "ukolovka"
+        ],
+        "bg": [
+          "на парче",
+          "работа на парче",
+          "заплащане на бройка",
+          "акордна работа",
+          "заплащане според резултата",
+          "норма"
+        ],
+        "uk": [
+          "відрядна оплата",
+          "відрядна робота",
+          "оплата за штуку",
+          "оплата за результат",
+          "премія за виконання",
+          "поштучно"
+        ],
+        "pl": [
+          "akord",
+          "praca akordowa",
+          "na akord",
+          "płaca akordowa",
+          "placa akordowa",
+          "stawka za sztukę",
+          "za sztukę",
+          "system premiowy"
+        ],
+        "sq": [
+          "punë me copë",
+          "pune me cope",
+          "pagesa me copë",
+          "paga sipas normës",
+          "paga sipas performancës",
+          "paga sipas performances",
+          "punë me normë",
+          "sistemi i shpërblimit"
         ]
       }
     },
@@ -4281,7 +7092,13 @@
         "hu": "Szállás és étkezés",
         "sl": "Nastanitev in prehrana",
         "de": "Kost, Logis und Unterkunft",
-        "en": "Board and lodging"
+        "en": "Board and lodging",
+        "de-simple": "Essen, Wohnen und Unterkunft",
+        "sk": "Strava a ubytovanie",
+        "bg": "Храна и квартира",
+        "uk": "Харчування і житло",
+        "pl": "Wyżywienie i zakwaterowanie",
+        "sq": "Ushqimi dhe strehimi"
       },
       "terms": {
         "de": [
@@ -4346,6 +7163,59 @@
           "staff meals",
           "meals",
           "benefits in kind"
+        ],
+        "sk": [
+          "ubytovanie",
+          "strava a ubytovanie",
+          "byt od zamestnávateľa",
+          "ubytovanie pre zamestnancov",
+          "strava",
+          "jedlo v práci",
+          "naturálne plnenie",
+          "byt od zamestnavatela",
+          "jedlo v praci",
+          "naturalne plnenie"
+        ],
+        "bg": [
+          "квартира",
+          "настаняване",
+          "жилище от работодателя",
+          "храна",
+          "храна и квартира",
+          "служебна квартира",
+          "общежитие"
+        ],
+        "uk": [
+          "житло",
+          "харчування",
+          "житло від роботодавця",
+          "гуртожиток",
+          "проживання і харчування",
+          "безкоштовне харчування",
+          "службове житло"
+        ],
+        "pl": [
+          "zakwaterowanie",
+          "mieszkanie służbowe",
+          "mieszkanie sluzbowe",
+          "wyżywienie",
+          "wyzywienie",
+          "posiłki",
+          "posilki",
+          "nocleg i wyżywienie",
+          "kwatera",
+          "mieszkanie od pracodawcy"
+        ],
+        "sq": [
+          "ushqim dhe fjetje",
+          "ushqim e banim",
+          "fjetje nga punëdhënësi",
+          "banesë për punëtorët",
+          "banese per punetoret",
+          "vakte ushqimi",
+          "ushqimi në punë",
+          "ushqimi ne pune",
+          "përfitime në natyrë"
         ]
       }
     },
@@ -4369,7 +7239,13 @@
         "hu": "Béremelés és sztrájk",
         "sl": "Povišanje plač in stavka",
         "de": "KV-Erhöhung und Streik",
-        "en": "Pay rises and strikes"
+        "en": "Pay rises and strikes",
+        "de-simple": "KV-Erhöhung und Streik",
+        "sk": "Zvyšovanie miezd a štrajky",
+        "bg": "Увеличения на заплатите и стачки",
+        "uk": "Підвищення зарплат і страйки",
+        "pl": "Podwyżki i strajki",
+        "sq": "Rritja e pagave dhe grevat"
       },
       "terms": {
         "de": [
@@ -4450,6 +7326,60 @@
           "pay round",
           "one-off payment",
           "inflation adjustment"
+        ],
+        "sk": [
+          "zvýšenie platu",
+          "zvýšenie miezd",
+          "valorizácia",
+          "štrajk",
+          "kolektívne vyjednávanie",
+          "kolektívna zmluva",
+          "jednorazová platba",
+          "pridanie",
+          "zvysenie platu",
+          "zvysenie miezd",
+          "valorizacia",
+          "strajk"
+        ],
+        "bg": [
+          "увеличение на заплатата",
+          "повишение на заплата",
+          "стачка",
+          "стачкуваме",
+          "колективно договаряне",
+          "еднократно плащане",
+          "покачване на заплатите"
+        ],
+        "uk": [
+          "підвищення зарплати",
+          "підвищення",
+          "страйк",
+          "колективні переговори",
+          "індексація зарплати",
+          "страйкувати"
+        ],
+        "pl": [
+          "podwyżka",
+          "podwyzka",
+          "podwyżki",
+          "podwyżka płac",
+          "strajk",
+          "negocjacje płacowe",
+          "układ zbiorowy pracy",
+          "jednorazowa wypłata",
+          "wzrost płac"
+        ],
+        "sq": [
+          "rritje page",
+          "rritje e pagës",
+          "rritja e pages",
+          "rritje rroge",
+          "grevë",
+          "greve",
+          "kontratë kolektive",
+          "kontrate kolektive",
+          "negociata kolektive",
+          "pagesë e njëhershme"
         ]
       }
     },
@@ -4472,7 +7402,13 @@
         "hu": "Csökkentett munkaidő és rossz idő",
         "sl": "Skrajšani delovni čas in slabo vreme",
         "de": "Kurzarbeit und Schlechtwetter",
-        "en": "Short-time work and bad weather pay"
+        "en": "Short-time work and bad weather pay",
+        "de-simple": "Kurzarbeit und Schlechtwetter",
+        "sk": "Skrátená práca a náhrada za zlé počasie",
+        "bg": "Съкратено работно време и заплащане при лошо време",
+        "uk": "Скорочений робочий час і оплата через негоду",
+        "pl": "Praca w skróconym wymiarze (Kurzarbeit) i wynagrodzenie za złą pogodę",
+        "sq": "Kurzarbeit (punë me orar të shkurtuar) dhe pagesa për mot të keq"
       },
       "terms": {
         "de": [
@@ -4523,6 +7459,53 @@
           "bad weather pay",
           "work stoppage",
           "furlough"
+        ],
+        "sk": [
+          "skrátená práca",
+          "kurzarbeit",
+          "zlé počasie",
+          "prestoje",
+          "prerušenie práce",
+          "nútené voľno",
+          "skratena praca",
+          "zle pocasie",
+          "prerusenie prace",
+          "nutene volno"
+        ],
+        "bg": [
+          "съкратено работно време",
+          "лошо време",
+          "заплащане при лошо време",
+          "спиране на работа",
+          "престой"
+        ],
+        "uk": [
+          "скорочений робочий час",
+          "неповний тиждень",
+          "простій",
+          "оплата через погоду",
+          "погана погода",
+          "курцарбайт"
+        ],
+        "pl": [
+          "skrócony czas pracy",
+          "skrocony czas pracy",
+          "praca w skróconym wymiarze",
+          "przestój",
+          "przestoj",
+          "zła pogoda",
+          "postojowe",
+          "przestój z powodu pogody"
+        ],
+        "sq": [
+          "punë me orar të shkurtuar",
+          "pune me orar te shkurtuar",
+          "ndalim i punës",
+          "ndalim i punes",
+          "pagesa për mot të keq",
+          "pagesa per mot te keq",
+          "pushim i detyruar",
+          "orar i shkurtuar nga kriza"
         ]
       }
     },
@@ -4545,7 +7528,13 @@
         "hu": "Munkavállalói kötelezettségek és fegyelem",
         "sl": "Obveznosti delavca in disciplina",
         "de": "Pflichten, Disziplin und Haftung",
-        "en": "Employee duties, discipline and liability"
+        "en": "Employee duties, discipline and liability",
+        "de-simple": "Pflichten, Disziplin und Haftung",
+        "sk": "Povinnosti zamestnanca, disciplína a zodpovednosť",
+        "bg": "Задължения на работника, дисциплина и отговорност",
+        "uk": "Обов’язки працівника, дисципліна і відповідальність",
+        "pl": "Obowiązki pracownika, dyscyplina i odpowiedzialność",
+        "sq": "Detyrat e punëtorit, disiplina dhe përgjegjësia"
       },
       "terms": {
         "de": [
@@ -4616,6 +7605,65 @@
           "liability for damage",
           "confidentiality",
           "secondary job"
+        ],
+        "sk": [
+          "povinnosti zamestnanca",
+          "pracovné povinnosti",
+          "disciplinárne",
+          "napomenutie",
+          "písomné upozornenie",
+          "náhrada škody",
+          "mlčanlivosť",
+          "druhá práca",
+          "pracovne povinnosti",
+          "disciplinarne",
+          "pisomne upozornenie",
+          "nahrada skody"
+        ],
+        "bg": [
+          "задължения",
+          "дисциплина",
+          "наказание",
+          "предупреждение",
+          "писмено предупреждение",
+          "отговорност за щета",
+          "поверителност",
+          "щета"
+        ],
+        "uk": [
+          "обов’язки працівника",
+          "попередження",
+          "догана",
+          "дисциплінарне стягнення",
+          "відшкодування шкоди",
+          "матеріальна відповідальність",
+          "штраф на роботі"
+        ],
+        "pl": [
+          "obowiązki pracownika",
+          "obowiazki pracownika",
+          "obowiązki",
+          "upomnienie",
+          "nagana",
+          "kara porządkowa",
+          "odpowiedzialność za szkodę",
+          "tajemnica służbowa",
+          "dodatkowe zatrudnienie",
+          "ostrzeżenie"
+        ],
+        "sq": [
+          "detyrat e punëtorit",
+          "detyrat e punetorit",
+          "detyrimet në punë",
+          "masë disiplinore",
+          "mase disiplinore",
+          "paralajmërim",
+          "paralajmerim",
+          "vërejtje me shkrim",
+          "verejtje me shkrim",
+          "përgjegjësi për dëmin",
+          "fshehtësia",
+          "punë e dytë"
         ]
       }
     },
@@ -4639,7 +7687,13 @@
         "hu": "Munkaügyi vita és bíróság",
         "sl": "Spori in delovno sodišče",
         "de": "Schlichtung und Arbeitsgericht",
-        "en": "Disputes and labour court"
+        "en": "Disputes and labour court",
+        "de-simple": "Schlichtung und Arbeitsgericht",
+        "sk": "Spory a pracovný súd",
+        "bg": "Спорове и трудов съд",
+        "uk": "Спори і трудовий суд",
+        "pl": "Spory i sąd pracy",
+        "sq": "Mosmarrëveshjet dhe gjykata e punës"
       },
       "terms": {
         "de": [
@@ -4705,6 +7759,65 @@
           "arbitration",
           "mediation",
           "conciliation"
+        ],
+        "sk": [
+          "pracovný súd",
+          "súd",
+          "žaloba",
+          "žalovať zamestnávateľa",
+          "súdny spor",
+          "rozhodcovské konanie",
+          "mediácia",
+          "zmier",
+          "pracovny sud",
+          "sud",
+          "zaloba",
+          "zalovat zamestnavatela"
+        ],
+        "bg": [
+          "трудов съд",
+          "съд",
+          "дело",
+          "да съдя работодателя",
+          "иск",
+          "медиация",
+          "помирение",
+          "арбитраж"
+        ],
+        "uk": [
+          "трудовий суд",
+          "суд",
+          "подати в суд",
+          "позов",
+          "судитися з роботодавцем",
+          "трудовий спор",
+          "арбітраж"
+        ],
+        "pl": [
+          "sąd pracy",
+          "sad pracy",
+          "sąd",
+          "pozew",
+          "pozwać pracodawcę",
+          "pozwac pracodawce",
+          "sprawa w sądzie",
+          "mediacja",
+          "ugoda",
+          "arbitraż"
+        ],
+        "sq": [
+          "gjykata e punës",
+          "gjykata e punes",
+          "gjykatë",
+          "gjykate",
+          "padi",
+          "ngre padi",
+          "padi kundër punëdhënësit",
+          "padi kunder punedhenesit",
+          "arbitrazh",
+          "ndërmjetësim",
+          "ndermjetesim",
+          "pajtim"
         ]
       }
     },
@@ -4728,7 +7841,13 @@
         "hu": "Sabbatical és időszámla",
         "sl": "Sabbatical in časovni račun",
         "de": "Sabbatical, Freizeitoption und Zeitguthaben",
-        "en": "Sabbatical and time accounts"
+        "en": "Sabbatical and time accounts",
+        "de-simple": "Sabbatical, Freizeitoption und Zeitguthaben",
+        "sk": "Sabbatical a časové konto",
+        "bg": "Дълъг отпуск (sabbatical) и сметки за време",
+        "uk": "Сабатикал і рахунки робочого часу",
+        "pl": "Urlop sabbatical i konta czasu pracy",
+        "sq": "Sabbatical (pushim i gjatë) dhe llogaritë e kohës"
       },
       "terms": {
         "de": [
@@ -4775,6 +7894,54 @@
           "unpaid leave",
           "time account",
           "time credit"
+        ],
+        "sk": [
+          "sabbatical",
+          "neplatené voľno",
+          "tvorivé voľno",
+          "pracovné konto",
+          "časové konto",
+          "dlhšie voľno",
+          "neplatene volno",
+          "tvorive volno",
+          "pracovne konto",
+          "casove konto",
+          "dlhsie volno"
+        ],
+        "bg": [
+          "неплатен отпуск",
+          "дълъг отпуск",
+          "прекъсване на кариерата",
+          "сметка за време",
+          "натрупани часове",
+          "часове в плюс"
+        ],
+        "uk": [
+          "сабатикал",
+          "неоплачувана відпустка",
+          "відпустка за свій рахунок",
+          "рахунок робочого часу",
+          "накопичені години",
+          "перерва в кар’єрі"
+        ],
+        "pl": [
+          "urlop bezpłatny",
+          "urlop bezplatny",
+          "przerwa w karierze",
+          "sabbatical",
+          "konto czasu pracy",
+          "bezpłatne wolne",
+          "roczna przerwa"
+        ],
+        "sq": [
+          "pushim pa pagesë",
+          "pushim pa pagese",
+          "leje pa pagesë",
+          "leje pa pagese",
+          "pushim i gjatë",
+          "ndërprerje e karrierës",
+          "llogaria e kohës",
+          "kohë e kursyer"
         ]
       }
     },
@@ -4794,7 +7961,13 @@
         "hu": "Szálloda és vendéglátás",
         "sl": "Hoteli in gostinstvo",
         "de": "Hotel und Gastgewerbe",
-        "en": "Hotels and hospitality"
+        "en": "Hotels and hospitality",
+        "de-simple": "Hotel und Gastgewerbe",
+        "sk": "Hotely a gastronómia",
+        "bg": "Хотели и ресторантьорство",
+        "uk": "Готелі та гостинність",
+        "pl": "Hotele i gastronomia",
+        "sq": "Hotele dhe gastronomi"
       },
       "terms": {
         "de": [
@@ -4882,6 +8055,64 @@
           "tourism",
           "seasonal work",
           "cafe"
+        ],
+        "sk": [
+          "gastro",
+          "gastronómia",
+          "hotel",
+          "reštaurácia",
+          "čašník",
+          "čašníčka",
+          "kuchár",
+          "kuchárka",
+          "pohostinstvo",
+          "gastronomia",
+          "restauracia",
+          "casnik"
+        ],
+        "bg": [
+          "хотел",
+          "ресторант",
+          "гастрономия",
+          "заведение",
+          "туризъм",
+          "кетъринг",
+          "кухня",
+          "сезонна работа в хотел"
+        ],
+        "uk": [
+          "готель",
+          "ресторан",
+          "офіціант",
+          "офіціантка",
+          "кухар",
+          "кухарка",
+          "бармен",
+          "гастрономія"
+        ],
+        "pl": [
+          "gastronomia",
+          "hotelarstwo",
+          "praca w hotelu",
+          "praca w restauracji",
+          "restauracja",
+          "kuchnia",
+          "kelner",
+          "kelnerka",
+          "kucharz",
+          "catering",
+          "hotel"
+        ],
+        "sq": [
+          "hoteleri",
+          "restorant",
+          "kamarier",
+          "kamariere",
+          "kuzhinier",
+          "kuzhiniere",
+          "gastronomi",
+          "hotelieri",
+          "bar kafe"
         ]
       }
     },
@@ -4901,7 +8132,13 @@
         "hu": "Kereskedelem",
         "sl": "Trgovina",
         "de": "Handel",
-        "en": "Retail and trade"
+        "en": "Retail and trade",
+        "de-simple": "Handel",
+        "sk": "Obchod",
+        "bg": "Търговия",
+        "uk": "Роздрібна торгівля",
+        "pl": "Handel",
+        "sq": "Shitje dhe tregti"
       },
       "terms": {
         "de": [
@@ -4979,6 +8216,62 @@
           "supermarket",
           "wholesale",
           "shop assistant"
+        ],
+        "sk": [
+          "obchod",
+          "predavačka",
+          "predavač",
+          "pokladníčka",
+          "supermarket",
+          "maloobchod",
+          "veľkoobchod",
+          "predajňa",
+          "predavacka",
+          "predavac",
+          "pokladnicka",
+          "velkoobchod"
+        ],
+        "bg": [
+          "търговия",
+          "магазин",
+          "продажби",
+          "продавач",
+          "супермаркет",
+          "търговия на едро",
+          "търговия на дребно"
+        ],
+        "uk": [
+          "торгівля",
+          "магазин",
+          "продавець",
+          "продавчиня",
+          "касир",
+          "касирка",
+          "супермаркет"
+        ],
+        "pl": [
+          "handel",
+          "sklep",
+          "sprzedawca",
+          "sprzedawczyni",
+          "kasjer",
+          "kasjerka",
+          "praca w sklepie",
+          "supermarket",
+          "hurtownia",
+          "handel detaliczny"
+        ],
+        "sq": [
+          "dyqan",
+          "shitëse",
+          "shitese",
+          "shitës",
+          "shites",
+          "arkëtar",
+          "arketar",
+          "arkëtare",
+          "supermarket",
+          "tregti"
         ]
       }
     },
@@ -4999,7 +8292,13 @@
         "hu": "Építőipar",
         "sl": "Gradbeništvo",
         "de": "Bau",
-        "en": "Construction"
+        "en": "Construction",
+        "de-simple": "Bau",
+        "sk": "Stavebníctvo",
+        "bg": "Строителство",
+        "uk": "Будівництво",
+        "pl": "Budownictwo",
+        "sq": "Ndërtim"
       },
       "terms": {
         "de": [
@@ -5084,6 +8383,63 @@
           "plumber",
           "painter",
           "carpenter"
+        ],
+        "sk": [
+          "stavba",
+          "stavebníctvo",
+          "stavbár",
+          "na stavbe",
+          "murár",
+          "elektrikár",
+          "inštalatér",
+          "maliar",
+          "stavebnictvo",
+          "stavbar",
+          "murar",
+          "elektrikar"
+        ],
+        "bg": [
+          "строителство",
+          "строеж",
+          "строител",
+          "зидар",
+          "електротехник",
+          "водопроводчик",
+          "кофражист",
+          "арматурист",
+          "бояджия"
+        ],
+        "uk": [
+          "будівництво",
+          "будова",
+          "будівельник",
+          "будівельний майданчик",
+          "муляр",
+          "на будові"
+        ],
+        "pl": [
+          "budowa",
+          "budowlanka",
+          "na budowie",
+          "budownictwo",
+          "budowlaniec",
+          "murarz",
+          "elektryk",
+          "hydraulik",
+          "praca na budowie",
+          "cieśla"
+        ],
+        "sq": [
+          "ndërtim",
+          "ndertim",
+          "ndërtimtari",
+          "ndertimtari",
+          "kantier",
+          "punëtor ndërtimi",
+          "murator",
+          "elektricist",
+          "hidraulik",
+          "bojaxhi"
         ]
       }
     },
@@ -5104,7 +8460,13 @@
         "hu": "Ipar és fémipar",
         "sl": "Industrija in kovinska industrija",
         "de": "Industrie und Metall",
-        "en": "Industry and metal"
+        "en": "Industry and metal",
+        "de-simple": "Industrie und Metall",
+        "sk": "Priemysel a kovy",
+        "bg": "Промишленост и металообработване",
+        "uk": "Промисловість і метал",
+        "pl": "Przemysł i metal",
+        "sq": "Industri dhe metal"
       },
       "terms": {
         "de": [
@@ -5194,6 +8556,61 @@
           "software",
           "electronics",
           "production"
+        ],
+        "sk": [
+          "kovopriemysel",
+          "priemysel",
+          "fabrika",
+          "továreň",
+          "výroba",
+          "automobilový priemysel",
+          "informačné technológie",
+          "softvér",
+          "tovaren",
+          "vyroba",
+          "automobilovy priemysel",
+          "informacne technologie"
+        ],
+        "bg": [
+          "метал",
+          "металообработване",
+          "промишленост",
+          "фабрика",
+          "завод",
+          "производство",
+          "автомобилна промишленост",
+          "информационни технологии"
+        ],
+        "uk": [
+          "метал",
+          "металургія",
+          "промисловість",
+          "завод",
+          "фабрика",
+          "виробництво",
+          "автомобільна промисловість"
+        ],
+        "pl": [
+          "przemysł",
+          "przemysl",
+          "przemysł metalowy",
+          "fabryka",
+          "produkcja",
+          "praca w fabryce",
+          "branża motoryzacyjna",
+          "informatyka",
+          "elektronika",
+          "metal"
+        ],
+        "sq": [
+          "industri",
+          "industria metalike",
+          "fabrikë",
+          "fabrike",
+          "prodhim",
+          "industria e makinave",
+          "teknologji informacioni",
+          "programues"
         ]
       }
     },
@@ -5213,7 +8630,13 @@
         "hu": "Szállítás és futárszolgálat",
         "sl": "Prevoz in dostava",
         "de": "Transport und Zustellung",
-        "en": "Transport and delivery"
+        "en": "Transport and delivery",
+        "de-simple": "Transport und Zustellung",
+        "sk": "Doprava a doručovanie",
+        "bg": "Транспорт и доставки",
+        "uk": "Транспорт і доставка",
+        "pl": "Transport i dostawy",
+        "sq": "Transport dhe shpërndarje"
       },
       "terms": {
         "de": [
@@ -5349,6 +8772,61 @@
           "delivery rider",
           "bike courier",
           "parcel delivery"
+        ],
+        "sk": [
+          "doprava",
+          "vodič",
+          "kamión",
+          "nákladné auto",
+          "logistika",
+          "čas jazdy",
+          "taxík",
+          "šofér",
+          "vodic",
+          "kamion",
+          "nakladne auto",
+          "cas jazdy"
+        ],
+        "bg": [
+          "транспорт",
+          "шофьор",
+          "логистика",
+          "камион",
+          "шофиране",
+          "време за шофиране",
+          "превоз",
+          "доставки"
+        ],
+        "uk": [
+          "транспорт",
+          "водій",
+          "вантажівка",
+          "логістика",
+          "доставка",
+          "час водіння",
+          "перевезення"
+        ],
+        "pl": [
+          "transport",
+          "kierowca",
+          "ciężarówka",
+          "ciezarowka",
+          "logistyka",
+          "czas jazdy",
+          "taksówka",
+          "kierowca autobusu",
+          "przewozy",
+          "tir"
+        ],
+        "sq": [
+          "shofer",
+          "shoferi",
+          "kamion",
+          "logjistikë",
+          "logjistike",
+          "koha e drejtimit",
+          "shofer autobusi",
+          "transporti"
         ]
       }
     },
@@ -5368,7 +8846,13 @@
         "hu": "Ápolás és szociális szolgáltatások",
         "sl": "Nega in socialne storitve",
         "de": "Pflege und Sozialwirtschaft",
-        "en": "Care and social services"
+        "en": "Care and social services",
+        "de-simple": "Pflege und Sozialbereich",
+        "sk": "Opatrovanie a sociálne služby",
+        "bg": "Грижи и социални услуги",
+        "uk": "Догляд і соціальні послуги",
+        "pl": "Opieka i usługi społeczne",
+        "sq": "Kujdes dhe shërbime sociale"
       },
       "terms": {
         "de": [
@@ -5463,6 +8947,64 @@
           "hospital",
           "elderly care",
           "kindergarten"
+        ],
+        "sk": [
+          "opatrovateľka",
+          "24-hodinová starostlivosť",
+          "opatrovanie",
+          "ošetrovateľka",
+          "zdravotná sestra",
+          "sociálna práca",
+          "nemocnica",
+          "starostlivosť o seniorov",
+          "opatrovatelka",
+          "24-hodinova starostlivost",
+          "osetrovatelka",
+          "zdravotna sestra"
+        ],
+        "bg": [
+          "грижи",
+          "медицинска сестра",
+          "болногледач",
+          "болногледачка",
+          "социални услуги",
+          "болница",
+          "старчески дом",
+          "гледачка",
+          "гледане на възрастни"
+        ],
+        "uk": [
+          "догляд",
+          "медсестра",
+          "доглядальниця",
+          "соціальна робота",
+          "соціальні послуги",
+          "догляд за літніми",
+          "опікунка"
+        ],
+        "pl": [
+          "opieka",
+          "pielęgniarka",
+          "pielegniarka",
+          "opiekunka",
+          "opiekun",
+          "praca socjalna",
+          "szpital",
+          "opieka nad osobami starszymi",
+          "pomoc społeczna",
+          "pielęgnacja"
+        ],
+        "sq": [
+          "kujdes",
+          "infermiere",
+          "infermier",
+          "infermieri",
+          "kujdestar",
+          "punë sociale",
+          "pune sociale",
+          "spital",
+          "kujdes për të moshuarit",
+          "kujdesi për të moshuar"
         ]
       }
     },
@@ -5482,7 +9024,13 @@
         "hu": "Takarítás",
         "sl": "Čiščenje",
         "de": "Reinigung",
-        "en": "Cleaning"
+        "en": "Cleaning",
+        "de-simple": "Reinigung",
+        "sk": "Upratovanie",
+        "bg": "Почистване",
+        "uk": "Прибирання",
+        "pl": "Sprzątanie",
+        "sq": "Pastrim"
       },
       "terms": {
         "de": [
@@ -5548,6 +9096,55 @@
           "building cleaning",
           "housekeeping",
           "cleaning services"
+        ],
+        "sk": [
+          "upratovanie",
+          "upratovačka",
+          "upratovanie budov",
+          "čistenie",
+          "upratovacia firma",
+          "domovník",
+          "upratovacka",
+          "cistenie",
+          "domovnik"
+        ],
+        "bg": [
+          "почистване",
+          "чистене",
+          "чистачка",
+          "хигиенист",
+          "хигиенистка",
+          "почистваща фирма",
+          "почистване на сгради"
+        ],
+        "uk": [
+          "прибирання",
+          "прибиральниця",
+          "прибиральник",
+          "клінінг",
+          "прибирання будівель",
+          "двірник",
+          "покоївка"
+        ],
+        "pl": [
+          "sprzątanie",
+          "sprzatanie",
+          "sprzątaczka",
+          "sprzataczka",
+          "firma sprzątająca",
+          "sprzątanie biur",
+          "usługi sprzątające",
+          "sprzątanie budynków"
+        ],
+        "sq": [
+          "pastrim",
+          "pastrues",
+          "pastruese",
+          "pastrim ndërtesash",
+          "pastrimi",
+          "shërbime pastrimi",
+          "sherbime pastrimi",
+          "pastruese shtëpie"
         ]
       }
     },
@@ -5569,7 +9166,13 @@
         "hu": "Kézműipar",
         "sl": "Obrt",
         "de": "Gewerbe und Handwerk",
-        "en": "Crafts and trades"
+        "en": "Crafts and trades",
+        "de-simple": "Gewerbe und Handwerk",
+        "sk": "Remeslá a živnosti",
+        "bg": "Занаяти",
+        "uk": "Ремесла",
+        "pl": "Rzemiosło",
+        "sq": "Zanate"
       },
       "terms": {
         "de": [
@@ -5660,6 +9263,61 @@
           "trades",
           "crafts",
           "beautician"
+        ],
+        "sk": [
+          "kaderníčka",
+          "pekár",
+          "mäsiar",
+          "drevo",
+          "stolár",
+          "záhradník",
+          "automechanik",
+          "remeslo",
+          "kadernicka",
+          "pekar",
+          "masiar",
+          "stolar"
+        ],
+        "bg": [
+          "занаят",
+          "занаяти",
+          "месар",
+          "дърводелец",
+          "занаятчия",
+          "дърво",
+          "автомеханик"
+        ],
+        "uk": [
+          "ремесло",
+          "ремісник",
+          "столяр",
+          "пекар",
+          "м’ясник",
+          "садівник"
+        ],
+        "pl": [
+          "fryzjer",
+          "piekarz",
+          "rzeźnik",
+          "rzeznik",
+          "stolarz",
+          "ogrodnik",
+          "mechanik samochodowy",
+          "rzemiosło",
+          "rzemioslo",
+          "rzemieślnik"
+        ],
+        "sq": [
+          "berber",
+          "furrtar",
+          "kasap",
+          "marangoz",
+          "kopshtar",
+          "mekanik",
+          "zanatçi",
+          "zanatci",
+          "zejtar",
+          "punë dore"
         ]
       }
     },
@@ -5680,7 +9338,13 @@
         "hu": "Mezőgazdaság és erdészet",
         "sl": "Kmetijstvo in gozdarstvo",
         "de": "Land- und Forstwirtschaft",
-        "en": "Agriculture and forestry"
+        "en": "Agriculture and forestry",
+        "de-simple": "Landwirtschaft und Forstwirtschaft",
+        "sk": "Poľnohospodárstvo a lesníctvo",
+        "bg": "Селско и горско стопанство",
+        "uk": "Сільське і лісове господарство",
+        "pl": "Rolnictwo i leśnictwo",
+        "sq": "Bujqësi dhe pylltari"
       },
       "terms": {
         "de": [
@@ -5752,6 +9416,62 @@
           "harvest worker",
           "seasonal farm work",
           "forestry"
+        ],
+        "sk": [
+          "poľnohospodárstvo",
+          "práca na farme",
+          "farma",
+          "žatva",
+          "zber úrody",
+          "sezónna práca v poľnohospodárstve",
+          "lesníctvo",
+          "zber ovocia",
+          "polnohospodarstvo",
+          "praca na farme",
+          "zatva",
+          "zber urody"
+        ],
+        "bg": [
+          "селско стопанство",
+          "земеделие",
+          "ферма",
+          "реколта",
+          "бране",
+          "горско стопанство",
+          "работа на поле",
+          "сезонна работа в земеделието"
+        ],
+        "uk": [
+          "сільське господарство",
+          "ферма",
+          "робота на фермі",
+          "збір урожаю",
+          "сезонна робота",
+          "лісове господарство"
+        ],
+        "pl": [
+          "rolnictwo",
+          "praca w rolnictwie",
+          "praca na farmie",
+          "zbiory",
+          "praca przy zbiorach",
+          "praca sezonowa",
+          "leśnictwo",
+          "lesnictwo",
+          "gospodarstwo rolne",
+          "praca w polu"
+        ],
+        "sq": [
+          "bujqësi",
+          "bujqesi",
+          "punë në fermë",
+          "pune ne ferme",
+          "fermë",
+          "ferme",
+          "korrje",
+          "vjelje",
+          "pylltari",
+          "punë sezonale në bujqësi"
         ]
       }
     },
@@ -5771,7 +9491,13 @@
         "hu": "Vagyonvédelem",
         "sl": "Varovanje",
         "de": "Bewachung",
-        "en": "Security services"
+        "en": "Security services",
+        "de-simple": "Bewachung",
+        "sk": "Strážna služba",
+        "bg": "Охрана",
+        "uk": "Охоронні послуги",
+        "pl": "Ochrona",
+        "sq": "Shërbime sigurie"
       },
       "terms": {
         "de": [
@@ -5823,6 +9549,54 @@
           "guarding",
           "watchman",
           "bouncer"
+        ],
+        "sk": [
+          "strážnik",
+          "ochranka",
+          "strážna služba",
+          "sbs",
+          "vyhadzovač",
+          "bezpečnostná služba",
+          "straznik",
+          "strazna sluzba",
+          "vyhadzovac",
+          "bezpecnostna sluzba"
+        ],
+        "bg": [
+          "охрана",
+          "охранител",
+          "пазач",
+          "охранителна фирма",
+          "бодигард",
+          "портиер"
+        ],
+        "uk": [
+          "охоронець",
+          "охорона",
+          "охоронна служба",
+          "вахтер",
+          "сторож",
+          "вишибала"
+        ],
+        "pl": [
+          "ochroniarz",
+          "ochrona",
+          "agencja ochrony",
+          "praca w ochronie",
+          "firma ochroniarska",
+          "dozorca",
+          "bramkarz",
+          "stróż"
+        ],
+        "sq": [
+          "roje sigurie",
+          "roje",
+          "sigurim fizik",
+          "rojtar",
+          "rojë",
+          "sigurimi fizik",
+          "roje nate",
+          "roje në diskotekë"
         ]
       }
     }

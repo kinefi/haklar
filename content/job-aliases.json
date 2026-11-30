@@ -53,6 +53,49 @@
         "HGV driver",
         "truck",
         "lorry"
+      ],
+      "sk": [
+        "vodič kamiónu",
+        "kamionista",
+        "šofér kamiónu",
+        "vodič nákladného auta",
+        "kamióny",
+        "vodic kamionu",
+        "sofer kamionu",
+        "vodic nakladneho auta",
+        "kamiony"
+      ],
+      "bg": [
+        "шофьор на камион",
+        "тираджия",
+        "шофьор на тир",
+        "тир",
+        "товарен транспорт",
+        "международен превоз"
+      ],
+      "uk": [
+        "водій вантажівки",
+        "далекобійник",
+        "водій фури",
+        "фура",
+        "дальнобойщик"
+      ],
+      "pl": [
+        "kierowca ciężarówki",
+        "kierowca ciezarowki",
+        "kierowca tira",
+        "tirowiec",
+        "kierowca zawodowy",
+        "kierowca c+e",
+        "kierowca ciężarówek"
+      ],
+      "sq": [
+        "shofer kamioni",
+        "shoferi i kamionit",
+        "shofer kamioni ndërkombëtar",
+        "kamionist",
+        "shofer tir",
+        "tirxhi"
       ]
     },
     "kleintransportgewerbe": {
@@ -89,6 +132,49 @@
         "delivery driver",
         "parcel driver",
         "van driver"
+      ],
+      "sk": [
+        "kuriér",
+        "rozvoz balíkov",
+        "vodič dodávky",
+        "rozvážač",
+        "balíková služba",
+        "kurier",
+        "rozvoz balikov",
+        "vodic dodavky",
+        "rozvazac",
+        "balikova sluzba"
+      ],
+      "bg": [
+        "куриер",
+        "шофьор на бус",
+        "доставчик на колети",
+        "колети",
+        "бусаджия"
+      ],
+      "uk": [
+        "кур’єр",
+        "водій доставки",
+        "доставка посилок",
+        "водій бусика",
+        "водій мікроавтобуса"
+      ],
+      "pl": [
+        "kierowca dostawczaka",
+        "kurier",
+        "kierowca kurier",
+        "dostawca paczek",
+        "doręczyciel paczek",
+        "bus dostawczy",
+        "kurierka"
+      ],
+      "sq": [
+        "shofer dërgesash",
+        "shofer dergesash",
+        "shpërndarës pakosh",
+        "shperndares pakosh",
+        "shofer furgoni",
+        "postier pakosh"
       ]
     },
     "fahrradboten": {
@@ -123,6 +209,47 @@
         "bike courier",
         "food delivery rider",
         "rider"
+      ],
+      "sk": [
+        "cyklokuriér",
+        "rozvoz jedla",
+        "kuriér na bicykli",
+        "rozvážač jedla",
+        "wolt",
+        "foodora",
+        "cyklokurier",
+        "kurier na bicykli",
+        "rozvazac jedla"
+      ],
+      "bg": [
+        "велокуриер",
+        "доставка на храна",
+        "доставчик на храна",
+        "колоездач куриер",
+        "разносвач"
+      ],
+      "uk": [
+        "велокур’єр",
+        "доставка їжі",
+        "кур’єр на велосипеді",
+        "курєр",
+        "райдер"
+      ],
+      "pl": [
+        "kurier rowerowy",
+        "dostawca jedzenia",
+        "rowerzysta kurier",
+        "dowóz jedzenia",
+        "dowoz jedzenia",
+        "kurier jedzenia"
+      ],
+      "sq": [
+        "korrier me biçikletë",
+        "korrier me bicikl",
+        "shpërndarës ushqimi",
+        "shperndares ushqimi",
+        "korrier ushqimi",
+        "korrier"
       ]
     },
     "personenbefoerderungsgewerbe-pkw-taxi": {
@@ -159,6 +286,41 @@
         "taxi driver",
         "cab driver",
         "taxi"
+      ],
+      "sk": [
+        "taxikár",
+        "vodič taxi",
+        "taxi",
+        "uber",
+        "taxikar",
+        "vodic taxi"
+      ],
+      "bg": [
+        "такси",
+        "таксиметров шофьор",
+        "таксиджия",
+        "шофьор на такси"
+      ],
+      "uk": [
+        "таксист",
+        "водій таксі",
+        "таксі",
+        "убер"
+      ],
+      "pl": [
+        "taksówkarz",
+        "taksowkarz",
+        "kierowca taksówki",
+        "kierowca taxi",
+        "kierowca ubera",
+        "kierowca bolta"
+      ],
+      "sq": [
+        "shofer taksie",
+        "shofer taksi",
+        "taksist",
+        "taksi",
+        "taksia"
       ]
     },
     "private-autobusbetriebe": {
@@ -190,6 +352,42 @@
       "en": [
         "bus driver",
         "coach driver"
+      ],
+      "sk": [
+        "vodič autobusu",
+        "šofér autobusu",
+        "autobusár",
+        "autobus",
+        "vodic autobusu",
+        "sofer autobusu",
+        "autobusar"
+      ],
+      "bg": [
+        "шофьор на автобус",
+        "автобус",
+        "рейс",
+        "шофьор на рейс"
+      ],
+      "uk": [
+        "водій автобуса",
+        "автобус",
+        "водій автобусу",
+        "водій рейсового автобуса",
+        "водій туристичного автобуса"
+      ],
+      "pl": [
+        "kierowca autobusowy",
+        "kierowca busa",
+        "kierowca autokaru",
+        "autobus",
+        "autokar"
+      ],
+      "sq": [
+        "shofer autobusi privat",
+        "autobusist",
+        "shofer i autobusit",
+        "shofer furgoni pasagjerësh",
+        "shofer linje"
       ]
     },
     "denkmal-fassaden-gebaeudereiniger": {
@@ -243,6 +441,53 @@
         "janitor",
         "cleaning company",
         "window cleaner"
+      ],
+      "sk": [
+        "upratovač",
+        "upratovačka v firme",
+        "čistiaca firma",
+        "umývanie okien",
+        "umývač okien",
+        "čistenie fasád",
+        "upratovac",
+        "upratovacka v firme",
+        "cistiaca firma",
+        "umyvanie okien",
+        "umyvac okien",
+        "cistenie fasad"
+      ],
+      "bg": [
+        "чистачки",
+        "чистач",
+        "чистене на прозорци",
+        "миене на прозорци",
+        "фирма за почистване",
+        "чистя офиси"
+      ],
+      "uk": [
+        "клінінгова компанія",
+        "прибиральниця офісів",
+        "миття вікон",
+        "мийник вікон",
+        "прибирання офісів"
+      ],
+      "pl": [
+        "sprzątaczka biurowa",
+        "pani sprzątająca",
+        "osoba sprzątająca",
+        "myjący okna",
+        "mycie okien",
+        "sprzątacz",
+        "firma sprzątająca budynki"
+      ],
+      "sq": [
+        "pastruese zyrash",
+        "pastrues dritaresh",
+        "pastrues xhamash",
+        "firmë pastrimi",
+        "firme pastrimi",
+        "pastrues objektesh",
+        "kompani pastrimi"
       ]
     },
     "sozialwirtschaft-oesterreich-swoe": {
@@ -296,6 +541,52 @@
         "care assistant",
         "home care",
         "nursing assistant"
+      ],
+      "sk": [
+        "opatrovateľ",
+        "sociálny pracovník",
+        "domáca opatera",
+        "pomocná ošetrovateľka",
+        "opatrovateľská služba",
+        "opatrovatel",
+        "socialny pracovnik",
+        "domaca opatera",
+        "pomocna osetrovatelka",
+        "opatrovatelska sluzba"
+      ],
+      "bg": [
+        "социален работник",
+        "гледач",
+        "домашни грижи",
+        "санитар",
+        "помощник медицинска сестра",
+        "асистент грижи"
+      ],
+      "uk": [
+        "доглядальник",
+        "помічник медсестри",
+        "догляд вдома",
+        "соціальний працівник",
+        "санітарка",
+        "сиделка"
+      ],
+      "pl": [
+        "opiekunka osób starszych",
+        "opiekun osób niepełnosprawnych",
+        "asystent opieki",
+        "opieka domowa",
+        "pomoc domowa",
+        "opiekunka domowa",
+        "asystentka pielęgniarki"
+      ],
+      "sq": [
+        "kujdestare",
+        "kujdestar i të moshuarve",
+        "ndihmës infermier",
+        "ndihmes infermier",
+        "kujdes në shtëpi",
+        "kujdes ne shtepi",
+        "përkujdesëse"
       ]
     },
     "hotel-gastgewerbe": {
@@ -359,6 +650,61 @@
         "dishwasher",
         "bartender",
         "receptionist"
+      ],
+      "sk": [
+        "čašník v hoteli",
+        "pomocný kuchár",
+        "chyžná",
+        "umývač riadu",
+        "barman",
+        "recepčná",
+        "práca v hoteli",
+        "izbárka",
+        "casnik v hoteli",
+        "pomocny kuchar",
+        "chyzna",
+        "umyvac riadu"
+      ],
+      "bg": [
+        "сервитьор",
+        "сервитьорка",
+        "готвач",
+        "камериерка",
+        "миячка",
+        "мияч на чинии",
+        "барман",
+        "рецепционист",
+        "пикольо"
+      ],
+      "uk": [
+        "посудомийка",
+        "покоївка в готелі",
+        "робота в готелі",
+        "робота в ресторані",
+        "помічник кухаря",
+        "кельнер"
+      ],
+      "pl": [
+        "kucharka",
+        "pokojówka",
+        "pokojowka",
+        "zmywak",
+        "na zmywaku",
+        "barman",
+        "barmanka",
+        "recepcjonistka",
+        "pomoc kuchenna"
+      ],
+      "sq": [
+        "kamerier",
+        "kamarierja",
+        "ndihmës kuzhinier",
+        "pjatalarës",
+        "pjatalares",
+        "banakier",
+        "recepsionist",
+        "recepsioniste",
+        "pastruese dhomash"
       ]
     },
     "handelsangestellte": {
@@ -415,6 +761,48 @@
         "cashier",
         "retail worker",
         "supermarket"
+      ],
+      "sk": [
+        "predavačka v obchode",
+        "pokladník",
+        "predavač v obchode",
+        "práca v supermarkete",
+        "obchodná zamestnankyňa",
+        "predavacka v obchode",
+        "pokladnik",
+        "predavac v obchode",
+        "praca v supermarkete",
+        "obchodna zamestnankyna"
+      ],
+      "bg": [
+        "продавачка",
+        "касиер",
+        "касиерка",
+        "продавач-консултант",
+        "работа в супермаркет"
+      ],
+      "uk": [
+        "продавець-консультант",
+        "касир у супермаркеті",
+        "робота в магазині",
+        "працівник магазину",
+        "викладка товару"
+      ],
+      "pl": [
+        "sprzedawczyni w sklepie",
+        "ekspedientka",
+        "ekspedient",
+        "kasjerka w markecie",
+        "pracownik sklepu",
+        "doradca klienta"
+      ],
+      "sq": [
+        "shitëse në dyqan",
+        "shites ne dyqan",
+        "arkëtare në supermarket",
+        "arketare",
+        "punëtor në shitje",
+        "punonjës dyqani"
       ]
     },
     "bauindustrie-baugewerbe": {
@@ -468,6 +856,47 @@
         "builder",
         "building site",
         "construction site"
+      ],
+      "sk": [
+        "stavebný robotník",
+        "pomocník na stavbe",
+        "murár na stavbe",
+        "stavenisko",
+        "robota na stavbe",
+        "stavebny robotnik",
+        "pomocnik na stavbe",
+        "murar na stavbe"
+      ],
+      "bg": [
+        "строителен работник",
+        "работник на строеж",
+        "строителна площадка",
+        "общ работник",
+        "строители"
+      ],
+      "uk": [
+        "робітник на будові",
+        "будівельний робітник",
+        "різноробочий",
+        "будівельна компанія",
+        "бетонник"
+      ],
+      "pl": [
+        "robotnik budowlany",
+        "pracownik budowlany",
+        "zbrojarz",
+        "cieśla szalunkowy",
+        "brygadzista",
+        "pomocnik na budowie"
+      ],
+      "sq": [
+        "punëtor ndërtimi në kantier",
+        "punetor ndertimi",
+        "muratore",
+        "punë në kantier",
+        "pune ne kantier",
+        "punëtor kantieri",
+        "ndërtues"
       ]
     },
     "arbeitskraefteueberlasser": {
@@ -514,6 +943,44 @@
         "agency worker",
         "temporary agency work",
         "staffing agency"
+      ],
+      "sk": [
+        "agentúrny pracovník",
+        "pracujem cez agentúru",
+        "personálka",
+        "leasingová firma",
+        "dočasný pracovník",
+        "agenturny pracovnik",
+        "pracujem cez agenturu",
+        "personalka",
+        "leasingova firma",
+        "docasny pracovnik"
+      ],
+      "bg": [
+        "временен работник",
+        "работник от агенция",
+        "кадрова агенция",
+        "агенция за персонал"
+      ],
+      "uk": [
+        "працівник через агенцію",
+        "тимчасовий працівник",
+        "агенція персоналу",
+        "лізингова фірма"
+      ],
+      "pl": [
+        "pracownik z agencji",
+        "agencja zatrudnienia",
+        "pracownik tymczasowy z agencji",
+        "zatrudnienie przez agencję",
+        "agencja pośrednictwa pracy"
+      ],
+      "sq": [
+        "punëtor i përkohshëm",
+        "punetor i perkohshem",
+        "punëtor përmes agjencisë",
+        "agjenci personeli",
+        "agjenci për punëtorë"
       ]
     },
     "wachorgane-bewachungsgewerbe": {
@@ -558,6 +1025,45 @@
         "security officer",
         "security staff",
         "watchman"
+      ],
+      "sk": [
+        "strážnik objektu",
+        "bezpečnostný pracovník",
+        "sekuriťák",
+        "vrátnik",
+        "strážca",
+        "straznik objektu",
+        "bezpecnostny pracovnik",
+        "sekuritak",
+        "vratnik",
+        "strazca"
+      ],
+      "bg": [
+        "служител охрана",
+        "охранители",
+        "нощен пазач",
+        "охрана на обект"
+      ],
+      "uk": [
+        "співробітник охорони",
+        "робота охоронцем",
+        "охоронник",
+        "секьюріті"
+      ],
+      "pl": [
+        "pracownik ochrony",
+        "strażnik",
+        "straznik",
+        "wartownik",
+        "ochrona obiektu",
+        "security"
+      ],
+      "sq": [
+        "roje objekti",
+        "oficer sigurie",
+        "personel sigurie",
+        "agjent sigurie",
+        "punonjës sigurimi"
       ]
     },
     "eisen-metallverarbeitendes-gewerbe": {
@@ -634,6 +1140,61 @@
         "car mechanic",
         "auto mechanic",
         "mechanic"
+      ],
+      "sk": [
+        "zvárač",
+        "kovorobotník",
+        "zámočník",
+        "kúrenár",
+        "mechanik",
+        "autoopravár",
+        "elektrikár v dielni",
+        "inštalatér kúrenia",
+        "zvarac",
+        "kovorobotnik",
+        "zamocnik",
+        "kurenar"
+      ],
+      "bg": [
+        "заварчик",
+        "металоработник",
+        "електричар",
+        "ВиК",
+        "монтажник отопление",
+        "механик",
+        "автотенекеджия",
+        "шлосер"
+      ],
+      "uk": [
+        "зварювальник",
+        "зварник",
+        "слюсар",
+        "електрик",
+        "сантехнік",
+        "автомеханік",
+        "металіст"
+      ],
+      "pl": [
+        "spawacz",
+        "ślusarz",
+        "slusarz",
+        "monter",
+        "elektromonter",
+        "instalator",
+        "mechanik",
+        "ślusarz mechanik",
+        "hydraulik instalator"
+      ],
+      "sq": [
+        "saldator",
+        "salldator",
+        "punëtor metali",
+        "punetor metali",
+        "elektricist i makinave",
+        "instalues ngrohjeje",
+        "mekanik makinash",
+        "automekanik",
+        "teknik ngrohjeje"
       ]
     },
     "friseure": {
@@ -677,6 +1238,43 @@
         "hairdresser",
         "barber",
         "hair salon"
+      ],
+      "sk": [
+        "kaderník",
+        "kadernícky salón",
+        "holič",
+        "barbershop",
+        "kadernik",
+        "kadernicky salon",
+        "holic"
+      ],
+      "bg": [
+        "фризьор",
+        "фризьорка",
+        "бръснар",
+        "фризьорски салон"
+      ],
+      "uk": [
+        "перукар",
+        "перукарня",
+        "барбер",
+        "перукарка",
+        "парикмахер"
+      ],
+      "pl": [
+        "fryzjerka",
+        "salon fryzjerski",
+        "barber",
+        "fryzjer męski",
+        "fryzjerstwo"
+      ],
+      "sq": [
+        "frizer",
+        "frizere",
+        "frizerja",
+        "sallon flokësh",
+        "sallon flokesh",
+        "berberi"
       ]
     },
     "fusspfleger-kosmetiker-masseure": {
@@ -735,6 +1333,54 @@
         "masseuse",
         "nail technician",
         "pedicurist"
+      ],
+      "sk": [
+        "kozmetička",
+        "masér",
+        "masérka",
+        "manikúra",
+        "pedikúra",
+        "nechtový dizajn",
+        "kozmeticka",
+        "maser",
+        "maserka",
+        "manikura",
+        "pedikura",
+        "nechtovy dizajn"
+      ],
+      "bg": [
+        "козметичка",
+        "масажист",
+        "масажистка",
+        "маникюристка",
+        "педикюр",
+        "маникюр"
+      ],
+      "uk": [
+        "косметолог",
+        "масажист",
+        "масажистка",
+        "майстер манікюру",
+        "манікюр",
+        "педикюр"
+      ],
+      "pl": [
+        "kosmetyczka",
+        "masażysta",
+        "masażystka",
+        "masazystka",
+        "manicurzystka",
+        "pedicurzystka",
+        "stylistka paznokci"
+      ],
+      "sq": [
+        "kozmetiste",
+        "kozmetike",
+        "masazhist",
+        "masazhiste",
+        "manikyriste",
+        "pedikyr",
+        "thonjtë"
       ]
     },
     "baecker": {
@@ -773,6 +1419,41 @@
       "en": [
         "baker",
         "bakery"
+      ],
+      "sk": [
+        "pekáreň",
+        "pekárka",
+        "pečivo",
+        "pekaren",
+        "pekarka",
+        "pecivo"
+      ],
+      "bg": [
+        "пекар",
+        "пекарна",
+        "хлебар",
+        "фурна"
+      ],
+      "uk": [
+        "пекарка",
+        "пекарня",
+        "робота в пекарні",
+        "пекар-кондитер",
+        "випічка хліба"
+      ],
+      "pl": [
+        "piekarnia",
+        "piekarka",
+        "sprzedawczyni w piekarni",
+        "praca w piekarni"
+      ],
+      "sq": [
+        "furra e bukës",
+        "furra e bukes",
+        "bukëpjekës",
+        "bukepjekes",
+        "furrtare",
+        "furrë buke"
       ]
     },
     "konditoren": {
@@ -809,6 +1490,43 @@
         "pastry chef",
         "confectioner",
         "patisserie"
+      ],
+      "sk": [
+        "cukrár",
+        "cukrárka",
+        "cukráreň",
+        "cukrárstvo",
+        "cukrar",
+        "cukrarka",
+        "cukraren",
+        "cukrarstvo"
+      ],
+      "bg": [
+        "сладкар",
+        "сладкарница",
+        "торти",
+        "сладкарка"
+      ],
+      "uk": [
+        "кондитер",
+        "кондитерська",
+        "кондитерка",
+        "торти",
+        "робота в кондитерській"
+      ],
+      "pl": [
+        "cukiernik",
+        "cukierniczka",
+        "cukiernia",
+        "praca w cukierni"
+      ],
+      "sq": [
+        "ëmbëlsirëtar",
+        "embelsirtar",
+        "pastiçeri",
+        "pasticeri",
+        "pastiçier",
+        "embelsira"
       ]
     },
     "speditions-lagereibetriebe": {
@@ -857,6 +1575,54 @@
         "forklift driver",
         "order picker",
         "warehouse operative"
+      ],
+      "sk": [
+        "skladník",
+        "vodič vysokozdvižného vozíka",
+        "vysokozdvižný vozík",
+        "vychystávač",
+        "práca v sklade",
+        "sklad",
+        "skladnik",
+        "vodic vysokozdvizneho vozika",
+        "vysokozdvizny vozik",
+        "vychystavac",
+        "praca v sklade"
+      ],
+      "bg": [
+        "склад",
+        "складов работник",
+        "мотокарист",
+        "кари",
+        "комисионер",
+        "работа в склад"
+      ],
+      "uk": [
+        "склад",
+        "працівник складу",
+        "комплектувальник",
+        "водій навантажувача",
+        "кладовщик",
+        "робота на складі"
+      ],
+      "pl": [
+        "magazynier",
+        "pracownik magazynu",
+        "praca na magazynie",
+        "operator wózka widłowego",
+        "wózek widłowy",
+        "kompletowanie zamówień",
+        "magazyn"
+      ],
+      "sq": [
+        "punëtor magazine",
+        "punetor magazine",
+        "magazinier",
+        "shofer pirun",
+        "shofer viliçari",
+        "vilicar",
+        "punë në magazinë",
+        "komisionues"
       ]
     },
     "oesterreichische-post-ag-oepag-tochterunternehmen": {
@@ -891,6 +1657,45 @@
         "postwoman",
         "mail carrier",
         "postal worker"
+      ],
+      "sk": [
+        "poštár",
+        "poštárka",
+        "pošta",
+        "doručovateľ pošty",
+        "poštový zamestnanec",
+        "postar",
+        "postarka",
+        "posta",
+        "dorucovatel posty",
+        "postovy zamestnanec"
+      ],
+      "bg": [
+        "пощальон",
+        "пощаджия",
+        "поща",
+        "пощенски служител"
+      ],
+      "uk": [
+        "листоноша",
+        "пошта",
+        "поштар",
+        "працівник пошти"
+      ],
+      "pl": [
+        "listonosz",
+        "listonoszka",
+        "poczta",
+        "pracownik poczty",
+        "doręczyciel listów"
+      ],
+      "sq": [
+        "postier",
+        "postiere",
+        "postieri",
+        "punonjës poste",
+        "punonjes poste",
+        "shpërndarës letrash"
       ]
     },
     "landwirtschaftsbetriebe-saisonarbeiter": {
@@ -947,6 +1752,54 @@
         "seasonal farm worker",
         "fruit picker",
         "farmhand"
+      ],
+      "sk": [
+        "pracovník na farme",
+        "sezónny pracovník",
+        "sezónna práca",
+        "zberač ovocia",
+        "zber jahôd",
+        "pomocník na farme",
+        "pracovnik na farme",
+        "sezonny pracovnik",
+        "sezonna praca",
+        "zberac ovocia",
+        "zber jahod",
+        "pomocnik na farme"
+      ],
+      "bg": [
+        "сезонен работник",
+        "берач",
+        "бране на плодове",
+        "селскостопански работник",
+        "работник във ферма",
+        "ягоди"
+      ],
+      "uk": [
+        "сезонний працівник",
+        "збирач урожаю",
+        "збір полуниці",
+        "робітник на фермі",
+        "сезонні роботи",
+        "збір фруктів"
+      ],
+      "pl": [
+        "pracownik rolny",
+        "zbieranie owoców",
+        "zbiór owoców",
+        "zbior owocow",
+        "praca przy truskawkach",
+        "robotnik sezonowy",
+        "parobek"
+      ],
+      "sq": [
+        "punëtor ferme",
+        "punetor ferme",
+        "punëtor sezonal",
+        "punetor sezonal",
+        "vjelës frutash",
+        "mbledhës frutash",
+        "punë në arë"
       ]
     },
     "forstarbeiter-privatwirtschaft": {
@@ -991,6 +1844,42 @@
         "forestry worker",
         "lumberjack",
         "logger"
+      ],
+      "sk": [
+        "lesný robotník",
+        "drevorubač",
+        "práca v lese",
+        "ťažba dreva",
+        "lesny robotnik",
+        "drevorubac",
+        "praca v lese",
+        "tazba dreva"
+      ],
+      "bg": [
+        "горски работник",
+        "дървосекач",
+        "сечене на дървета",
+        "гора"
+      ],
+      "uk": [
+        "лісоруб",
+        "робітник у лісі",
+        "лісник",
+        "вальник лісу"
+      ],
+      "pl": [
+        "pracownik leśny",
+        "pracownik lesny",
+        "drwal",
+        "robotnik leśny",
+        "praca w lesie"
+      ],
+      "sq": [
+        "punëtor pyjor",
+        "punetor pyjor",
+        "druvar",
+        "prerës drush",
+        "pylltar"
       ]
     },
     "gewerbl-gaertner-landschaftsgaertnerbetriebe": {
@@ -1027,6 +1916,43 @@
         "gardener",
         "landscaper",
         "landscape gardener"
+      ],
+      "sk": [
+        "záhradníčka",
+        "záhradná architektúra",
+        "údržba zelene",
+        "kosenie",
+        "sadovník",
+        "zahradnicka",
+        "zahradna architektura",
+        "udrzba zelene",
+        "sadovnik"
+      ],
+      "bg": [
+        "градинар",
+        "градинарка",
+        "озеленяване",
+        "озеленител"
+      ],
+      "uk": [
+        "садівниця",
+        "ландшафтний дизайнер",
+        "озеленення",
+        "робота в саду"
+      ],
+      "pl": [
+        "ogrodniczka",
+        "architekt krajobrazu",
+        "pielęgnacja ogrodów",
+        "praca w ogrodnictwie",
+        "ogrodnictwo"
+      ],
+      "sq": [
+        "kopshtare",
+        "kopshtaria",
+        "rregullues kopshtesh",
+        "mirëmbajtje kopshtesh",
+        "peizazhist"
       ]
     },
     "maler": {
@@ -1064,6 +1990,42 @@
         "painter",
         "decorator",
         "house painter"
+      ],
+      "sk": [
+        "maliar izieb",
+        "natierač",
+        "maľovanie bytov",
+        "maliarske práce",
+        "natierac",
+        "malovanie bytov",
+        "maliarske prace"
+      ],
+      "bg": [
+        "бояджия на сгради",
+        "маляр",
+        "шпакловка",
+        "боядисване"
+      ],
+      "uk": [
+        "маляр",
+        "фарбувальник",
+        "малярні роботи",
+        "маляр-штукатур"
+      ],
+      "pl": [
+        "malarz",
+        "malarz pokojowy",
+        "lakiernik",
+        "malowanie mieszkań",
+        "malowanie"
+      ],
+      "sq": [
+        "bojaxhi shtëpish",
+        "bojaxhiu",
+        "lyerës muresh",
+        "lyeres",
+        "moler",
+        "ngjyrues"
       ]
     },
     "tischler-holzgestalter-holz-u-kunststoffverarb-gew": {
@@ -1099,6 +2061,42 @@
         "carpenter",
         "joiner",
         "cabinet maker"
+      ],
+      "sk": [
+        "stolárka",
+        "tesár",
+        "výroba nábytku",
+        "stolárska dielňa",
+        "stolarka",
+        "tesar",
+        "vyroba nabytku",
+        "stolarska dielna"
+      ],
+      "bg": [
+        "мебелист",
+        "столар",
+        "дърводелски цех",
+        "мебели"
+      ],
+      "uk": [
+        "тесля",
+        "меблевик",
+        "виготовлення меблів",
+        "столярка"
+      ],
+      "pl": [
+        "stolarnia",
+        "stolarz meblowy",
+        "meblarz",
+        "praca w stolarni"
+      ],
+      "sq": [
+        "zdrukthëtar",
+        "zdrukthetar",
+        "marangozi",
+        "mobilier",
+        "punëtor druri",
+        "punetor druri"
       ]
     },
     "dachdeckergewerbe": {
@@ -1128,6 +2126,40 @@
       ],
       "en": [
         "roofer"
+      ],
+      "sk": [
+        "pokrývač",
+        "pokrývačstvo",
+        "klampiar",
+        "strechy",
+        "pokryvac",
+        "pokryvacstvo"
+      ],
+      "bg": [
+        "покривджия",
+        "покриви",
+        "керемиди",
+        "ремонт на покрив"
+      ],
+      "uk": [
+        "покрівельник",
+        "покрівля",
+        "дахи",
+        "кровельщик"
+      ],
+      "pl": [
+        "dekarz",
+        "dekarka",
+        "praca na dachach",
+        "pokrywanie dachów"
+      ],
+      "sq": [
+        "punëtor çatie",
+        "punetor catie",
+        "mjeshtër çatish",
+        "çatixhi",
+        "catixhi",
+        "riparim çatie"
       ]
     },
     "ind-waeschereien-chemischputzereien-u-faerbereien": {
@@ -1195,6 +2227,50 @@
         "ironer",
         "linen service",
         "Salesianer"
+      ],
+      "sk": [
+        "práčovňa",
+        "pracovníčka v práčovni",
+        "priemyselná práčovňa",
+        "žehliarka",
+        "bielizeň",
+        "salesianer",
+        "pracovna",
+        "pracovnicka v pracovni",
+        "priemyselna pracovna",
+        "zehliarka",
+        "bielizen"
+      ],
+      "bg": [
+        "пералня",
+        "перачка",
+        "промишлена пералня",
+        "гладачка",
+        "пране",
+        "Salesianer"
+      ],
+      "uk": [
+        "пральня",
+        "працівник пральні",
+        "промислова пральня",
+        "прасувальниця",
+        "прання білизни"
+      ],
+      "pl": [
+        "pralnia",
+        "pralnia przemysłowa",
+        "pracownik pralni",
+        "praca w pralni",
+        "prasowaczka",
+        "pralnia przemyslowa"
+      ],
+      "sq": [
+        "lavanteri",
+        "lavanderi",
+        "punëtor lavanterie",
+        "hekurosëse",
+        "hekurosese",
+        "lavanteri industriale"
       ]
     },
     "textilreiniger-waescher-faerber": {
@@ -1231,6 +2307,38 @@
       "en": [
         "dry cleaner",
         "dry cleaning"
+      ],
+      "sk": [
+        "čistiareň",
+        "chemická čistiareň",
+        "čistenie odevov",
+        "cistiaren",
+        "chemicka cistiaren",
+        "cistenie odevov"
+      ],
+      "bg": [
+        "химическо чистене",
+        "химическо",
+        "химично чистене"
+      ],
+      "uk": [
+        "хімчистка",
+        "хімчистка одягу",
+        "працівник хімчистки",
+        "чистка одягу"
+      ],
+      "pl": [
+        "pralnia chemiczna",
+        "czyszczenie chemiczne",
+        "czyszczenie ubrań",
+        "czyszczenie ubran",
+        "pracownik pralni chemicznej"
+      ],
+      "sq": [
+        "pastrim kimik",
+        "pastrimi kimik",
+        "pastrues kimik",
+        "kimikat rrobash"
       ]
     },
     "karitative-einrichtungen-kathol-kirche-caritas": {
@@ -1255,6 +2363,35 @@
       ],
       "en": [
         "Caritas"
+      ],
+      "sk": [
+        "caritas",
+        "charita",
+        "katolícka charita",
+        "katolicka charita"
+      ],
+      "bg": [
+        "Caritas",
+        "Каритас"
+      ],
+      "uk": [
+        "Карітас",
+        "каритас",
+        "Caritas",
+        "робота в Карітас",
+        "католицька благодійна організація"
+      ],
+      "pl": [
+        "caritas",
+        "praca w caritas",
+        "caritas austria",
+        "opieka caritas"
+      ],
+      "sq": [
+        "Karitas",
+        "organizatë bamirëse katolike",
+        "bamirësi katolike",
+        "bamiresi katolike"
       ]
     },
     "diakonie-oesterreich": {
@@ -1278,6 +2415,34 @@
       ],
       "en": [
         "Diakonie"
+      ],
+      "sk": [
+        "diakonie",
+        "diakonia",
+        "evanjelická diakonia",
+        "evanjelicka diakonia"
+      ],
+      "bg": [
+        "Diakonie",
+        "Диакония"
+      ],
+      "uk": [
+        "Діаконія",
+        "Diakonie",
+        "робота в Діаконії",
+        "євангельська благодійна організація"
+      ],
+      "pl": [
+        "diakonia",
+        "praca w diakonii",
+        "diakonie",
+        "diakonia austria"
+      ],
+      "sq": [
+        "Diakonia",
+        "organizatë bamirëse protestante",
+        "bamirësi ungjillore",
+        "bamiresi protestante"
       ]
     },
     "ordensspitaeler-oesterreich": {
@@ -1315,6 +2480,42 @@
       "en": [
         "Ordensspital",
         "Barmherzige Brüder"
+      ],
+      "sk": [
+        "ordensspital",
+        "rádová nemocnica",
+        "milosrdní bratia",
+        "barmherzige brüder",
+        "radova nemocnica",
+        "milosrdni bratia",
+        "barmherzige bruder"
+      ],
+      "bg": [
+        "Ordensspital",
+        "Barmherzige Brüder",
+        "църковна болница",
+        "Милосърдните братя"
+      ],
+      "uk": [
+        "монастирська лікарня",
+        "лікарня Barmherzige Brüder",
+        "Ordensspital",
+        "церковна лікарня",
+        "лікарня ордену"
+      ],
+      "pl": [
+        "szpital zakonny",
+        "szpital bonifratrow",
+        "szpital bonifratrów",
+        "bonifratrzy",
+        "szpital katolicki",
+        "siostry miłosierdzia"
+      ],
+      "sq": [
+        "spital katolik",
+        "spital i urdhrit fetar",
+        "spitali i murgeshave",
+        "spital katolik ne austri"
       ]
     },
     "metallbereich-konsolidiert": {
@@ -1345,6 +2546,37 @@
       "en": [
         "metal industry salaried employee",
         "metal industry office worker"
+      ],
+      "sk": [
+        "úradník v kovopriemysle",
+        "administratíva v kovopriemysle",
+        "zamestnanec v kovopriemysle",
+        "uradnik v kovopriemysle",
+        "administrativa v kovopriemysle"
+      ],
+      "bg": [
+        "служител в металургията",
+        "офис служител метал",
+        "служители метална промишленост",
+        "администрация метал"
+      ],
+      "uk": [
+        "службовець у металургії",
+        "офіс у металургії",
+        "інженер на заводі",
+        "офісний працівник заводу"
+      ],
+      "pl": [
+        "pracownik biurowy przemysł metalowy",
+        "pracownik umysłowy metal",
+        "pracownik umysłowy w przemyśle metalowym",
+        "biuro w przemyśle metalowym"
+      ],
+      "sq": [
+        "nëpunës në industrinë metalike",
+        "punonjës zyre metal",
+        "punonjes zyre metal",
+        "zyrtar në fabrikë metali"
       ]
     }
   }
