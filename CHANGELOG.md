@@ -10,6 +10,9 @@ Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını te
 - **Otel ve konaklama zammı:** vida/ÖGB'nin açıkladığı ortalama +%3,02 (1.10.2026) değerine güncellendi.
 - **Güncelleme uyarısı:** sözleşme kataloğundaki tarihe bakar (`checkedAt` sonrası güncellenen sözleşme için issue açar).
 
+### Fixed
+- **Arama:** meslek/şirket adı eşleşmesinin ağırlığı 12'den 20'ye çıkarıldı; "Salesianer Lohn" gibi sorgularda genel sözcük (Lohn) yanlış sözleşmeyi öne çıkarmasın. CI'daki kırmızı test buydu (fark 0,75 puandı).
+
 ### Removed
 - Sendika kaynağında doğrulanamayan 8 rakam: Bauindustrie (haftalık saat, özel ödemeler, fazla mesai zammı, talep süresi, ihbar süresi, özel izin) ve Wäschereien saatlik asgari ücretleri.
 

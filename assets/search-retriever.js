@@ -66,7 +66,7 @@
 
   // Meslek adı eşleşmesi (content/job-aliases.json) bir başlık eşleşmesinden güçlüdür: "kamyon şoförü"
   // genel "taşımacılık" kavramını (taksi, otobüs, kurye...) değil doğrudan Güterbeförderung'u işaret eder.
-  const ALIAS_BONUS = 12;
+  const ALIAS_BONUS = 20;
 
   /** job-aliases.json -> Map(groupId -> [" normalize edilmiş ifade "]) */
   function prepareAliases(data) {
