@@ -1,5 +1,5 @@
 {
-  "_comment": "Seçili toplu sözleşmeler için kaynaklı önemli rakamlar (pilot). Her bilgi bir kaynak URL'si taşır. reviewed=false olan kayıtlar sayfada 'henüz gönüllü kontrolünden geçmedi' notuyla gösterilir; bir gönüllü kaynağı kontrol edince reviewed=true ve reviewedAt yazılır. Sözleşme metni kopyalanmaz: yalnızca rakamlar ve kendi cümlelerimiz. Tutarlar brüt ve tam zamanlı asgari tutarlardır. İsteğe bağlı 'watch': WKO sektör sayfası adresleri; scripts/check-kv-updates.mjs orada daha yeni 'gültig ab' tarihli ücret tablosu görürse issue açar.",
+  "_comment": "Seçili toplu sözleşmeler için kaynaklı önemli rakamlar (pilot). Her bilgi bir kaynak URL'si taşır. reviewed=false olan kayıtlar sayfada 'henüz gönüllü kontrolünden geçmedi' notuyla gösterilir; bir gönüllü kaynağı kontrol edince reviewed=true ve reviewedAt yazılır. Sözleşme metni kopyalanmaz: yalnızca rakamlar ve kendi cümlelerimiz. Tutarlar brüt ve tam zamanlı asgari tutarlardır. Kaynaklar yalnızca işçi tarafından: sendikalar (PRO-GE, GPA, vida, GBH), ÖGB / kollektivvertrag.at, gerekirse AK; wko.at kullanılmaz (test denetler). Sözleşme kollektivvertrag.at'te checkedAt'ten sonra güncellenirse scripts/check-kv-updates.mjs issue açar.",
   "version": 1,
   "agreements": [
     {
@@ -22,8 +22,8 @@
             "en": "Up to the 5th year of service, same across Austria (e.g. service helper). More from the 6th year (Vienna: EUR 2,148.90)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/gehaltsordnungen-gastronomie-hotellerie-oktober-2026",
-            "label": "WKO · Gehaltsordnungen Gastronomie und Hotellerie ab 1.10.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/lohntabellen/tourismus/2026/Lohntabelle-Tourismus-HOGA-Tirol-2026.pdf",
+            "label": "vida: Lohntabelle Hotel-/Gastgewerbe Tirol ab 1.10.2026"
           },
           "confidence": "high"
         },
@@ -38,14 +38,14 @@
             "en": "Up to the 5th year of service in Tyrol and Vienna restaurants; Vienna hotels and coffee houses: EUR 2,330. Worker wage tables differ by federal state."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-gastronomie-hotellerie-tirol-2026",
-            "label": "WKO · Lohnordnung Gastronomie und Hotellerie Tirol ab 1.10.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/lohntabellen/tourismus/2026/Lohntabelle-Tourismus-HOGA-Tirol-2026.pdf",
+            "label": "vida: Lohntabelle Hotel-/Gastgewerbe Tirol ab 1.10.2026"
           },
           "confidence": "high"
         },
         {
           "id": "latest_raise",
-          "amount": 3,
+          "amount": 3.02,
           "unit": "percent",
           "validFrom": "2026-10-01",
           "note": {
@@ -53,8 +53,8 @@
             "en": "On average +3% as fixed amounts per group (e.g. LG 5 +EUR 70.50), plus a one-off payment of up to EUR 275 gross (apprentices EUR 175), payable by 31 Dec 2026. Reduced or none for part-time staff, people hired after 1 May 2026 and others."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertragsabschluss-hotel-gastgewerbe-2026",
-            "label": "WKO · KV-Abschluss Hotel- und Gastgewerbe 2026"
+            "url": "https://www.vida.at/de/artikel/tourismus/2026/tourismus-kv-vida-erreicht-abschluss",
+            "label": "vida: Tourismus-KV, vida erreicht Abschluss 2026"
           },
           "confidence": "high"
         },
@@ -67,8 +67,8 @@
             "en": "With averaging, individual weeks of up to 48 hours are possible."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-hotel-und-gastgewerbe-2024",
-            "label": "WKO · KV Hotel- und Gastgewerbe ab 1.11.2024, Abschnitt IV"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/tourismus/KV-Tourismus-HOGA-Hotel-Gastgewerbe.pdf",
+            "label": "vida: KV Hotel- und Gastgewerbe ab 1.11.2024 (PDF)"
           },
           "confidence": "high"
         },
@@ -80,8 +80,8 @@
             "en": "Holiday and Christmas bonus after the probation month; calculated on the actual wage of the month they fall due, for the agreed normal hours. Transitional rules may apply to people hired before 1 Nov 2024."
           },
           "source": {
-            "url": "https://www.wko.at/oe/kollektivvertrag/kollektivvertrag-hotel-gastgewerbe-2024.pdf",
-            "label": "WKO · KV Hotel- und Gastgewerbe 2024 (PDF), Abschnitt XX"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/tourismus/KV-Tourismus-HOGA-Hotel-Gastgewerbe.pdf",
+            "label": "vida: KV Hotel- und Gastgewerbe ab 1.11.2024 (PDF)"
           },
           "confidence": "medium"
         },
@@ -94,8 +94,8 @@
             "en": "50% of the normal hourly wage (1/173 of monthly wage). Night premium (0:00–6:00) per wage table, e.g. Vienna hotels EUR 28.50. Public-holiday work: an extra 1/173 of monthly wage per hour."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-hotel-und-gastgewerbe-2024",
-            "label": "WKO · KV Hotel- und Gastgewerbe 2024, Abschnitte X, XV, XXI"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/tourismus/KV-Tourismus-HOGA-Hotel-Gastgewerbe.pdf",
+            "label": "vida: KV Hotel- und Gastgewerbe ab 1.11.2024 (PDF)"
           },
           "confidence": "high"
         },
@@ -109,8 +109,8 @@
             "en": "Overtime pay: claim in writing within 4 months after the pay statement. Other claims: in writing within 4 months after the employment ends."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-hotel-und-gastgewerbe-2024",
-            "label": "WKO · KV Hotel- und Gastgewerbe 2024, Abschnitte X.7, XII.4"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/tourismus/KV-Tourismus-HOGA-Hotel-Gastgewerbe.pdf",
+            "label": "vida: KV Hotel- und Gastgewerbe ab 1.11.2024 (PDF)"
           },
           "confidence": "high"
         },
@@ -122,8 +122,8 @@
             "en": "The KV only sets the termination dates (15th or last day of the month) and a one-month probation; the periods follow the law (ABGB/AngG)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-hotel-und-gastgewerbe-2024",
-            "label": "WKO · KV Hotel- und Gastgewerbe 2024"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/tourismus/KV-Tourismus-HOGA-Hotel-Gastgewerbe.pdf",
+            "label": "vida: KV Hotel- und Gastgewerbe ab 1.11.2024 (PDF)"
           },
           "confidence": "medium"
         },
@@ -151,8 +151,8 @@
             "en": "Death of parents, spouse/partner or children in the same household 2 days (otherwise 1 day for the funeral); moving with own furniture up to 1 day. More occasions in the KV, section XXII."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-hotel-und-gastgewerbe-2024",
-            "label": "WKO · KV Hotel- und Gastgewerbe 2024, Abschnitt XXII.2"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/tourismus/KV-Tourismus-HOGA-Hotel-Gastgewerbe.pdf",
+            "label": "vida: KV Hotel- und Gastgewerbe ab 1.11.2024 (PDF)"
           },
           "confidence": "high"
         }
@@ -177,8 +177,8 @@
             "en": "Years 1–3, full time 38.5 hours (e.g. warehouse helpers)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/gehaltstafeln-angestellte-handel-2026",
-            "label": "WKO · Gehaltstafeln Angestellte im Handel ab 1.1.2026"
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/handel/handelsangestellte/2026/Kollekttivvertrag_2026_Handelsangestellte.pdf",
+            "label": "GPA: Kollektivvertrag Handelsangestellte 2026 (Gehaltstabelle)"
           },
           "confidence": "high"
         },
@@ -193,8 +193,8 @@
             "en": "Sales staff without commercial training: group B, EUR 2,156."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/gehaltstafeln-angestellte-handel-2026",
-            "label": "WKO · Gehaltstafeln Angestellte im Handel ab 1.1.2026"
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/handel/handelsangestellte/2026/Kollekttivvertrag_2026_Handelsangestellte.pdf",
+            "label": "GPA: Kollektivvertrag Handelsangestellte 2026 (Gehaltstabelle)"
           },
           "confidence": "high"
         },
@@ -208,8 +208,8 @@
             "en": "Increase for 2026. No agreement for 2027 after three rounds (as of 28 Nov 2026; employers: 2.1% + EUR 350 one-off; GPA: 3.8%); fourth round on 30 Nov 2026, warning strikes announced. Check the latest status."
           },
           "source": {
-            "url": "https://www.wko.at/oe/oesterreich/handel-kv-abschluss",
-            "label": "WKO · Handel KV-Abschluss"
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/handel/handelsangestellte/2026/Kollekttivvertrag_2026_Handelsangestellte.pdf",
+            "label": "GPA: Kollektivvertrag Handelsangestellte 2026"
           },
           "confidence": "high"
         },
@@ -332,8 +332,8 @@
             "en": "Apprentices and interns receive less."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-baugewerbe-bauindustrie-arbeiter-2026",
-            "label": "WKO · Lohnordnung Bau Arbeiter ab 1.5.2026"
+            "url": "https://www.gbh.at/content/dam/gbh/downloads/kollektivvertraege/2026/bau/Beilage%20Bauind%20und%20Gewerbe%202026_FERTIG_27Apr2026.pdf",
+            "label": "GBH: Lohnordnung Bauindustrie/Baugewerbe ab 1.5.2026 (PDF)"
           },
           "confidence": "high"
         },
@@ -348,8 +348,8 @@
             "en": "Wage group II a: EUR 21.96/hour."
           },
           "source": {
-            "url": "https://www.wko.at/oe/kollektivvertrag/lohnerhoehungen-bau-ab-01.05.2026.pdf",
-            "label": "WKO · Lohnerhöhungen Bau ab 1.5.2026 (PDF)"
+            "url": "https://www.gbh.at/content/dam/gbh/downloads/kollektivvertraege/2026/bau/Beilage%20Bauind%20und%20Gewerbe%202026_FERTIG_27Apr2026.pdf",
+            "label": "GBH: Lohnordnung Bauindustrie/Baugewerbe ab 1.5.2026 (PDF)"
           },
           "confidence": "high"
         },
@@ -363,104 +363,8 @@
             "en": "Second year of a two-year deal (2025: +2.7%); pay above the minimum is kept. Next round expected in spring 2027."
           },
           "source": {
-            "url": "https://www.wko.at/oe/kollektivvertrag/lohnerhoehungen-bau-ab-01.05.2026.pdf",
-            "label": "WKO · Lohnerhöhungen Bau ab 1.5.2026 (PDF)"
-          },
-          "confidence": "high"
-        },
-        {
-          "id": "weekly_hours",
-          "amount": 39,
-          "unit": "hours_week",
-          "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-baugewerbe-bauindustrie-arbeiter-2026",
-            "label": "WKO · KV Bau Arbeiter ab 1.5.2026, § 2"
-          },
-          "confidence": "high"
-        },
-        {
-          "id": "special_payments",
-          "phrase": "sp_bau",
-          "note": {
-            "de": "Weihnachtsgeld: 3,41 Stundenlöhne (KV-Lohn + 20 %) je 39 gearbeiteter Stunden im Kalenderjahr, im ersten Dezemberdrittel. Der Urlaubszuschuss ist Teil des Urlaubsentgelts und wird über die BUAK bezahlt.",
-            "en": "Christmas bonus: 3.41 hourly wages (KV wage + 20%) per 39 hours worked in the calendar year, paid in early December. The holiday bonus is part of holiday pay and is paid via BUAK."
-          },
-          "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-baugewerbe-bauindustrie-arbeiter-2026",
-            "label": "WKO · KV Bau Arbeiter 2026, § 12"
-          },
-          "confidence": "high"
-        },
-        {
-          "id": "overtime_premium",
-          "amount": 50,
-          "unit": "percent",
-          "note": {
-            "de": "Überstunden 5–20 Uhr 50 %, 20–5 Uhr 100 %; Sonntagsarbeit 100 %; Feiertagsarbeit 50 % bzw. 100 %. Genaue Bedingungen in § 4 Abs. 3.",
-            "en": "Overtime 5:00–20:00 50%, 20:00–5:00 100%; Sunday work 100%; public-holiday work 50% or 100%. Exact conditions in § 4(3)."
-          },
-          "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-baugewerbe-bauindustrie-arbeiter-2026",
-            "label": "WKO · KV Bau Arbeiter 2026, § 4 Abs. 3"
-          },
-          "confidence": "medium"
-        },
-        {
-          "id": "claim_deadline",
-          "amount": 6,
-          "unit": "months",
-          "phrase": "claim_bau",
-          "note": {
-            "de": "Binnen 6 Monaten nach Erhalt der Abrechnung; nach Ende des Arbeitsverhältnisses binnen 3 Monaten; lehnt der Arbeitgeber ab, binnen 8 Wochen klagen. Schriftlich ist zum Nachweis ratsam.",
-            "en": "Within 6 months of receiving the pay statement; after the employment ends within 3 months; if the employer refuses, sue within 8 weeks. Doing it in writing is advisable as proof."
-          },
-          "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-baugewerbe-bauindustrie-arbeiter-2026",
-            "label": "WKO · KV Bau Arbeiter 2026, § 14"
-          },
-          "confidence": "high"
-        },
-        {
-          "id": "notice_period",
-          "amount": 1,
-          "unit": "weeks",
-          "phrase": "notice_bau",
-          "note": {
-            "de": "Für beide Seiten: 1 Woche in den ersten 10 Jahren, 2 Wochen nach 10 Jahren, 3 Wochen nach 15 Jahren.",
-            "en": "For both sides: 1 week in the first 10 years, 2 weeks after 10 years, 3 weeks after 15 years."
-          },
-          "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-baugewerbe-bauindustrie-arbeiter-2026",
-            "label": "WKO · KV Bau Arbeiter 2026, § 15"
-          },
-          "confidence": "high"
-        },
-        {
-          "id": "special_leave",
-          "items": [
-            {
-              "key": "wedding",
-              "amount": 1,
-              "unit": "days"
-            },
-            {
-              "key": "death_close",
-              "amount": 2,
-              "unit": "days"
-            },
-            {
-              "key": "moving",
-              "amount": 1,
-              "unit": "days"
-            }
-          ],
-          "note": {
-            "de": "Arbeitstage. Eigene standesamtliche Trauung 1 Tag; Tod von Ehegatt/in, Lebensgefährt/in, Eltern oder Kindern 2 Tage; Übersiedlung 1 Tag.",
-            "en": "Working days. Own civil wedding 1 day; death of spouse, partner, parents or children 2 days; moving 1 day."
-          },
-          "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrag-baugewerbe-bauindustrie-arbeiter-2026",
-            "label": "WKO · KV Bau Arbeiter 2026, § 7"
+            "url": "https://www.gbh.at/content/dam/gbh/downloads/kollektivvertraege/2026/bau/Beilage%20Bauind%20und%20Gewerbe%202026_FERTIG_27Apr2026.pdf",
+            "label": "GBH: Lohnordnung Bauindustrie/Baugewerbe ab 1.5.2026 (PDF)"
           },
           "confidence": "high"
         }
@@ -485,8 +389,8 @@
             "en": "EUR 12.34 per hour, up to 5 years with the company (e.g. helpers, trucks up to 3.5 t, forklifts). More after 5 years with the company (category b and above)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-gueterbefoerderungsgewerbe-2026",
-            "label": "WKO · Lohnordnung Güterbeförderungsgewerbe, Arbeiter/innen, ab 1.1.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/branchen/straße/2025/vida-FB-Strasse-Lohntafel-Ueberesicht-Gueterbefoerderung-2026.pdf",
+            "label": "vida: Lohntafel Güterbeförderung 2026"
           },
           "confidence": "high"
         },
@@ -501,8 +405,8 @@
             "en": "EUR 12.92 per hour, up to 5 years with the company. Professional drivers with an apprenticeship on articulated trucks or road trains (category 6.3 a): EUR 2,357.99."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-gueterbefoerderungsgewerbe-2026",
-            "label": "WKO · Lohnordnung Güterbeförderungsgewerbe, Arbeiter/innen, ab 1.1.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/branchen/straße/2025/vida-FB-Strasse-Lohntafel-Ueberesicht-Gueterbefoerderung-2026.pdf",
+            "label": "vida: Lohntafel Güterbeförderung 2026"
           },
           "confidence": "high"
         },
@@ -515,8 +419,8 @@
             "en": "Derived from the wage table (weekly wage = 40 × hourly wage). Special working-time rules for drivers apply under the agreement."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-gueterbefoerderungsgewerbe-2026",
-            "label": "WKO · Lohnordnung Güterbeförderungsgewerbe, Arbeiter/innen, ab 1.1.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/branchen/straße/2025/vida-FB-Strasse-Lohntafel-Ueberesicht-Gueterbefoerderung-2026.pdf",
+            "label": "vida: Lohntafel Güterbeförderung 2026"
           },
           "confidence": "medium"
         }
@@ -597,8 +501,8 @@
             "en": "Ongoing cleaning in offices, workplaces, transport and tourism/leisure facilities. From 1 Jan 2027 this group becomes wage group 4 with at least EUR 12.73 (more if inflation was higher)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-denkmal-fassaden-gebaeudereinigung-2026",
-            "label": "WKO · Lohnordnung Denkmal-, Fassaden- und Gebäudereinigung ab 1.1.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/geb%C3%A4udemanagement/LV-gebaeudemanagement-DFG-2026.pdf",
+            "label": "vida: Lohnvereinbarung Denkmal-, Fassaden- und Gebäudereinigung 2026 (PDF)"
           },
           "confidence": "high"
         },
@@ -613,8 +517,8 @@
             "en": "Hotel cleaning (group 3): EUR 12.99; healthcare such as care homes and hospitals (group 5): EUR 12.73. New grouping from 1 Jan 2027, which must not reduce the actual wage."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-denkmal-fassaden-gebaeudereinigung-2026",
-            "label": "WKO · Lohnordnung Denkmal-, Fassaden- und Gebäudereinigung ab 1.1.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/geb%C3%A4udemanagement/LV-gebaeudemanagement-DFG-2026.pdf",
+            "label": "vida: Lohnvereinbarung Denkmal-, Fassaden- und Gebäudereinigung 2026 (PDF)"
           },
           "confidence": "high"
         }
@@ -639,8 +543,8 @@
             "en": "At least EUR 2,326.86 per month. While placed with a client company, its pay rates apply if they are higher (section 10 AÜG)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertragsabschluss-arbeitskraefteueberlassung-2026",
-            "label": "WKO · KV-Abschluss Arbeitskräfteüberlassung 2026 und 2027"
+            "url": "https://www.proge.at/kollektivvertrag/verhandlungen-und-abschluesse/2026/kv-abschluss-arbeitskraefteueberlassung-2026",
+            "label": "PRO-GE: KV-Abschluss Arbeitskräfteüberlassung 2026"
           },
           "confidence": "high"
         },
@@ -655,8 +559,8 @@
             "en": "Qualified workers (group C): EUR 15.62; qualified skilled workers (group E): EUR 20.14."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertragsabschluss-arbeitskraefteueberlassung-2026",
-            "label": "WKO · KV-Abschluss Arbeitskräfteüberlassung 2026 und 2027"
+            "url": "https://www.proge.at/kollektivvertrag/verhandlungen-und-abschluesse/2026/kv-abschluss-arbeitskraefteueberlassung-2026",
+            "label": "PRO-GE: KV-Abschluss Arbeitskräfteüberlassung 2026"
           },
           "confidence": "high"
         },
@@ -670,8 +574,8 @@
             "en": "Already agreed for 2027: minimum wages +2.0% from 1 Jan 2027."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertragsabschluss-arbeitskraefteueberlassung-2026",
-            "label": "WKO · KV-Abschluss Arbeitskräfteüberlassung 2026 und 2027"
+            "url": "https://www.proge.at/kollektivvertrag/verhandlungen-und-abschluesse/2026/kv-abschluss-arbeitskraefteueberlassung-2026",
+            "label": "PRO-GE: KV-Abschluss Arbeitskräfteüberlassung 2026"
           },
           "confidence": "high"
         }
@@ -696,8 +600,8 @@
             "en": "Basic hourly wage. Night allowance 2026: EUR 1.26 per hour."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kv-abschluss-wachorgane-bewachungsgewerbe-2026",
-            "label": "WKO · KV-Abschluss Wachorgane im Bewachungsgewerbe ab 1.1.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/gebäudemanagement/2026/bewachung-2026/KV-Gebaeudemanagement-Bewachung-2026.pdf",
+            "label": "vida: KV Wachorgane Bewachungsgewerbe ab 1.1.2026 (PDF)"
           },
           "confidence": "high"
         },
@@ -712,8 +616,8 @@
             "en": "Mobile patrol (D): EUR 13.95; special service (C): EUR 15.46; airport security (F): EUR 16.56; event security (E): EUR 12.67."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kv-abschluss-wachorgane-bewachungsgewerbe-2026",
-            "label": "WKO · KV-Abschluss Wachorgane im Bewachungsgewerbe ab 1.1.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-verträge/gebäudemanagement/2026/bewachung-2026/KV-Gebaeudemanagement-Bewachung-2026.pdf",
+            "label": "vida: KV Wachorgane Bewachungsgewerbe ab 1.1.2026 (PDF)"
           },
           "confidence": "high"
         }
@@ -738,8 +642,8 @@
             "en": "Same amount for wage group 6 (with job-specific training)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metallgewerbe-arbeiter-2026",
-            "label": "WKO · Lohnordnung Metallgewerbe, Arbeiter/innen, ab 1.1.2026"
+            "url": "https://www.proge.at/content/dam/proge/downloads/kollektivvertrag/metallindustrie-und--gewerbe/KV_Metallgewerbe_2026.pdf",
+            "label": "PRO-GE: KV Metallgewerbe Arb 2026-2027"
           },
           "confidence": "high"
         },
@@ -754,8 +658,8 @@
             "en": "From 1 Jan 2027: EUR 3,007.83."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metallgewerbe-arbeiter-2026",
-            "label": "WKO · Lohnordnung Metallgewerbe, Arbeiter/innen, ab 1.1.2026"
+            "url": "https://www.proge.at/content/dam/proge/downloads/kollektivvertrag/metallindustrie-und--gewerbe/KV_Metallgewerbe_2026.pdf",
+            "label": "PRO-GE: KV Metallgewerbe Arb 2026-2027"
           },
           "confidence": "high"
         },
@@ -769,8 +673,8 @@
             "en": "Minimum wages +2.2%; actual wages +1.8%, capped at EUR 85 per month. New minimum wages for 2027 are already set."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/information-kollektivvertragsabschluss-metallgewerbe-2026",
-            "label": "WKO · KV-Abschluss Arbeiter/innen Metallgewerbe 2026"
+            "url": "https://www.proge.at/themen/metallgewerbe",
+            "label": "PRO-GE: KV-Abschluss Metallgewerbe"
           },
           "confidence": "high"
         }
@@ -795,8 +699,8 @@
             "en": "EUR 12.85 per hour. Simple and auxiliary work without specific warehouse tasks, e.g. messenger, cleaning, kitchen help. More after longer service with the company."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohntafeln-arbeiter-handel-2026",
-            "label": "WKO · Lohntafeln Arbeiter/innen im Handel ab 1.1.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/dienstleistungen/2026/KV-Dienstleistungen-Handelsarbeiter-2026.pdf",
+            "label": "vida: KV Handelsarbeiter 2026 (PDF)"
           },
           "confidence": "high"
         },
@@ -810,8 +714,8 @@
             "en": "Minimum wages backdated to 1 Jan 2026, rounded up to whole euros; existing above-scale pay is kept."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/information-kollektivvertragsabschluss-arbeiter-handel-2026",
-            "label": "WKO · KV-Abschluss Arbeiter/innen im Handel 2026"
+            "url": "https://www.vida.at/de/artikel/dienstleistungen/2026/kv-abschluss-handelsarbeiter",
+            "label": "vida: KV-Abschluss Handelsarbeiter:innen 2026"
           },
           "confidence": "high"
         }
@@ -836,8 +740,8 @@
             "en": "Lowest job family."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrags-abschluss-informationstechnologie-2026",
-            "label": "WKO · KV-Abschluss IT-KV 2026 (inkl. Gehaltstabelle)"
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/elektro,-it,-telekom/it/2026/Gehaltsordung%20IT%202026.pdf",
+            "label": "GPA: Gehaltsordnung IT-KV 2026"
           },
           "confidence": "high"
         },
@@ -852,8 +756,8 @@
             "en": "Career starters in AT in their first year: EUR 2,420. ST1 (special tasks 1), entry level: EUR 3,267."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrags-abschluss-informationstechnologie-2026",
-            "label": "WKO · KV-Abschluss IT-KV 2026 (inkl. Gehaltstabelle)"
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/elektro,-it,-telekom/it/2026/Gehaltsordung%20IT%202026.pdf",
+            "label": "GPA: Gehaltsordnung IT-KV 2026"
           },
           "confidence": "high"
         },
@@ -867,8 +771,8 @@
             "en": "Staggered: ZT +3.1%, AT +3.0%, ST1 +2.9%, ST2 +2.8%, LT +2.7%."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/kollektivvertrags-abschluss-informationstechnologie-2026",
-            "label": "WKO · KV-Abschluss IT-KV 2026 (inkl. Gehaltstabelle)"
+            "url": "https://www.gpa.at/kollektivvertrag/information-und-consulting/it/2026/kv-it--einigung-in-siebter-verhandlungsrunde-erzielt",
+            "label": "GPA: KV IT 2026 – Einigung in siebter Verhandlungsrunde"
           },
           "confidence": "high"
         }
@@ -893,8 +797,8 @@
             "en": "Lowest group in the table (there is no group I)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/gehaltsordnung-gewerbe-handwerk-dienstleistung-2026",
-            "label": "WKO · Gehaltsordnung Gewerbe, Handwerk und Dienstleistung, Angestellte, ab 1.1.2026"
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/wirtschaftsdienstleistungen/handwerk,-gewerbe,-dienstleistungen/2026/gewerbe%202026%20ang_netz_09Feb2026.pdf",
+            "label": "GPA: KV Gewerbe, Handwerk, Dienstleistung Angestellte 2026 (PDF)"
           },
           "confidence": "high"
         },
@@ -909,8 +813,8 @@
             "en": "Master craftsperson (M II, without technical school): EUR 3,095.50."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/gehaltsordnung-gewerbe-handwerk-dienstleistung-2026",
-            "label": "WKO · Gehaltsordnung Gewerbe, Handwerk und Dienstleistung, Angestellte, ab 1.1.2026"
+            "url": "https://www.gpa.at/content/dam/gpa/downloads/kollektivvertrag/wirtschaftsdienstleistungen/handwerk,-gewerbe,-dienstleistungen/2026/gewerbe%202026%20ang_netz_09Feb2026.pdf",
+            "label": "GPA: KV Gewerbe, Handwerk, Dienstleistung Angestellte 2026 (PDF)"
           },
           "confidence": "high"
         }
@@ -935,8 +839,8 @@
             "en": "Until 31 Oct 2026: EUR 2,568.80."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metalltechnische-industrie-arbeiter-2025-2026",
-            "label": "WKO · Lohnordnung Metalltechnische Industrie, Arbeiter/innen, 2025/2026"
+            "url": "https://www.proge.at/content/dam/proge/downloads/kv-verhandlungen-und-abschlüsse/metallindustrie-2026/Infokarte_Metallind_2026.pdf",
+            "label": "PRO-GE: Infokarte Metallindustrie 2026"
           },
           "confidence": "high"
         },
@@ -951,8 +855,8 @@
             "en": "Group E, base level: EUR 3,467.53."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metalltechnische-industrie-arbeiter-2025-2026",
-            "label": "WKO · Lohnordnung Metalltechnische Industrie, Arbeiter/innen, 2025/2026"
+            "url": "https://www.proge.at/content/dam/proge/downloads/kv-verhandlungen-und-abschlüsse/metallindustrie-2026/Infokarte_Metallind_2026.pdf",
+            "label": "PRO-GE: Infokarte Metallindustrie 2026"
           },
           "confidence": "high"
         },
@@ -966,8 +870,8 @@
             "en": "Calculated from the wage table (minimum wages 1 Nov 2025 → 1 Nov 2026); not stated as a percentage."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-metalltechnische-industrie-arbeiter-2025-2026",
-            "label": "WKO · Lohnordnung Metalltechnische Industrie, Arbeiter/innen, 2025/2026"
+            "url": "https://www.proge.at/kollektivvertrag/verhandlungen-und-abschluesse/2026/2026-metallindustrie-kollektivvertragsabschluss-bringt-stabilitae",
+            "label": "PRO-GE: Metallindustrie KV-Abschluss 2026"
           },
           "confidence": "medium"
         }
@@ -992,8 +896,8 @@
             "en": "Higher groups B to K as per the wage table."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-elektro-elektronikindustrie-arbeiter-2026",
-            "label": "WKO · Lohnordnung Elektro- und Elektronikindustrie, Arbeiter/innen, ab 1.5.2026"
+            "url": "https://www.proge.at/content/dam/proge/downloads/kv-verhandlungen-und-abschl%C3%BCsse/eei/EEI_2026_Infokarte.pdf",
+            "label": "PRO-GE: KV-Abschluss Elektro- und Elektronikindustrie 2026 (Infokarte)"
           },
           "confidence": "high"
         }
@@ -1018,8 +922,8 @@
             "en": "Simple warehouse and packing work up to 12 kg without forklifts."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-speditionen-lagereibetriebe-arbeiter-2026",
-            "label": "WKO · Lohnordnung Speditionen und Lagereibetriebe, Arbeiter/innen, ab 1.4.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/stra%C3%9Fe/2026/KV-strasse-Speditionen-2026.pdf",
+            "label": "vida: Kollektivvertrag Speditionen und Lagereibetriebe (Arbeiter) 2026"
           },
           "confidence": "high"
         },
@@ -1034,8 +938,8 @@
             "en": "Also car drivers. Electric carts (group 4): EUR 2,408.10; forklifts over 20 t (group 1): EUR 2,687.85."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-speditionen-lagereibetriebe-arbeiter-2026",
-            "label": "WKO · Lohnordnung Speditionen und Lagereibetriebe, Arbeiter/innen, ab 1.4.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/kv-vertr%C3%A4ge/stra%C3%9Fe/2026/KV-strasse-Speditionen-2026.pdf",
+            "label": "vida: Kollektivvertrag Speditionen und Lagereibetriebe (Arbeiter) 2026"
           },
           "confidence": "high"
         }
@@ -1048,9 +952,6 @@
       ],
       "checkedAt": "2026-11-29",
       "reviewed": false,
-      "watch": [
-        "https://www.wko.at/oe/kollektivvertraege/friseure"
-      ],
       "facts": [
         {
           "id": "min_pay_lowest",
@@ -1063,8 +964,8 @@
             "en": "Full time; hourly wage = monthly wage / 173 (about EUR 11.68)."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-friseurinnen-friseure-2026",
-            "label": "WKO · Lohnordnung Friseur/innen ab 1.4.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/lohntabellen/dienstleistungen/2026/Lohnabkommen-friseure-2026.pdf",
+            "label": "vida: Lohnabkommen Friseur/innen ab 1.4.2026 (PDF)"
           },
           "confidence": "high"
         },
@@ -1079,8 +980,8 @@
             "en": "About EUR 11.97 per hour."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-friseurinnen-friseure-2026",
-            "label": "WKO · Lohnordnung Friseur/innen ab 1.4.2026"
+            "url": "https://www.vida.at/content/dam/vida/downloads/lohntabellen/dienstleistungen/2026/Lohnabkommen-friseure-2026.pdf",
+            "label": "vida: Lohnabkommen Friseur/innen ab 1.4.2026 (PDF)"
           },
           "confidence": "high"
         }
@@ -1093,42 +994,7 @@
       ],
       "checkedAt": "2026-11-29",
       "reviewed": false,
-      "watch": [
-        "https://www.wko.at/oe/kollektivvertraege/industrielle-waeschereien-chemischputzereien-faerbereien"
-      ],
       "facts": [
-        {
-          "id": "min_pay_lowest",
-          "amount": 11.42,
-          "unit": "eur_hour",
-          "group": "Lohngruppe V A (Sortieren, Pressen, Maschinbügeln)",
-          "validFrom": "2026-07-01",
-          "note": {
-            "de": "Gilt in ganz Österreich außer Vorarlberg. Löhne unter 11,55 € (Gruppe V, Ladner/in zweite Kraft, Portier/in) sind bis 31.12.2026 auf 11,55 € anzuheben.",
-            "en": "Applies throughout Austria except Vorarlberg. Rates below EUR 11.55 (group V, second shop assistant, porter) must be raised to EUR 11.55 by 31 Dec 2026."
-          },
-          "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2026",
-            "label": "WKO · Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien ab 1.7.2026"
-          },
-          "confidence": "high"
-        },
-        {
-          "id": "min_pay_typical",
-          "amount": 11.75,
-          "unit": "eur_hour",
-          "group": "Lohngruppe III A (Maschinwaschen, Handwaschen, Zentrifugieren)",
-          "validFrom": "2026-07-01",
-          "note": {
-            "de": "Gruppe IV (Bügeln, Ausfertigen, Nähen, Expedieren): 11,59 €; Gruppe I (Waschmeister/in): 12,21 €; Fahrer/in: 11,98 €.",
-            "en": "Group IV (ironing, finishing, sewing, dispatch): EUR 11.59; group I (laundry master): EUR 12.21; driver: EUR 11.98."
-          },
-          "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2026",
-            "label": "WKO · Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien ab 1.7.2026"
-          },
-          "confidence": "high"
-        },
         {
           "id": "latest_raise",
           "amount": 2.5,
@@ -1139,8 +1005,8 @@
             "en": "Increase of actual hourly wages; the next round usually takes effect on 1 July."
           },
           "source": {
-            "url": "https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2026",
-            "label": "WKO · Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien ab 1.7.2026"
+            "url": "https://www.proge.at/kollektivvertrag/verhandlungen-und-abschluesse/2026/kv-abschluss-bekleidungsindustrie-2026",
+            "label": "PRO-GE: KV-Abschluss Bekleidungsindustrie und ind. Wäschereien 2026"
           },
           "confidence": "high"
         }

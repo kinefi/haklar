@@ -1,6 +1,7 @@
 name: Check for new KV wage tables
 
-# Her pazartesi: content/kv-facts.json'daki sözleşmeler için WKO'da daha yeni bir ücret tablosu var mı?
+# Her pazartesi: content/kv-facts.json'daki sözleşmeler son kontrolden sonra kollektivvertrag.at'te güncellenmiş mi?
+# Katalog depoda değil; yayındaki kopya indirilir (haftalık güncelleme işinden bir saat sonra çalışır).
 # Varsa "kv-update" etiketli bir issue açar (aynı başlıkta issue varsa yenisini açmaz). Rakamları değiştirmez.
 on:
   schedule:
@@ -21,14 +22,17 @@ jobs:
         with:
           node-version: "26"
 
-      - name: Look for newer wage tables
+      - name: Download published catalog
+        run: curl -fsSL "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/content/collective-agreements.json" -o content/collective-agreements.json
+
+      - name: Look for updated agreements
         run: node scripts/check-kv-updates.mjs --json updates.json
 
       - name: Open issues
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh label create kv-update --color FBCA04 --description "Yeni KV ücret tablosu" 2>/dev/null || true
+          gh label create kv-update --color FBCA04 --description "KV güncellendi: önemli rakamları kontrol et" 2>/dev/null || true
           count=$(jq length updates.json)
           for i in $(seq 0 $((count - 1))); do
             title=$(jq -r ".[$i].title" updates.json)

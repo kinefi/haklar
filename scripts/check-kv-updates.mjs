@@ -1,135 +1,95 @@
 #!/usr/bin/env node
 /**
- * "Yeni ücret tablosu çıktı mı?" denetimi (content/kv-facts.json içindeki sözleşmeler için).
+ * "Önemli rakamları yenilemek gerekiyor mu?" denetimi (content/kv-facts.json içindeki sözleşmeler için).
  *
- * Rakamları otomatik DEĞİŞTİRMEZ: tablolar her sözleşmede farklı biçimde olduğundan otomatik okuma
- * sessizce yanlış rakam yazabilir. Yalnızca haber verir; rakamları bir insan girer.
+ * Kaynak: haftalık güncellenen KV kataloğu (content/collective-agreements.json, kollektivvertrag.at / ÖGB).
+ * Ağa çıkmaz; yalnızca katalogdaki tarihleri kayıtlarla karşılaştırır. Rakamları DEĞİŞTİRMEZ, bir insan girer.
  *
- * İki yöntem:
- *  1) WKO kaynak adresi yılla bitiyorsa (…-friseure-2026) bir sonraki yılın adresini dener (…-2027).
- *     Sayfa varsa ve "gültig ab" geçiyorsa yeni tablo yayınlanmış demektir.
- *  2) Kayıtta "watch" adresleri varsa (WKO sektör sayfası, ör. https://www.wko.at/oe/kollektivvertraege/friseure)
- *     orada listelenen "… gültig ab 1.7.2027" tarihlerinin en yenisini kayıttaki en yeni validFrom ile karşılaştırır.
- *     Kayıt yalnızca işçi ya da yalnızca memur içinse yalnızca o türün başlıklarına bakılır.
+ * İki işaret:
+ *  1) Sözleşmenin içeriği kayıt en son kontrol edildikten (checkedAt) sonra güncellenmiş (lastContentUpdate).
+ *  2) Konu başlıklarında kayıttaki en yeni ücret yılından daha yeni bir yıl var ("Gehälter und Sonderzahlungen 2027").
+ * Kayıt yalnızca işçi ya da yalnızca memur içinse yalnızca o türü kapsayan sözleşme varyantlarına bakılır.
  *
- *   node scripts/check-kv-updates.mjs [--json out.json]
+ *   node scripts/check-kv-updates.mjs [--catalog content/collective-agreements.json] [--json out.json]
  *
  * --json verilirse bulunanları [{groupId, title, body}] olarak yazar (iş akışı bunlardan issue açar).
  */
 import { readFileSync, writeFileSync } from "node:fs";
 
-const USER_AGENT = "haklar-kv-update-check (+https://github.com/kinefi/haklar)";
-const TYPE_WORDS = { arb: /arbeiter/i, ang: /angestellte/i };
-
-/** HTML'den "… gültig ab D.M.YYYY" başlıklarını çıkarır: [{text, date:"YYYY-MM-DD"}]. */
-export function listedValidities(html, employmentTypes = []) {
-  const text = html
-    .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ")
-    .replace(/<\/(a|li|p|div|h\d|td|tr|span)>/gi, "\n")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/&nbsp;/g, " ")
-    .replace(/&amp;/g, "&");
-  const types = employmentTypes.length === 1 ? [TYPE_WORDS[employmentTypes[0]]].filter(Boolean) : [];
-  const found = [];
-  for (const raw of text.split("\n")) {
-    const line = raw.replace(/\s+/g, " ").trim();
-    const match = line.match(/gültig (?:ab|seit) (\d{1,2})\.\s?(\d{1,2})\.\s?(20\d\d)/i);
-    if (!match || /archiviert|nicht mehr gültig/i.test(line)) continue;
-    // Yalnızca ücret/zam belgeleri: rahmen metinleri ve brüt-net tabloları tarih ilerletmez.
-    if (!/lohn|gehalt|kv-abschluss|kollektivvertrag/i.test(line) || /rahmen|brutto-netto|tabelle/i.test(line)) continue;
-    if (types.length && !types.some((re) => re.test(line))) continue;
-    const [, d, m, y] = match;
-    found.push({ text: line, date: `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}` });
-  }
-  return found;
-}
-
-/** Yılla biten WKO adreslerinden bir sonraki yılın adresleri. */
-export function nextYearUrls(entry) {
-  const urls = new Set();
-  const newestYear = Number(newestValidFrom(entry).slice(0, 4)) || 0;
-  for (const fact of entry.facts || []) {
-    const url = fact.source?.url || "";
-    const range = url.match(/^(https:\/\/www\.wko\.at\/kollektivvertrag\/.+-)(20\d\d)-(20\d\d)$/);
-    if (range) {
-      if (Number(range[3]) + 1 > newestYear) urls.add(`${range[1]}${Number(range[2]) + 1}-${Number(range[3]) + 1}`);
-      continue;
-    }
-    const match = url.match(/^(https:\/\/www\.wko\.at\/kollektivvertrag\/.+-)(20\d\d)$/);
-    // Yalnızca kayıttaki en yeni ücret yılından sonraki yıl (eski bir kaynak adresi geçmiş yılı denetlemesin).
-    if (match && Number(match[2]) + 1 > newestYear) urls.add(`${match[1]}${Number(match[2]) + 1}`);
-  }
-  return [...urls];
-}
+const WAGE_TOPIC = /lohn|löhne|gehalt|gehälter|entgelt|mindest|sonderzahlung|kv-abschluss/i;
 
 export function newestValidFrom(entry) {
   return (entry.facts || []).map((fact) => fact.validFrom).filter(Boolean).sort().at(-1) || "";
 }
 
-async function fetchText(url) {
-  const response = await fetch(url, { headers: { "User-Agent": USER_AGENT }, redirect: "follow", signal: AbortSignal.timeout(20000) });
-  return { ok: response.ok, status: response.status, url: response.url, text: response.ok ? await response.text() : "" };
+/** Kayda karşılık gelen katalog varyantları (aynı grup, çalışma türü örtüşüyor). */
+export function matchingVariants(entry, agreements) {
+  const types = entry.employmentTypes || [];
+  return agreements.filter((item) => item.groupId === entry.groupId
+    && (!types.length || !(item.employmentTypes || []).length || item.employmentTypes.some((type) => types.includes(type))));
 }
 
-export async function checkEntry(entry, fetcher = fetchText) {
+/** Ücret başlıklarında geçen yıllardan, kayıttaki en yeni ücret yılından büyük olanlar. */
+export function newerWageTopics(variant, newestYear) {
+  return (variant.topics || []).filter((topic) => WAGE_TOPIC.test(topic)
+    && (topic.match(/20\d\d/g) || []).some((year) => Number(year) > newestYear));
+}
+
+export function checkEntry(entry, agreements) {
   const newest = newestValidFrom(entry);
+  const newestYear = Number(newest.slice(0, 4)) || 0;
+  const checked = entry.checkedAt || "";
   const hits = [];
-  for (const url of nextYearUrls(entry)) {
-    try {
-      const page = await fetcher(url);
-      if (page.ok && /gültig (ab|seit)/i.test(page.text) && !/seite (wurde )?nicht gefunden|404/i.test(page.text.slice(0, 3000))) {
-        hits.push({ kind: "next-year-page", url });
-      }
-    } catch (error) {
-      console.error(`skip ${url}: ${error.message}`);
+  for (const variant of matchingVariants(entry, agreements)) {
+    const updated = (variant.lastContentUpdate || variant.validFrom || "").slice(0, 10);
+    const topics = newerWageTopics(variant, newestYear);
+    if ((updated && checked && updated > checked) || topics.length) {
+      hits.push({ title: variant.title, url: variant.url, updated, topics });
     }
   }
-  for (const url of entry.watch || []) {
-    try {
-      const page = await fetcher(url);
-      if (!page.ok) { console.error(`skip ${url}: HTTP ${page.status}`); continue; }
-      const newer = listedValidities(page.text, entry.employmentTypes).filter((item) => item.date > newest);
-      if (newer.length) hits.push({ kind: "watch-page", url, items: newer });
-    } catch (error) {
-      console.error(`skip ${url}: ${error.message}`);
-    }
-  }
-  return { newest, hits };
+  return { newest, checked, found: matchingVariants(entry, agreements).length, hits };
 }
 
 export function toIssue(entry, result) {
   const types = (entry.employmentTypes || []).join("/") || "all";
   const lines = [
-    `\`content/kv-facts.json\` içindeki **${entry.groupId}** (${types}) kaydının en yeni ücret tarihi: ${result.newest || "—"}.`,
-    "Kaynakta daha yeni bir ücret tablosu görünüyor:",
+    `\`content/kv-facts.json\` içindeki **${entry.groupId}** (${types}) kaydı en son ${result.checked || "—"} tarihinde kontrol edildi; en yeni ücret tarihi ${result.newest || "—"}.`,
+    "kollektivvertrag.at'te sözleşme o tarihten sonra güncellenmiş:",
     ""
   ];
   for (const hit of result.hits) {
-    if (hit.kind === "next-year-page") lines.push(`- Yeni yılın WKO sayfası: ${hit.url}`);
-    else for (const item of hit.items) lines.push(`- ${item.text} (${hit.url})`);
+    lines.push(`- [${hit.title}](${hit.url}): içerik güncellemesi ${hit.updated || "—"}`);
+    for (const topic of hit.topics) lines.push(`  - Yeni ücret başlığı: „${topic}"`);
   }
-  lines.push("", "Rakamları kaynakla karşılaştırıp güncelleyin (`validFrom`, `checkedAt`, kaynak URL'si). Bu issue otomatik açıldı: `scripts/check-kv-updates.mjs`.");
-  const newestHit = result.hits.flatMap((hit) => hit.items?.map((item) => item.date) || [hit.url.match(/(20\d\d)$/)?.[1]]).filter(Boolean).sort().at(-1);
-  return { groupId: entry.groupId, title: `Yeni ücret tablosu: ${entry.groupId} (${types}) ${newestHit || ""}`.trim(), body: lines.join("\n") };
+  lines.push("",
+    "Rakamları sendika (PRO-GE, GPA, vida, GBH) belgeleriyle ya da kollektivvertrag.at ile karşılaştırıp güncelleyin (`validFrom`, kaynak URL'si). Rakam değişmediyse yalnızca `checkedAt`'i güncelleyin.",
+    "Bu issue otomatik açıldı: `scripts/check-kv-updates.mjs`.");
+  const newestUpdate = result.hits.map((hit) => hit.updated).filter(Boolean).sort().at(-1);
+  return { groupId: entry.groupId, title: `Sözleşme güncellendi: ${entry.groupId} (${types}) ${newestUpdate || ""}`.trim(), body: lines.join("\n") };
 }
 
-async function main() {
+function main() {
   const args = process.argv.slice(2);
-  const jsonOut = args.includes("--json") ? args[args.indexOf("--json") + 1] : null;
+  const option = (name, fallback) => (args.includes(name) ? args[args.indexOf(name) + 1] : fallback);
+  const jsonOut = option("--json", null);
+  const catalogPath = option("--catalog", new URL("../content/collective-agreements.json", import.meta.url));
   const facts = JSON.parse(readFileSync(new URL("../content/kv-facts.json", import.meta.url), "utf8"));
+  const catalog = JSON.parse(readFileSync(catalogPath, "utf8"));
   const issues = [];
   for (const entry of facts.agreements) {
-    const result = await checkEntry(entry);
+    const result = checkEntry(entry, catalog.agreements || []);
     const label = `${entry.groupId} (${(entry.employmentTypes || []).join("/")})`;
-    if (result.hits.length) {
+    if (!result.found) {
+      console.log(`${process.env.GITHUB_ACTIONS ? "::warning title=KV not in catalog::" : "MISS "}${label}`);
+    } else if (result.hits.length) {
       issues.push(toIssue(entry, result));
-      console.log(`${process.env.GITHUB_ACTIONS ? "::notice title=New KV table::" : "NEW  "}${label}`);
+      console.log(`${process.env.GITHUB_ACTIONS ? "::notice title=KV updated::" : "NEW  "}${label}`);
     } else {
-      console.log(`ok   ${label}: newest ${result.newest}`);
+      console.log(`ok   ${label}: checked ${result.checked}, newest ${result.newest}`);
     }
   }
   if (jsonOut) writeFileSync(jsonOut, JSON.stringify(issues, null, 2));
-  console.log(`${issues.length} of ${facts.agreements.length} agreements have a newer table.`);
+  console.log(`${issues.length} of ${facts.agreements.length} agreements changed since their last check.`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) await main();
+if (import.meta.url === `file://${process.argv[1]}`) main();

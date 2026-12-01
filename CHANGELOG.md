@@ -3,6 +3,16 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
+## [1.14.0] - 2026-12-01
+
+### Changed
+- **Kaynaklar yalnızca işçi tarafından:** önemli rakamların (52) ve şirket örneklerinin kaynakları WKO'dan sendikalara (PRO-GE, GPA, vida, GBH) ve ÖGB / kollektivvertrag.at'e taşındı. Rehberlerdeki WKO arama bağlantısı kaldırıldı. `tests/kv-updates.test.mjs` içeriklerde `wko.at` bağlantısı olmadığını denetler.
+- **Otel ve konaklama zammı:** vida/ÖGB'nin açıkladığı ortalama +%3,02 (1.10.2026) değerine güncellendi.
+- **Güncelleme uyarısı:** sözleşme kataloğundaki tarihe bakar (`checkedAt` sonrası güncellenen sözleşme için issue açar).
+
+### Removed
+- Sendika kaynağında doğrulanamayan 8 rakam: Bauindustrie (haftalık saat, özel ödemeler, fazla mesai zammı, talep süresi, ihbar süresi, özel izin) ve Wäschereien saatlik asgari ücretleri.
+
 ## [1.13.0] - 2026-12-01
 
 ### Added

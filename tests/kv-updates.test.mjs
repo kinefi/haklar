@@ -1,50 +1,56 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { checkEntry, listedValidities, nextYearUrls, toIssue } from "../scripts/check-kv-updates.mjs";
-
-const PAGE = `<ul>
-  <li><a href="#">Rahmenkollektivvertrag industrielle Wäschereien, Arbeiter/innen, gültig seit 1.7.2016</a></li>
-  <li><a href="#">Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien, Arbeiter/innen, gültig ab 1.7.2026</a></li>
-  <li><a href="#">Lohnordnung industrielle Wäschereien, Chemischputzereien und Färbereien, Arbeiter/innen, gültig ab 1.7.2027</a></li>
-  <li><a href="#">Gehaltsordnung Bekleidungsindustrie, Angestellte, gültig ab 1.7.2027</a></li>
-  <li><a href="#">Tabelle Brutto-Netto-Löhne, Arbeiter/innen, gültig ab 1.9.2027</a></li>
-</ul>`;
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { checkEntry, matchingVariants, newerWageTopics, toIssue } from "../scripts/check-kv-updates.mjs";
 
 const entry = {
-  groupId: "ind-waeschereien-chemischputzereien-u-faerbereien",
+  groupId: "friseure",
   employmentTypes: ["arb"],
-  watch: ["https://example.test/watch"],
-  facts: [{ validFrom: "2026-07-01", source: { url: "https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2026" } }]
+  checkedAt: "2026-11-29",
+  facts: [{ id: "min_pay_lowest", validFrom: "2026-04-01" }]
 };
-
-test("listedValidities keeps wage documents of the matching employment type only", () => {
-  const dates = listedValidities(PAGE, ["arb"]).map((item) => item.date);
-  assert.deepEqual(dates, ["2026-07-01", "2027-07-01"]);
-  assert.deepEqual(listedValidities(PAGE, ["ang"]).map((item) => item.date), ["2027-07-01"]);
+const variant = (overrides) => ({
+  title: "Friseure",
+  url: "https://www.kollektivvertrag.at/kv?variant-group-id=friseure&variant-id=X",
+  groupId: "friseure",
+  employmentTypes: ["arb"],
+  lastContentUpdate: "2026-04-02T08:00:00Z",
+  topics: ["Löhne 2026", "Arbeitszeit"],
+  ...overrides
 });
 
-test("nextYearUrls only tries the year after the newest pay date", () => {
-  assert.deepEqual(nextYearUrls(entry), ["https://www.wko.at/kollektivvertrag/lohnordnung-industrielle-waeschereien-chemischputzereien-2027"]);
-  const old = { facts: [{ validFrom: "2026-05-01", source: { url: "https://www.wko.at/kollektivvertrag/kollektivvertrag-hotel-2024" } }] };
-  assert.deepEqual(nextYearUrls(old), []);
-  const range = { facts: [{ validFrom: "2026-11-01", source: { url: "https://www.wko.at/kollektivvertrag/lohnordnung-x-2025-2026" } }] };
-  assert.deepEqual(nextYearUrls(range), ["https://www.wko.at/kollektivvertrag/lohnordnung-x-2026-2027"]);
+test("matchingVariants keeps the same group and overlapping employment types", () => {
+  const list = [variant({}), variant({ employmentTypes: ["ang"] }), variant({ groupId: "other" })];
+  assert.equal(matchingVariants(entry, list).length, 1);
 });
 
-test("checkEntry reports a newer table and builds a stable issue", async () => {
-  const fetcher = async (url) => url.includes("example.test")
-    ? { ok: true, status: 200, text: PAGE }
-    : { ok: false, status: 404, text: "" };
-  const result = await checkEntry(entry, fetcher);
+test("newerWageTopics only flags wage topics with a later year", () => {
+  assert.deepEqual(newerWageTopics(variant({ topics: ["Löhne 2027", "Urlaub 2027", "Löhne 2026"] }), 2026), ["Löhne 2027"]);
+});
+
+test("checkEntry is quiet when nothing changed since the last check", () => {
+  const result = checkEntry(entry, [variant({})]);
+  assert.equal(result.found, 1);
+  assert.deepEqual(result.hits, []);
+});
+
+test("checkEntry reports a content update and builds a stable issue", () => {
+  const result = checkEntry(entry, [variant({ lastContentUpdate: "2027-03-15T10:00:00Z", topics: ["Löhne 2027"] })]);
   assert.equal(result.hits.length, 1);
   const issue = toIssue(entry, result);
-  assert.equal(issue.title, "Yeni ücret tablosu: ind-waeschereien-chemischputzereien-u-faerbereien (arb) 2027-07-01");
-  assert.match(issue.body, /gültig ab 1\.7\.2027/);
+  assert.equal(issue.title, "Sözleşme güncellendi: friseure (arb) 2027-03-15");
+  assert.match(issue.body, /Löhne 2027/);
+  assert.match(issue.body, /kollektivvertrag\.at/);
 });
 
-test("checkEntry is quiet when nothing newer exists", async () => {
-  const fetcher = async (url) => url.includes("example.test")
-    ? { ok: true, status: 200, text: PAGE.replace(/1\.7\.2027/g, "1.7.2025") }
-    : { ok: false, status: 404, text: "" };
-  assert.equal((await checkEntry(entry, fetcher)).hits.length, 0);
+test("kaynaklar: içerik dosyalarında wko.at bağlantısı yok (işçi tarafı kaynakları)", () => {
+  const dir = fileURLToPath(new URL("../content", import.meta.url));
+  const bad = [];
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+    const txt = fs.readFileSync(path.join(dir, f), "utf8");
+    if (/https?:\/\/[^"\s]*wko\.at/.test(txt)) bad.push(f);
+  }
+  assert.deepEqual(bad, []);
 });
