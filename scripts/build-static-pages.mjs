@@ -73,7 +73,7 @@ function page({ lang, title, description, path, alternates, body }) {
   const others = alternates.filter(([code]) => code !== lang)
     .map(([code, href]) => `<a href="${esc("../../" + href)}" hreflang="${HREFLANG[code]}" lang="${HREFLANG[code]}">${esc(NAMES[code])}</a>`).join(" · ");
   return `<!DOCTYPE html>
-<html lang="${HREFLANG[lang]}">
+<html lang="${HREFLANG[lang]}" dir="${LANGUAGES[lang].dir || "ltr"}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">

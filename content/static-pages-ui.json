@@ -108,6 +108,30 @@
     "sections": "Sections",
     "disclaimer": "Volunteer project; not legal advice. The agreement text is binding. For questions, contact the Chamber of Labour (AK) or your union."
   },
+  "fa": {
+    "topicsTitle": "قراردادهای دسته‌جمعی بر اساس موضوع",
+    "topicsIntro": "پیدا کنید کدام قرارداد دسته‌جمعی اتریش (Kollektivvertrag) کدام موضوع را در بر دارد.",
+    "topicIntro": "{count} قرارداد دسته‌جمعی موضوع «{label}» را در بر دارند. نام بخش‌ها عنوان‌های آلمانی خود قرارداد هستند؛ لینک همان بخش را در kollektivvertrag.at باز می‌کند.",
+    "guidesTitle": "رهنما",
+    "openApp": "باز کردن در برنامه",
+    "searchCatalog": "جستجوی قراردادها",
+    "allTopics": "همهٔ موضوع‌ها",
+    "otherLanguages": "زبان‌های دیگر",
+    "sections": "بخش‌ها",
+    "disclaimer": "پروژهٔ داوطلبانه؛ مشورهٔ حقوقی نیست. متن قرارداد الزام‌آور است. برای سؤال‌ها با Arbeiterkammer (AK) یا اتحادیهٔ کارگری خود تماس بگیرید."
+  },
+  "ar": {
+    "topicsTitle": "عقود العمل الجماعية حسب الموضوع",
+    "topicsIntro": "اعرف أي عقد عمل جماعي نمساوي (Kollektivvertrag) يغطي أي موضوع.",
+    "topicIntro": "{count} من عقود العمل الجماعية تغطي «{label}». أسماء الأقسام هي العناوين الألمانية في العقد؛ الرابط يفتح هذا القسم على kollektivvertrag.at.",
+    "guidesTitle": "الدليل",
+    "openApp": "افتح في التطبيق",
+    "searchCatalog": "ابحث في العقود",
+    "allTopics": "كل المواضيع",
+    "otherLanguages": "لغات أخرى",
+    "sections": "الأقسام",
+    "disclaimer": "مشروع تطوعي؛ ليس استشارة قانونية. نص العقد هو الملزم. للأسئلة، تواصل مع غرفة العمال (AK) أو نقابتك."
+  },
   "de-simple": {
     "topicsTitle": "Kollektivverträge nach Themen",
     "topicsIntro": "Hier findest du: Welcher österreichische Kollektivvertrag regelt welches Thema?",

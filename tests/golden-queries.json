@@ -1272,6 +1272,78 @@
       "expect": [
         "wages"
       ]
+    },
+    {
+      "q": "إجازة أمومة",
+      "expect": [
+        "maternity"
+      ]
+    },
+    {
+      "q": "فصلوني",
+      "expect": [
+        "termination"
+      ]
+    },
+    {
+      "q": "ساعات اضافية",
+      "expect": [
+        "overtime"
+      ]
+    },
+    {
+      "q": "اجازه مرضيه",
+      "expect": [
+        "sick_leave"
+      ]
+    },
+    {
+      "q": "الراتب الثالث عشر",
+      "expect": [
+        "bonus"
+      ]
+    },
+    {
+      "q": "راتب",
+      "expect": [
+        "wages"
+      ]
+    },
+    {
+      "q": "اخراج",
+      "expect": [
+        "termination"
+      ]
+    },
+    {
+      "q": "اضافه‌کاری",
+      "expect": [
+        "overtime"
+      ]
+    },
+    {
+      "q": "اضافه کاری",
+      "expect": [
+        "overtime"
+      ]
+    },
+    {
+      "q": "مرخصی استعلاجی",
+      "expect": [
+        "sick_leave"
+      ]
+    },
+    {
+      "q": "حقوق سیزدهم",
+      "expect": [
+        "bonus"
+      ]
+    },
+    {
+      "q": "مالیات",
+      "expect": [
+        "tax_payslip"
+      ]
     }
   ],
   "topics": {

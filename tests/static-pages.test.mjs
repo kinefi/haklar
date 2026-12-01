@@ -25,7 +25,9 @@ test("every language gets a topic index, topic pages and guide pages", () => {
 
 test("topic pages carry lang, canonical, hreflang and app links", () => {
   const html = readFileSync(join(out, "topics", "tr", "termination.html"), "utf8");
-  assert.match(html, /<html lang="tr">/);
+  assert.match(html, /<html lang="tr" dir="ltr">/);
+  assert.match(readFileSync(join(out, "topics", "ar", "termination.html"), "utf8"), /<html lang="ar" dir="rtl">/);
+  assert.match(readFileSync(join(out, "topics", "fa", "index.html"), "utf8"), /<html lang="fa" dir="rtl">/);
   assert.match(html, /rel="canonical" href="https:\/\/kinefi\.github\.io\/haklar\/topics\/tr\/termination\.html"/);
   assert.equal((html.match(/hreflang=/g) || []).length >= 9 + 8, true);
   assert.match(html, /collective-agreements\.html\?lang=tr&amp;q=/);

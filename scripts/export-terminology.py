@@ -26,6 +26,8 @@ LANGUAGE_FILES = {
     "sk": ("Slovenčina", ["sk"]),
     "bg": ("Български", ["bg"]),
     "uk": ("Українська", ["uk"]),
+    "ar": ("العربية", ["ar"]),
+    "fa": ("فارسی", ["fa"]),
     "en": ("English", ["en"]),
     "de": ("Deutsch", ["de"]),
 }

@@ -19,6 +19,8 @@
     pl: { name: "Polski", short: "PL", html: "pl", locale: "pl-PL", error: "Nie udało się wczytać treści po polsku. Odśwież stronę.", unreviewed: "To tłumaczenie powstało maszynowo i nie zostało jeszcze sprawdzone przez rodzimego użytkownika języka. W razie wątpliwości zajrzyj do wersji niemieckiej lub angielskiej." },
     bg: { name: "Български", short: "BG", html: "bg", locale: "bg-BG", error: "Съдържанието на български не можа да се зареди. Презареди страницата.", unreviewed: "Този превод е машинен и още не е проверен от носител на езика. Ако се съмняваш, виж немската или английската версия." },
     uk: { name: "Українська", short: "UK", html: "uk", locale: "uk-UA", error: "Не вдалося завантажити вміст українською. Онови сторінку.", unreviewed: "Цей переклад зроблено машинно, і його ще не перевірив носій мови. Якщо сумніваєшся, подивись німецьку або англійську версію." },
+    ar: { name: "العربية", short: "AR", html: "ar", dir: "rtl", locale: "ar-u-nu-latn", error: "تعذّر تحميل المحتوى بالعربية. أعد تحميل الصفحة.", unreviewed: "هذه الترجمة آلية ولم يراجعها بعد متحدث أصلي باللغة. إذا كان لديك شك، راجع النسخة الألمانية أو الإنجليزية." },
+    fa: { name: "فارسی", short: "FA", html: "fa", dir: "rtl", locale: "fa-u-ca-gregory-nu-latn", error: "محتوای فارسی بارگذاری نشد. صفحه را دوباره باز کنید.", unreviewed: "این ترجمه ماشینی است و هنوز یک فارسی‌زبان آن را بررسی نکرده است. اگر مطمئن نیستید، نسخهٔ آلمانی یا انگلیسی را ببینید." },
     de: { name: "Deutsch", short: "DE", html: "de", locale: "de-AT", error: "Deutsche Inhalte konnten nicht geladen werden. Bitte laden Sie die Seite neu." },
     // Einfache Sprache (A2/B1); arama "de" terimlerini kullanır. Tarayıcı dili "de" ise standart Almanca seçilir.
     "de-simple": { name: "Einfaches Deutsch", short: "DE+", html: "de", locale: "de-AT", error: "Die Seite konnte nicht laden. Lade die Seite neu.", unreviewed: "Diesen Text hat eine Maschine in einfache Sprache übertragen. Ein Mensch hat ihn noch nicht geprüft. Im Zweifel lies die normale deutsche Version." },
@@ -29,8 +31,17 @@
 
   // Diyakritikleri atar, küçük harfe çevirir ve NFD'ye çözülmeyen harfleri katlar (ß, ı, đ ...).
   const FOLD_MAP = { "ß": "ss", "ı": "i", "đ": "dj", "ł": "l", "ø": "o", "æ": "ae", "œ": "oe" };
+  // Arap alfabesi: Arapça ve Farsça yazım farkları tek biçime (ي/ى→ی, ك→ک, أ/إ/آ→ا, ة→ه), Arap-Hint ve Farsça rakamlar → 0-9,
+  // tatvil silinir, ZWNJ (می‌شود) boşluk olur. scripts/build-search-index.py aynı kuralı uygular.
+  const ARABIC_FOLD = { "ي": "ی", "ى": "ی", "ئ": "ی", "ك": "ک", "أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ة": "ه", "ؤ": "و", "ـ": "", "\u200c": " " };
+  function foldArabic(text) {
+    return text
+      .replace(/[يىئكأإآٱةؤـ\u200c]/g, (ch) => ARABIC_FOLD[ch])
+      .replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+      .replace(/[\u06f0-\u06f9]/g, (d) => String(d.charCodeAt(0) - 0x06f0));
+  }
   function normalize(value) {
-    return String(value ?? "")
+    return foldArabic(String(value ?? ""))
       .normalize("NFD")
       .replace(/\p{Diacritic}/gu, "")
       .toLowerCase()
@@ -41,7 +52,7 @@
   // "Annelik, izni!" -> "annelik izni" (a-z0-9 ve Kiril sözcükleri, tek boşlukla).
   // Ukraynaca kesme işareti sözcüğün parçasıdır: "м’ясник" -> "мясник".
   function words(value) {
-    return normalize(value).replace(/['’ʼ]/g, "").replace(/[^a-z0-9\u0400-\u04ff]+/g, " ").trim();
+    return normalize(value).replace(/['’ʼ]/g, "").replace(/[^a-z0-9\u0400-\u04ff\u0621-\u064a\u066e-\u06d3]+/g, " ").trim();
   }
 
   // ---- JSON yükleme (önbellekli, hata olunca yeniden denenebilir) ----
@@ -151,7 +162,7 @@
   }
 
   // ---- KV konu başlıkları ----
-  // Konu bağlantısı: kaynak konu kimliği verdiyse sözleşmenin o bölümü (topic-id), yoksa sözleşmenin başı.
+  // Konu bağlantısı: tam metin bölüm kimliği varsa volltext sayfasında o bölüm, yoksa sözleşmenin başı.
   function topicUrl(agreementUrl, topicId) {
     if (topicId === undefined || topicId === null || !agreementUrl) return agreementUrl;
     try {
@@ -166,8 +177,9 @@
         target.searchParams.set("slice-id", id);
         return target.toString();
       }
-      url.searchParams.set("topic-id", id);
-      return url.toString();
+      // Konu kimliği UUID ise bağlantı sözleşmenin başına gider: kollektivvertrag.at bölümleri kapalı açar ve
+      // topic-id ile belirli bir bölüme gitmez (2026-11 kontrolü). Bölüm adı bağlantı metninde kalır.
+      return agreementUrl;
     } catch (error) {
       return agreementUrl;
     }

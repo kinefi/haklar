@@ -304,6 +304,7 @@
     Object.assign(state, { language, content, icons, taxBundle, cardMeta: cardMeta.reviewed || {}, shared: shared[language] || shared.en });
 
     document.documentElement.lang = LANGUAGES[language].html;
+    document.documentElement.dir = LANGUAGES[language].dir || "ltr";
     document.title = `${content.title} · ${content.brand}`;
     languagesEl.setAttribute("aria-label", content.languageLabel);
     document.querySelector(".brand").setAttribute("aria-label", content.brand);

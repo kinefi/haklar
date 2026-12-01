@@ -380,6 +380,7 @@ function setLanguage(language) {
   currentLanguage = language;
   const ui = translations[language];
   document.documentElement.lang = languages[language].html;
+  document.documentElement.dir = languages[language].dir || "ltr";
   document.title = `${ui.pageTitle} · ${ui.brand}`;
   document.querySelector(".brand").setAttribute("aria-label", ui.brand);
   languageNav.setAttribute("aria-label", ui.languageLabel);

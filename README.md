@@ -3,7 +3,7 @@
 
 # Avusturya İşçi Hakları Rehberi
 
-Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, Hırvatça, Sırpça (Latin alfabesi), Boşnakça, Arnavutça, Romence, Macarca, Slovence, Slovakça, Lehçe, Bulgarca, Ukraynaca, Almanca, Basit Almanca (Einfache Sprache) ve İngilizce içerir (15 dil). Dil listesi tek yerde: `assets/common.js` → `LANGUAGES`. İlk dil tarayıcı ayarına göre seçilir; kullanıcı tercihi sonraki sayfalarda korunur. Konu kartlarını açarak kısa özetleri ve ilgili kaynakları görebilirsiniz.
+Avusturya'da çalışanlar için sade ve çok dilli bir hak rehberi. Türkçe, Hırvatça, Sırpça (Latin alfabesi), Boşnakça, Arnavutça, Romence, Macarca, Slovence, Slovakça, Lehçe, Bulgarca, Ukraynaca, Arapça, Farsça, Almanca, Basit Almanca (Einfache Sprache) ve İngilizce içerir (17 dil; Arapça ve Farsça sağdan sola). Dil listesi tek yerde: `assets/common.js` → `LANGUAGES`. İlk dil tarayıcı ayarına göre seçilir; kullanıcı tercihi sonraki sayfalarda korunur. Konu kartlarını açarak kısa özetleri ve ilgili kaynakları görebilirsiniz.
 
 ## Özellikler
 
@@ -69,6 +69,8 @@ node --test tests/*.test.mjs              # altın sorgular dahil tüm testler
 4. `assets/common.js` → `LANGUAGES`'a girdiyi ekleyin (ana dili konuşan biri kontrol edene kadar `unreviewed` notuyla), `sw.js` PRECACHE'e `content/<kod>.json`, `tests/languages.mjs` → `TERM_LANGUAGES`'a terim anahtarını; `tests/golden-queries.json`'a birkaç örnek arama.
 5. `scripts/build-data.sh && node --test tests/*.test.mjs`.
 
+Sağdan sola yazılan diller için girdiye `dir: "rtl"` ekleyin; stiller mantıksal özellikler (`padding-inline-start` gibi) kullandığı için sayfa kendiliğinden döner. Yeni CSS'te `left/right` yerine bunları kullanın. Arap alfabesinde arama, Arapça ve Farsça yazım farklarını tek biçime indirir (`foldArabic`, `assets/common.js` ve `scripts/build-search-index.py`).
+
 Kontrol edilmemiş çevirilerde (`unreviewed`) sayfada kısa bir uyarı görünür; dil kontrol edilince alanı silin.
 
 `python3 scripts/export-terminology.py` her dil için `docs/terminology-review/<dil>.md` dosyası üretir (Hırvatça, Sırpça ve Boşnakça tek dosyada). Dosyayı o dili konuşan bir gönüllüye verin; düzeltmeler `content/concepts.json`'a işlenir ve testler çalıştırılır.
@@ -109,7 +111,7 @@ Bir gönüllü rakamları kaynakla karşılaştırınca `checkedAt`'i günceller
 
 ## Meslek adları
 
-`content/job-aliases.json` meslek adlarını (dil anahtarları: de, tr, sh, ro, hu, sl, en, sq, pl, sk, bg, uk; Basit Almanca `de` terimlerini kullanır) sözleşme gruplarına (`groupId`) bağlar. Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme en üste çıkar. Yalnızca o sektöre özgü kelimeler ekleyin; testler (`tests/search.test.mjs`) her `groupId`'nin katalogda var olduğunu ve örnek sorguları denetler.
+`content/job-aliases.json` meslek adlarını (dil anahtarları: de, tr, sh, ro, hu, sl, en, sq, pl, sk, bg, uk, ar, fa; Basit Almanca `de` terimlerini kullanır) sözleşme gruplarına (`groupId`) bağlar. Sorguda bu ifadelerden biri tam kelime olarak geçerse sözleşme en üste çıkar. Yalnızca o sektöre özgü kelimeler ekleyin; testler (`tests/search.test.mjs`) her `groupId`'nin katalogda var olduğunu ve örnek sorguları denetler.
 
 ## Yeni ücret tablosu uyarısı ve rakam önerileri
 

@@ -3,6 +3,19 @@
 Bu projedeki tüm önemli değişiklikler bu dosyada belgelenmektedir.
 Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) standardını temel alır.
 
+## [1.13.0] - 2026-12-01
+
+### Added
+- **Arapça (ar) ve Farsça (fa):** rehber, arayüz, önemli rakamlar, şirket notları, statik sayfalar ve arama sözlüğü. Farsça, Afgan Dari konuşanların da rahat anlayacağı ortak bir dille yazıldı. Makine çevirisi; ana dili konuşan biri kontrol edene kadar uyarı notu görünür.
+- **Sağdan sola düzen:** sayfa `dir="rtl"` ile döner (statik sayfalar dahil); stiller mantıksal CSS özelliklerine geçti.
+- **Arap alfabesinde arama:** ي/ی, ك/ک, أ/إ/آ/ا, ة/ه yazım farkları ve Arap-Hint/Farsça rakamlar tek biçime indirilir; Farsçadaki yarım boşluk (ZWNJ) boşluk sayılır. 12 yeni altın sorgu (toplam 217).
+
+### Changed
+- KV bölüm bağlantıları artık sözleşme sayfasının başını açıyor: kollektivvertrag.at bölümleri kapalı açıyor ve `topic-id` ile bölüme gitmiyor. Bölüm adı bağlantı metninde kalıyor.
+
+### Fixed
+- Telefonda sözleşme bulucunun seçim kutuları kartın kenarından taşıyordu.
+
 ## [1.12.0] - 2026-11-30
 
 ### Added

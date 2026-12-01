@@ -35,6 +35,10 @@ OUTPUT_INDEX_PATH = CONTENT_DIR / "search-index.json"
 CONCEPTS_PATH = CONTENT_DIR / "concepts.json"
 GERMAN_DIGRAPHS = {"ä": "ae", "ö": "oe", "ü": "ue", "Ä": "Ae", "Ö": "Oe", "Ü": "Ue"}
 FOLD_MAP = {"ß": "ss", "ı": "i", "đ": "dj", "ł": "l", "ø": "o", "æ": "ae", "œ": "oe"}
+# Mirrors ARABIC_FOLD/foldArabic in assets/common.js.
+ARABIC_FOLD = {"ي": "ی", "ى": "ی", "ئ": "ی", "ك": "ک", "أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ة": "ه", "ؤ": "و", "ـ": "", "\u200c": " "}
+ARABIC_FOLD.update({chr(0x0660 + i): str(i) for i in range(10)})
+ARABIC_FOLD.update({chr(0x06F0 + i): str(i) for i in range(10)})
 
 STOPWORDS = {
     "der", "die", "das", "und", "oder", "fur", "fuer", "mit", "von", "zu", "im", "in", "am", "an",
@@ -49,14 +53,15 @@ STOPWORDS = {
 
 def normalize_text(text: str) -> str:
     """Mirrors `normalize()` in assets/common.js (diacritics stripped, lowercase, folded letters)."""
-    text = unicodedata.normalize("NFD", text or "")
+    text = "".join(ARABIC_FOLD.get(ch, ch) for ch in (text or ""))
+    text = unicodedata.normalize("NFD", text)
     text = "".join(ch for ch in text if unicodedata.category(ch) != "Mn").lower()
     return "".join(FOLD_MAP.get(ch, ch) for ch in text).strip()
 
 
 def words(text: str) -> str:
     """Mirrors `words()` in assets/common.js: 'Annelik, izni!' -> 'annelik izni'."""
-    return re.sub(r"[^a-z0-9\u0400-\u04ff]+", " ", re.sub(r"['’ʼ]", "", normalize_text(text))).strip()
+    return re.sub(r"[^a-z0-9\u0400-\u04ff\u0621-\u064a\u066e-\u06d3]+", " ", re.sub(r"['’ʼ]", "", normalize_text(text))).strip()
 
 
 def term_variants(raw: str) -> set[str]:
@@ -126,7 +131,7 @@ def term_matches(padded: str, term: str, concept_id: str, index: ConceptIndex) -
 
 def tokenize(text: str) -> list[str]:
     norm = normalize_text(text)
-    raw_tokens = re.findall(r"[a-z0-9\u0400-\u04ff]{2,}", re.sub(r"['’ʼ]", "", norm))
+    raw_tokens = re.findall(r"[a-z0-9\u0400-\u04ff\u0621-\u064a\u066e-\u06d3]{2,}", re.sub(r"['’ʼ]", "", norm))
     return [t for t in raw_tokens if t not in STOPWORDS]
 
 

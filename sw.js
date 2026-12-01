@@ -33,6 +33,8 @@ const PRECACHE = [
   "content/de.json",
   "content/employer-kv.json",
   "content/en.json",
+  "content/fa.json",
+  "content/ar.json",
   "content/de-simple.json",
   "content/sk.json",
   "content/bg.json",

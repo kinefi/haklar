@@ -24,6 +24,8 @@
         "sl": "Odpoved",
         "de": "Kündigung",
         "en": "Dismissal and notice",
+        "fa": "اخراج و مهلت اطلاع فسخ",
+        "ar": "الفصل ومهلة الإنذار",
         "de-simple": "Kündigung",
         "sk": "Výpoveď a výpovedná lehota",
         "bg": "Уволнение и предизвестие",
@@ -119,6 +121,34 @@
           "notice period",
           "end of employment"
         ],
+        "fa": [
+          "اخراج",
+          "اخراجم کردند",
+          "اخراج از کار",
+          "فسخ قرارداد",
+          "لغو قرارداد",
+          "استعفا",
+          "استعفا دادن",
+          "مهلت فسخ",
+          "مهلت اطلاع قبلی",
+          "بیکار شدم",
+          "منفک شدن",
+          "انفکاک"
+        ],
+        "ar": [
+          "فصل",
+          "فصلوني",
+          "طردوني",
+          "انطردت",
+          "إنهاء العقد",
+          "فسخ العقد",
+          "استقالة",
+          "استقلت",
+          "مدة الإشعار",
+          "فترة الإنذار",
+          "تسريح",
+          "إنهاء الخدمة"
+        ],
         "sk": [
           "výpoveď",
           "dostal som výpoveď",
@@ -207,6 +237,8 @@
         "sl": "Odpravnina (Abfertigung)",
         "de": "Abfertigung",
         "en": "Severance pay (Abfertigung)",
+        "fa": "حق پایان خدمت (Abfertigung)",
+        "ar": "مكافأة نهاية الخدمة (Abfertigung)",
         "de-simple": "Abfertigung",
         "sk": "Odchodné (Abfertigung)",
         "bg": "Обезщетение при напускане (Abfertigung)",
@@ -272,6 +304,25 @@
           "pension fund",
           "redundancy pay",
           "end of service pay"
+        ],
+        "fa": [
+          "پایان خدمت",
+          "حق پایان خدمت",
+          "سنوات",
+          "حق سنوات",
+          "مزایای پایان کار",
+          "پاداش پایان خدمت",
+          "صندوق سنوات",
+          "خسارت اخراج"
+        ],
+        "ar": [
+          "تعويض نهاية الخدمة",
+          "مكافأة نهاية الخدمة",
+          "تعويض الفصل",
+          "تعويض الصرف",
+          "صندوق التقاعد المهني",
+          "حقوق نهاية الخدمة",
+          "تعويض التسريح"
         ],
         "sk": [
           "odstupné",
@@ -345,6 +396,8 @@
         "sl": "13. in 14. plača",
         "de": "Sonderzahlungen",
         "en": "13th and 14th salary",
+        "fa": "معاش سیزدهم و چهاردهم",
+        "ar": "الراتب الثالث عشر والرابع عشر",
         "de-simple": "Sonderzahlungen",
         "sk": "13. a 14. plat",
         "bg": "13-та и 14-та заплата",
@@ -465,6 +518,29 @@
           "special payment",
           "special payments"
         ],
+        "fa": [
+          "حقوق سیزدهم",
+          "حقوق چهاردهم",
+          "معاش سیزدهم",
+          "معاش چهاردهم",
+          "عیدی",
+          "پاداش",
+          "پول کریسمس",
+          "پول مرخصی",
+          "پرداخت ویژه",
+          "پاداش سالانه"
+        ],
+        "ar": [
+          "الراتب الثالث عشر",
+          "الراتب الرابع عشر",
+          "راتب ١٣",
+          "راتب ١٤",
+          "معاش ١٣",
+          "مكافأة عيد الميلاد",
+          "بدل إجازة",
+          "منحة سنوية",
+          "علاوة الصيف"
+        ],
         "sk": [
           "13. plat",
           "14. plat",
@@ -550,6 +626,8 @@
         "sl": "Plača in plačne tabele",
         "de": "Löhne und Gehälter",
         "en": "Pay and pay tables",
+        "fa": "معاش و جدول‌های معاش",
+        "ar": "الأجر وجداول الأجور",
         "de-simple": "Lohn und Gehalt",
         "sk": "Mzda a mzdové tabuľky",
         "bg": "Заплата и таблици на заплатите",
@@ -666,6 +744,31 @@
           "commission",
           "sales commission"
         ],
+        "fa": [
+          "حقوق",
+          "معاش",
+          "مزد",
+          "دستمزد",
+          "حداقل حقوق",
+          "حداقل دستمزد",
+          "حداقل معاش",
+          "حقوق پایه",
+          "معاش ماهانه",
+          "جدول حقوق",
+          "تنخواه"
+        ],
+        "ar": [
+          "راتب",
+          "معاش",
+          "أجرة",
+          "الحد الأدنى للأجور",
+          "أقل راتب",
+          "أجر بالساعة",
+          "الراتب الشهري",
+          "سلم الرواتب",
+          "الراتب الأساسي",
+          "كم الراتب"
+        ],
         "sk": [
           "minimálna mzda",
           "hrubá mzda",
@@ -754,6 +857,8 @@
         "sl": "Delovni čas",
         "de": "Arbeitszeit",
         "en": "Working hours",
+        "fa": "ساعات کار",
+        "ar": "ساعات العمل",
         "de-simple": "Arbeitszeit",
         "sk": "Pracovný čas",
         "bg": "Работно време",
@@ -838,6 +943,27 @@
           "hours of work",
           "four-day week"
         ],
+        "fa": [
+          "ساعات کاری",
+          "ساعت کار",
+          "تمام وقت",
+          "ساعت کاری هفتگی",
+          "برنامه کاری",
+          "ساعت کار شناور",
+          "وقت کاری",
+          "ساعات کار روزانه"
+        ],
+        "ar": [
+          "ساعات العمل",
+          "دوام",
+          "دوام كامل",
+          "ساعات الدوام",
+          "ساعات أسبوعية",
+          "جدول الدوام",
+          "تسجيل الساعات",
+          "أوقات الدوام",
+          "دوام مرن"
+        ],
         "sk": [
           "pracovný čas",
           "pracovná doba",
@@ -919,6 +1045,8 @@
         "sl": "Letni dopust",
         "de": "Urlaub",
         "en": "Annual leave",
+        "fa": "رخصتی سالانه",
+        "ar": "الإجازة السنوية",
         "de-simple": "Urlaub",
         "sk": "Dovolenka",
         "bg": "Годишен отпуск",
@@ -987,6 +1115,26 @@
           "time off",
           "days off",
           "unused leave"
+        ],
+        "fa": [
+          "مرخصی",
+          "مرخصی سالانه",
+          "رخصتی",
+          "تعطیلات",
+          "روزهای مرخصی",
+          "مرخصی با حقوق",
+          "مرخصی باقیمانده",
+          "چند روز مرخصی"
+        ],
+        "ar": [
+          "إجازة سنوية",
+          "عطلة",
+          "فرصة",
+          "أيام إجازة",
+          "إجازة مدفوعة",
+          "رصيد الإجازات",
+          "إجازة الصيف",
+          "كم يوم إجازة"
         ],
         "sk": [
           "dovolenka",
@@ -1068,6 +1216,8 @@
         "sl": "Bolniška in nadomestilo",
         "de": "Krankenstand und Entgeltfortzahlung",
         "en": "Sick leave and sick pay",
+        "fa": "رخصتی مریضی و معاش دوران مریضی",
+        "ar": "الإجازة المرضية والأجر أثناء المرض",
         "de-simple": "Krankenstand und Lohn bei Krankheit",
         "sk": "PN a náhrada mzdy počas choroby",
         "bg": "Болнични и заплащане при болест",
@@ -1151,6 +1301,31 @@
           "medical certificate",
           "sick pay",
           "health insurance"
+        ],
+        "fa": [
+          "مرخصی استعلاجی",
+          "مریضی",
+          "بیماری",
+          "مریض شدم",
+          "رخصتی مریضی",
+          "گواهی پزشکی",
+          "تصدیق داکتر",
+          "دکتر",
+          "داکتر",
+          "استعلاجی",
+          "حقوق دوران بیماری"
+        ],
+        "ar": [
+          "إجازة مرضية",
+          "مرض",
+          "مريض",
+          "مرضت",
+          "تقرير طبي",
+          "ورقة الدكتور",
+          "طبيب",
+          "دكتور",
+          "راتب المرض",
+          "التأمين الصحي"
         ],
         "sk": [
           "práceneschopnosť",
@@ -1237,6 +1412,8 @@
         "sl": "Varstvo materinstva",
         "de": "Mutterschutz",
         "en": "Maternity protection",
+        "fa": "حمایت از مادر",
+        "ar": "حماية الأمومة",
         "de-simple": "Mutterschutz",
         "sk": "Ochrana matiek (Mutterschutz)",
         "bg": "Защита при майчинство",
@@ -1356,6 +1533,30 @@
           "mother",
           "expecting"
         ],
+        "fa": [
+          "مرخصی زایمان",
+          "زایمان",
+          "بارداری",
+          "حاملگی",
+          "باردار",
+          "حامله",
+          "رخصتی ولادت",
+          "ولادت",
+          "حمایت از مادر",
+          "حقوق زایمان"
+        ],
+        "ar": [
+          "إجازة أمومة",
+          "أمومة",
+          "حمل",
+          "حامل",
+          "ولادة",
+          "حماية الأمومة",
+          "المرأة الحامل",
+          "راتب الأمومة",
+          "إجازة الولادة",
+          "إجازة الأمومة"
+        ],
         "sk": [
           "materská dovolenka",
           "materská",
@@ -1440,6 +1641,8 @@
         "sl": "Starševski dopust (Karenz)",
         "de": "Karenz und Elternteilzeit",
         "en": "Parental leave (Karenz)",
+        "fa": "رخصتی والدین (Karenz)",
+        "ar": "إجازة الوالدين (Karenz)",
         "de-simple": "Karenz und Elternteilzeit",
         "sk": "Rodičovská dovolenka (Karenz)",
         "bg": "Отпуск за отглеждане на дете (Karenz)",
@@ -1552,6 +1755,26 @@
           "child",
           "children"
         ],
+        "fa": [
+          "مرخصی والدین",
+          "مرخصی پدر",
+          "مرخصی پدری",
+          "مرخصی مراقبت از کودک",
+          "کمک هزینه کودک",
+          "پول اولاد",
+          "نیمه وقت والدین",
+          "رخصتی والدین"
+        ],
+        "ar": [
+          "إجازة والدية",
+          "إجازة الأبوة",
+          "إجازة رعاية الطفل",
+          "بدل رعاية الطفل",
+          "مخصصات الأطفال",
+          "المساعدة العائلية",
+          "دوام جزئي للوالدين",
+          "إجازة تربية الطفل"
+        ],
         "sk": [
           "rodičovská dovolenka",
           "rodičovský príspevok",
@@ -1632,6 +1855,8 @@
         "sl": "Davek in plačilna lista",
         "de": "Steuer und Lohnzettel",
         "en": "Tax and payslip",
+        "fa": "مالیات و فیش معاش",
+        "ar": "الضريبة وقسيمة الراتب",
         "de-simple": "Steuer und Lohnzettel",
         "sk": "Dane a výplatná páska",
         "bg": "Данъци и фиш за заплата",
@@ -1746,6 +1971,30 @@
           "commuter allowance",
           "tax credit"
         ],
+        "fa": [
+          "مالیات",
+          "مالیات بر درآمد",
+          "پله مالیاتی",
+          "نرخ مالیات",
+          "فیش حقوقی",
+          "برگه حقوق",
+          "صورت حساب معاش",
+          "کسر مالیات",
+          "بازگشت مالیات",
+          "اظهارنامه مالیاتی"
+        ],
+        "ar": [
+          "ضريبة",
+          "ضريبة الدخل",
+          "ضرائب",
+          "شرائح الضريبة",
+          "نسبة الضريبة",
+          "قسيمة الراتب",
+          "كشف الراتب",
+          "ورقة الراتب",
+          "استرداد الضريبة",
+          "ضريبة الأجور"
+        ],
         "sk": [
           "daň",
           "daň z príjmu",
@@ -1830,6 +2079,8 @@
         "sl": "Delovna obleka in oprema",
         "de": "Arbeitskleidung und Arbeitsmittel",
         "en": "Work clothing and equipment",
+        "fa": "لباس و وسایل کار",
+        "ar": "ملابس ومعدات العمل",
         "de-simple": "Arbeitskleidung und Arbeitsmittel",
         "sk": "Pracovné oblečenie a pomôcky",
         "bg": "Работно облекло и екипировка",
@@ -1910,6 +2161,25 @@
           "changing time",
           "work shoes",
           "dress code"
+        ],
+        "fa": [
+          "لباس کار",
+          "یونیفرم",
+          "لباس متحدالشکل",
+          "لباس ایمنی",
+          "کفش کار",
+          "وقت تعویض لباس",
+          "شستن لباس کار",
+          "لباس محافظ"
+        ],
+        "ar": [
+          "ملابس العمل",
+          "لباس العمل",
+          "زي موحد",
+          "يونيفورم",
+          "ملابس واقية",
+          "حذاء العمل",
+          "وقت تبديل الملابس"
         ],
         "sk": [
           "pracovné oblečenie",
@@ -1992,6 +2262,8 @@
         "sl": "Pogodba o zaposlitvi in začetek dela",
         "de": "Dienstvertrag und Arbeitsbeginn",
         "en": "Employment contract and starting work",
+        "fa": "قرارداد کار و شروع کار",
+        "ar": "عقد العمل وبدء العمل",
         "de-simple": "Dienstvertrag und Arbeitsbeginn",
         "sk": "Pracovná zmluva a nástup do práce",
         "bg": "Трудов договор и започване на работа",
@@ -2077,6 +2349,29 @@
           "job interview",
           "starting a job"
         ],
+        "fa": [
+          "قرارداد کار",
+          "قرارداد کاری",
+          "قرارداد استخدام",
+          "دوره آزمایشی",
+          "ماه آزمایشی",
+          "قرارداد موقت",
+          "قرارداد مدت دار",
+          "استخدام",
+          "شروع کار",
+          "قرارداد"
+        ],
+        "ar": [
+          "عقد عمل",
+          "عقد العمل",
+          "فترة التجربة",
+          "فترة اختبار",
+          "عقد محدد المدة",
+          "عقد مؤقت",
+          "التسجيل في التأمين",
+          "توظيف",
+          "تعيين"
+        ],
         "sk": [
           "pracovná zmluva",
           "zmluva o práci",
@@ -2156,6 +2451,8 @@
         "sl": "Svet delavcev in sindikat",
         "de": "Betriebsrat und Gewerkschaft",
         "en": "Works council and union",
+        "fa": "شورای کارکنان و اتحادیهٔ کارگری",
+        "ar": "مجلس العمال والنقابة",
         "de-simple": "Betriebsrat und Gewerkschaft",
         "sk": "Závodná rada a odbory",
         "bg": "Работнически съвет и синдикат",
@@ -2226,6 +2523,25 @@
           "chamber of labour",
           "legal protection",
           "employee representative"
+        ],
+        "fa": [
+          "شورای کارگری",
+          "اتحادیه",
+          "اتحادیه کارگری",
+          "سندیکا",
+          "اتاق کار",
+          "نماینده کارگران",
+          "شورای کارمندان",
+          "حمایت حقوقی"
+        ],
+        "ar": [
+          "مجلس العمال",
+          "نقابة",
+          "نقابة العمال",
+          "غرفة العمل",
+          "ممثل العمال",
+          "حماية قانونية",
+          "اتحاد العمال"
         ],
         "sk": [
           "závodná rada",
@@ -2305,6 +2621,8 @@
         "sl": "Nesreča pri delu, zdravje in varnost",
         "de": "Arbeitsunfall und Arbeitnehmerschutz",
         "en": "Work accidents, health and safety",
+        "fa": "حوادث کاری، صحت و ایمنی",
+        "ar": "حوادث العمل والصحة والسلامة",
         "de-simple": "Arbeitsunfall und Schutz bei der Arbeit",
         "sk": "Pracovné úrazy a bezpečnosť pri práci",
         "bg": "Трудови злополуки, здраве и безопасност",
@@ -2391,6 +2709,27 @@
           "mental health at work",
           "occupational health"
         ],
+        "fa": [
+          "حادثه کار",
+          "حادثه کاری",
+          "حادثه در محل کار",
+          "بیماری شغلی",
+          "ایمنی کار",
+          "ایمنی محل کار",
+          "حادثه در راه کار",
+          "زخمی شدن سر کار",
+          "بازرسی کار"
+        ],
+        "ar": [
+          "حادث عمل",
+          "إصابة عمل",
+          "انصبت بالشغل",
+          "مرض مهني",
+          "السلامة المهنية",
+          "مفتشية العمل",
+          "تأمين الحوادث",
+          "الصحة النفسية في العمل"
+        ],
         "sk": [
           "pracovný úraz",
           "úraz v práci",
@@ -2470,6 +2809,8 @@
         "sl": "Potni stroški",
         "de": "Reisekosten",
         "en": "Travel expenses",
+        "fa": "هزینه‌های سفر",
+        "ar": "مصاريف السفر والتنقل",
         "de-simple": "Reisekosten",
         "sk": "Cestovné náhrady",
         "bg": "Пътни разходи",
@@ -2572,6 +2913,28 @@
           "daily allowance",
           "travel allowance"
         ],
+        "fa": [
+          "هزینه سفر",
+          "مخارج سفر",
+          "سفر کاری",
+          "ماموریت",
+          "ماموریت کاری",
+          "حق ماموریت",
+          "فوق العاده سفر",
+          "هزینه رفت و آمد",
+          "کرایه راه",
+          "هزینه اقامت"
+        ],
+        "ar": [
+          "مصاريف السفر",
+          "تكاليف السفر",
+          "سفر عمل",
+          "مهمة رسمية",
+          "بدل سفر",
+          "بدل يومي",
+          "بدل كيلومترات",
+          "بدل سكن"
+        ],
         "sk": [
           "cestovné náhrady",
           "cestovné",
@@ -2652,6 +3015,8 @@
         "sl": "Delo od doma",
         "de": "Homeoffice",
         "en": "Working from home",
+        "fa": "کار از خانه",
+        "ar": "العمل من المنزل",
         "de-simple": "Homeoffice",
         "sk": "Práca z domu",
         "bg": "Работа от вкъщи",
@@ -2726,6 +3091,22 @@
           "teleworking",
           "hybrid work"
         ],
+        "fa": [
+          "دورکاری",
+          "کار از خانه",
+          "کار در خانه",
+          "کار از راه دور",
+          "کار آنلاین",
+          "کار خانگی"
+        ],
+        "ar": [
+          "العمل من المنزل",
+          "العمل من البيت",
+          "شغل من البيت",
+          "عمل عن بعد",
+          "دوام من البيت",
+          "عمل هجين"
+        ],
         "sk": [
           "práca z domu",
           "práca na diaľku",
@@ -2797,6 +3178,8 @@
         "sl": "Dodatki",
         "de": "Zulagen und Zuschläge",
         "en": "Allowances and supplements",
+        "fa": "کمک‌هزینه‌ها و اضافه‌پرداخت‌ها",
+        "ar": "العلاوات والبدلات",
         "de-simple": "Zulagen und Zuschläge",
         "sk": "Príplatky a prídavky",
         "bg": "Надбавки и добавки",
@@ -2900,6 +3283,28 @@
           "travel time pay",
           "allowance"
         ],
+        "fa": [
+          "مزایا",
+          "فوق العاده",
+          "حق شیفت",
+          "حق شب کاری",
+          "فوق العاده یکشنبه",
+          "حق سختی کار",
+          "حق کثیفی",
+          "اضافه حقوق",
+          "کمک هزینه"
+        ],
+        "ar": [
+          "علاوات",
+          "علاوة",
+          "بدلات",
+          "بدل ليلي",
+          "بدل يوم الأحد",
+          "بدل مناوبة",
+          "بدل خطر",
+          "بدل الأعمال القذرة",
+          "زيادة على الأجر"
+        ],
         "sk": [
           "príplatky",
           "príplatok",
@@ -2979,6 +3384,8 @@
         "sl": "Brezposelnost",
         "de": "Arbeitslosigkeit",
         "en": "Unemployment",
+        "fa": "بیکاری",
+        "ar": "البطالة",
         "de-simple": "Arbeitslosigkeit",
         "sk": "Nezamestnanosť",
         "bg": "Безработица",
@@ -3048,6 +3455,27 @@
           "jobseeker",
           "unemployment insurance",
           "AMS"
+        ],
+        "fa": [
+          "بیکاری",
+          "بیمه بیکاری",
+          "حقوق بیکاری",
+          "معاش بیکاری",
+          "کمک بیکاری",
+          "اداره کار",
+          "کاریابی",
+          "جستجوی کار",
+          "بیکار"
+        ],
+        "ar": [
+          "بطالة",
+          "إعانة البطالة",
+          "معونة البطالة",
+          "عاطل عن العمل",
+          "باحث عن عمل",
+          "مكتب العمل",
+          "تأمين البطالة",
+          "قاعد بلا شغل"
         ],
         "sk": [
           "nezamestnanosť",
@@ -3130,6 +3558,8 @@
         "sl": "Pokojnina",
         "de": "Pension",
         "en": "Retirement",
+        "fa": "تقاعد",
+        "ar": "التقاعد",
         "de-simple": "Pension",
         "sk": "Dôchodok",
         "bg": "Пенсия",
@@ -3197,6 +3627,26 @@
           "old-age pension",
           "pension insurance",
           "partial retirement"
+        ],
+        "fa": [
+          "بازنشستگی",
+          "تقاعد",
+          "حقوق بازنشستگی",
+          "معاش تقاعد",
+          "بیمه بازنشستگی",
+          "سن بازنشستگی",
+          "بازنشسته",
+          "نیمه بازنشستگی"
+        ],
+        "ar": [
+          "تقاعد",
+          "التقاعد",
+          "راتب تقاعدي",
+          "معاش تقاعدي",
+          "سن التقاعد",
+          "تأمين التقاعد",
+          "تقاعد جزئي",
+          "متقاعد"
         ],
         "sk": [
           "dôchodok",
@@ -3273,6 +3723,8 @@
         "sl": "Diskriminacija in enako obravnavanje",
         "de": "Diskriminierung und Gleichbehandlung",
         "en": "Discrimination and equal treatment",
+        "fa": "تبعیض و برابری",
+        "ar": "التمييز والمساواة في المعاملة",
         "de-simple": "Diskriminierung und Gleichbehandlung",
         "sk": "Diskriminácia a rovnaké zaobchádzanie",
         "bg": "Дискриминация и равно третиране",
@@ -3335,6 +3787,25 @@
           "equal pay",
           "racism",
           "unfair treatment"
+        ],
+        "fa": [
+          "تبعیض",
+          "برخورد نابرابر",
+          "نژادپرستی",
+          "رفتار ناعادلانه",
+          "حقوق برابر",
+          "برابری",
+          "تبعیض جنسیتی",
+          "بی عدالتی"
+        ],
+        "ar": [
+          "تمييز",
+          "عنصرية",
+          "مساواة في المعاملة",
+          "المساواة في الأجر",
+          "معاملة غير عادلة",
+          "تمييز عنصري",
+          "ظلم في الشغل"
         ],
         "sk": [
           "diskriminácia",
@@ -3414,6 +3885,8 @@
         "sl": "Neizplačana plača",
         "de": "Lohnrückstand und Insolvenz",
         "en": "Unpaid wages",
+        "fa": "معاش پرداخت‌نشده",
+        "ar": "أجور غير مدفوعة",
         "de-simple": "Lohn nicht bezahlt und Insolvenz",
         "sk": "Nevyplatená mzda",
         "bg": "Неплатени заплати",
@@ -3496,6 +3969,29 @@
           "underpayment",
           "wage claim"
         ],
+        "fa": [
+          "حقوق پرداخت نشده",
+          "حقوقم را نداده",
+          "معاشم را نداده",
+          "حقوق عقب افتاده",
+          "معاش معطل",
+          "طلب حقوق",
+          "ورشکستگی",
+          "مزد نگرفتم",
+          "ورشکست"
+        ],
+        "ar": [
+          "راتب غير مدفوع",
+          "ما دفعولي",
+          "ما عطوني راتبي",
+          "أجور متأخرة",
+          "رواتب متأخرة",
+          "إفلاس",
+          "إعسار",
+          "مستحقات",
+          "راتب ناقص",
+          "ما قبضت"
+        ],
         "sk": [
           "nevyplatená mzda",
           "nezaplatili mi",
@@ -3577,6 +4073,8 @@
         "sl": "Izobraževanje in tečaji",
         "de": "Weiterbildung",
         "en": "Training and courses",
+        "fa": "آموزش و کورس‌ها",
+        "ar": "التدريب والدورات",
         "de-simple": "Weiterbildung",
         "sk": "Vzdelávanie a kurzy",
         "bg": "Обучение и курсове",
@@ -3662,6 +4160,27 @@
           "educational leave",
           "study leave"
         ],
+        "fa": [
+          "آموزش",
+          "دوره آموزشی",
+          "کورس",
+          "کورس آلمانی",
+          "کلاس آلمانی",
+          "آموزش ضمن خدمت",
+          "مرخصی آموزشی",
+          "مهارت آموزی",
+          "تحصیل"
+        ],
+        "ar": [
+          "تدريب",
+          "دورة",
+          "دورة لغة ألمانية",
+          "دورة ألماني",
+          "تعليم مستمر",
+          "إجازة تعليمية",
+          "تأهيل",
+          "تطوير مهني"
+        ],
         "sk": [
           "školenie",
           "ďalšie vzdelávanie",
@@ -3743,6 +4262,8 @@
         "sl": "Nadure",
         "de": "Überstunden",
         "en": "Overtime",
+        "fa": "اضافه‌کاری",
+        "ar": "الساعات الإضافية",
         "de-simple": "Überstunden",
         "sk": "Nadčasy",
         "bg": "Извънреден труд",
@@ -3796,6 +4317,25 @@
           "overtime pay",
           "time off in lieu",
           "overtime"
+        ],
+        "fa": [
+          "اضافه کاری",
+          "اضافه کار",
+          "اضافه کاری شبانه",
+          "ساعات اضافه",
+          "پول اضافه کاری",
+          "اضافه ساعت",
+          "ساعت اضافی",
+          "حق اضافه کاری"
+        ],
+        "ar": [
+          "ساعات إضافية",
+          "ساعات زيادة",
+          "أوفر تايم",
+          "أجر الساعات الإضافية",
+          "دوام إضافي",
+          "عمل إضافي",
+          "تعويض بوقت راحة"
         ],
         "sk": [
           "nadčasy",
@@ -3874,6 +4414,8 @@
         "sl": "Nočno in izmensko delo",
         "de": "Nacht- und Schichtarbeit",
         "en": "Night and shift work",
+        "fa": "کار شبانه و نوبتی",
+        "ar": "العمل الليلي والورديات",
         "de-simple": "Nachtarbeit und Schichtarbeit",
         "sk": "Nočná a zmenová práca",
         "bg": "Нощен труд и работа на смени",
@@ -3938,6 +4480,27 @@
           "shift",
           "shift work",
           "night work"
+        ],
+        "fa": [
+          "شیفت شب",
+          "شب کاری",
+          "شیفت",
+          "کار شیفتی",
+          "شیفت چرخشی",
+          "نوبت کاری",
+          "نوبت شب",
+          "برنامه شیفت",
+          "کار شبانه"
+        ],
+        "ar": [
+          "مناوبة ليلية",
+          "وردية ليلية",
+          "شفت ليلي",
+          "دوام ليلي",
+          "مناوبات",
+          "ورديات",
+          "نظام الورديات",
+          "عمل ليلي"
         ],
         "sk": [
           "nočná zmena",
@@ -4019,6 +4582,8 @@
         "sl": "Delo ob nedeljah in praznikih",
         "de": "Sonn- und Feiertagsarbeit",
         "en": "Sunday and holiday work",
+        "fa": "کار در روز یکشنبه و روزهای تعطیل رسمی",
+        "ar": "العمل يوم الأحد وفي العطل",
         "de-simple": "Arbeit am Sonntag und Feiertag",
         "sk": "Práca v nedeľu a vo sviatok",
         "bg": "Работа в неделя и на празници",
@@ -4075,6 +4640,23 @@
           "weekend work",
           "working on public holidays",
           "weekly rest"
+        ],
+        "fa": [
+          "کار روز یکشنبه",
+          "کار آخر هفته",
+          "کار در تعطیلات",
+          "کار روز تعطیل",
+          "استراحت هفتگی",
+          "یکشنبه کاری",
+          "کار جمعه"
+        ],
+        "ar": [
+          "العمل يوم الأحد",
+          "دوام الأحد",
+          "العمل في العطل الرسمية",
+          "دوام نهاية الأسبوع",
+          "عطلة نهاية الأسبوع",
+          "الراحة الأسبوعية"
         ],
         "sk": [
           "práca v nedeľu",
@@ -4146,6 +4728,8 @@
         "sl": "Odmori in počitek",
         "de": "Pausen und Ruhezeiten",
         "en": "Breaks and rest periods",
+        "fa": "وقفه‌ها و زمان استراحت",
+        "ar": "الاستراحات وأوقات الراحة",
         "de-simple": "Pausen und Ruhezeiten",
         "sk": "Prestávky a odpočinok",
         "bg": "Почивки и време за отдих",
@@ -4208,6 +4792,25 @@
           "daily rest",
           "break",
           "rest period"
+        ],
+        "fa": [
+          "استراحت",
+          "وقت استراحت",
+          "وقفه",
+          "زنگ تفریح",
+          "نان چاشت",
+          "وقت ناهار",
+          "استراحت روزانه",
+          "تنفس"
+        ],
+        "ar": [
+          "استراحة",
+          "استراحة الغداء",
+          "فترة راحة",
+          "استراحات",
+          "راحة يومية",
+          "بريك",
+          "وقت الاستراحة"
         ],
         "sk": [
           "prestávka",
@@ -4283,6 +4886,8 @@
         "sl": "Krajši delovni čas",
         "de": "Teilzeit und Mehrarbeit",
         "en": "Part-time work",
+        "fa": "کار نیمه‌وقت",
+        "ar": "العمل الجزئي",
         "de-simple": "Teilzeit und Mehrarbeit",
         "sk": "Čiastočný úväzok",
         "bg": "Непълно работно време",
@@ -4335,6 +4940,23 @@
           "part time",
           "reduced hours",
           "part-time"
+        ],
+        "fa": [
+          "نیمه وقت",
+          "پاره وقت",
+          "کار نیمه وقت",
+          "کار پاره وقت",
+          "کاهش ساعت کار",
+          "ساعت کم",
+          "ساعات اضافه نیمه وقت"
+        ],
+        "ar": [
+          "دوام جزئي",
+          "عمل جزئي",
+          "نص دوام",
+          "تقليل الساعات",
+          "ساعات إضافية للدوام الجزئي",
+          "دوام نصفي"
         ],
         "sk": [
           "čiastočný úväzok",
@@ -4406,6 +5028,8 @@
         "sl": "Pripravljenost in dežurstvo",
         "de": "Rufbereitschaft",
         "en": "On-call duty",
+        "fa": "آماده‌باش (کشیک)",
+        "ar": "الاستعداد للعمل عند الطلب",
         "de-simple": "Rufbereitschaft",
         "sk": "Pracovná pohotovosť",
         "bg": "Дежурство на повикване",
@@ -4452,6 +5076,21 @@
           "standby",
           "on call duty",
           "on call"
+        ],
+        "fa": [
+          "آماده به کار",
+          "کشیک",
+          "آماده باش",
+          "نوبت آماده باش",
+          "کشیک تلفنی"
+        ],
+        "ar": [
+          "استعداد",
+          "مناوبة استعداد",
+          "تحت الطلب",
+          "جاهزية",
+          "مناوبة هاتفية",
+          "خدمة الاستعداد"
         ],
         "sk": [
           "pohotovosť",
@@ -4522,6 +5161,8 @@
         "sl": "Prazniki",
         "de": "Feiertage",
         "en": "Public holidays",
+        "fa": "روزهای تعطیل رسمی",
+        "ar": "العطل الرسمية",
         "de-simple": "Feiertage",
         "sk": "Sviatky",
         "bg": "Официални празници",
@@ -4588,6 +5229,26 @@
           "public holiday",
           "christmas eve",
           "new year's eve"
+        ],
+        "fa": [
+          "تعطیل رسمی",
+          "تعطیلات رسمی",
+          "روز تعطیل",
+          "روزهای تعطیل",
+          "کریسمس",
+          "سال نو",
+          "عید",
+          "جشن ملی",
+          "تعطیلی"
+        ],
+        "ar": [
+          "عطلة رسمية",
+          "عطل رسمية",
+          "أعياد رسمية",
+          "يوم عطلة رسمي",
+          "ليلة الميلاد",
+          "ليلة رأس السنة",
+          "العطل الرسمية في النمسا"
         ],
         "sk": [
           "sviatky",
@@ -4667,6 +5328,8 @@
         "sl": "Plačana odsotnost (poroka, smrt, selitev)",
         "de": "Bezahlte Dienstverhinderung",
         "en": "Paid leave for personal events (wedding, death, moving)",
+        "fa": "رخصتی با معاش برای رویدادهای شخصی (عروسی، فوت، تغییر خانه)",
+        "ar": "إجازة مدفوعة لمناسبات شخصية (زواج، وفاة، انتقال سكن)",
         "de-simple": "Bezahlte Dienstverhinderung",
         "sk": "Platené voľno pri osobných udalostiach (svadba, úmrtie, sťahovanie)",
         "bg": "Платен отпуск при лични събития (сватба, смърт, преместване)",
@@ -4772,6 +5435,26 @@
           "moving house",
           "paid time off for personal events"
         ],
+        "fa": [
+          "مرخصی ویژه",
+          "مرخصی عروسی",
+          "مرخصی ازدواج",
+          "مرخصی فوت",
+          "مرخصی تشییع جنازه",
+          "فاتحه",
+          "مرخصی اضطراری",
+          "مرخصی بدون کسر حقوق"
+        ],
+        "ar": [
+          "إجازة خاصة",
+          "إجازة زواج",
+          "إجازة وفاة",
+          "إجازة عزاء",
+          "جنازة",
+          "إجازة انتقال سكن",
+          "إذن غياب مدفوع",
+          "إجازة ظرف طارئ"
+        ],
         "sk": [
           "mimoriadne voľno",
           "platené voľno",
@@ -4853,6 +5536,8 @@
         "sl": "Odsotnost za nego družinskega člana",
         "de": "Pflegefreistellung",
         "en": "Leave to care for a family member",
+        "fa": "رخصتی برای مراقبت از یکی از اعضای خانواده",
+        "ar": "إجازة لرعاية أحد أفراد العائلة",
         "de-simple": "Pflegefreistellung",
         "sk": "Voľno na starostlivosť o člena rodiny",
         "bg": "Отпуск за грижа за член на семейството",
@@ -4907,6 +5592,24 @@
           "family care leave",
           "care leave",
           "caring leave"
+        ],
+        "fa": [
+          "مرخصی پرستاری",
+          "مراقبت از کودک بیمار",
+          "طفل مریض",
+          "بچه مریض",
+          "مراقبت از خانواده",
+          "پرستاری از بستگان",
+          "مرخصی مراقبت"
+        ],
+        "ar": [
+          "طفل مريض",
+          "ابني مريض",
+          "إجازة رعاية",
+          "رعاية أحد الأقارب",
+          "إجازة رعاية الأسرة",
+          "رعاية مريض في العائلة",
+          "إجازة مرافقة"
         ],
         "sk": [
           "choré dieťa",
@@ -4981,6 +5684,8 @@
         "sl": "Plačni razred in napredovanje",
         "de": "Einstufung und Vorrückung",
         "en": "Pay grade and seniority steps",
+        "fa": "گروه معاش و پله‌های سابقهٔ کار",
+        "ar": "درجة الأجر ودرجات الأقدمية",
         "de-simple": "Einstufung und Vorrückung",
         "sk": "Mzdová trieda a stupne podľa odpracovaných rokov",
         "bg": "Група на заплащане и стъпки според стажа",
@@ -5066,6 +5771,25 @@
           "seniority step",
           "pay band"
         ],
+        "fa": [
+          "رتبه بندی",
+          "گروه شغلی",
+          "طبقه بندی",
+          "رتبه شغلی",
+          "پایه حقوق",
+          "درجه بندی",
+          "سابقه کار",
+          "گروه مزدی"
+        ],
+        "ar": [
+          "تصنيف",
+          "درجة وظيفية",
+          "فئة الأجر",
+          "تصنيف وظيفي",
+          "سنوات الخبرة",
+          "الدرجة",
+          "مجموعة التصنيف"
+        ],
         "sk": [
           "zaradenie",
           "mzdová skupina",
@@ -5144,6 +5868,8 @@
         "sl": "Roki za uveljavljanje zahtevkov",
         "de": "Verfall von Ansprüchen",
         "en": "Deadlines for claims",
+        "fa": "مهلت‌های مطالبه",
+        "ar": "مهل المطالبة",
         "de-simple": "Verfall von Ansprüchen",
         "sk": "Lehoty na uplatnenie nárokov",
         "bg": "Срокове за претенции",
@@ -5204,6 +5930,23 @@
           "forfeiture",
           "lapse of claims",
           "deadline to claim"
+        ],
+        "fa": [
+          "مهلت مطالبه",
+          "مرور زمان",
+          "سوخت شدن",
+          "مهلت ادعا",
+          "مهلت شکایت",
+          "از بین رفتن حق",
+          "مهلت اعتراض"
+        ],
+        "ar": [
+          "مهلة المطالبة",
+          "سقوط الحق",
+          "تقادم",
+          "انتهاء المهلة",
+          "موعد المطالبة",
+          "مدة المطالبة بالحقوق"
         ],
         "sk": [
           "lehota na uplatnenie",
@@ -5277,6 +6020,8 @@
         "sl": "Vajeništvo in praksa",
         "de": "Lehre und Praktikum",
         "en": "Apprenticeship and internship",
+        "fa": "کارآموزی (Lehre) و دورهٔ عملی (Praktikum)",
+        "ar": "التدريب المهني (Lehre) والتدريب العملي",
         "de-simple": "Lehre und Praktikum",
         "sk": "Učňovské vzdelávanie a stáž",
         "bg": "Чиракуване и стаж",
@@ -5358,6 +6103,27 @@
           "internship",
           "intern"
         ],
+        "fa": [
+          "کارآموزی",
+          "کارآموز",
+          "شاگردی",
+          "شاگرد",
+          "حقوق کارآموز",
+          "مکتب مسلکی",
+          "هنرستان",
+          "آموزش حرفه ای",
+          "امتحان پایان کارآموزی"
+        ],
+        "ar": [
+          "تدريب مهني",
+          "متدرب",
+          "مهني متدرب",
+          "راتب المتدرب",
+          "مدرسة مهنية",
+          "تدريب عملي",
+          "أوسبيلدونغ",
+          "صانع متدرب"
+        ],
         "sk": [
           "učeň",
           "učňovka",
@@ -5437,6 +6203,8 @@
         "sl": "Podjemna pogodba in navidezna samozaposlitev",
         "de": "Freier Dienstvertrag und Werkvertrag",
         "en": "Freelance contracts and bogus self-employment",
+        "fa": "قراردادهای آزاد و خوداشتغالی ساختگی",
+        "ar": "عقود العمل الحر والعمل المستقل الوهمي",
         "de-simple": "Freier Dienstvertrag und Werkvertrag",
         "sk": "Voľné zmluvy a zdanlivá samostatná zárobková činnosť",
         "bg": "Свободни договори и фиктивна самостоятелна заетост",
@@ -5504,6 +6272,25 @@
           "contractor",
           "platform work",
           "gig work"
+        ],
+        "fa": [
+          "خود اشتغالی",
+          "آزادکار",
+          "فریلنسر",
+          "کار مستقل",
+          "جواز کسب",
+          "کار پیمانکاری",
+          "پیمانکار",
+          "خوداشتغالی کاذب"
+        ],
+        "ar": [
+          "عمل حر",
+          "فريلانس",
+          "عمل مستقل",
+          "مستقل وهمي",
+          "رخصة تجارية",
+          "عمل عبر المنصات",
+          "عقد خدمات"
         ],
         "sk": [
           "živnosť",
@@ -5584,6 +6371,8 @@
         "sl": "Agencijsko delo",
         "de": "Arbeitskräfteüberlassung",
         "en": "Agency work",
+        "fa": "کار از طریق شرکت کاریابی (Leiharbeit)",
+        "ar": "العمل عن طريق شركات التوظيف المؤقت",
         "de-simple": "Leiharbeit (Arbeitskräfteüberlassung)",
         "sk": "Agentúrne zamestnávanie",
         "bg": "Работа чрез агенция",
@@ -5652,6 +6441,23 @@
           "agency worker",
           "labour leasing",
           "temp work"
+        ],
+        "fa": [
+          "شرکت کاریابی",
+          "کار موقت",
+          "شرکت تامین نیرو",
+          "نیروی پیمانی",
+          "کارگر قراردادی",
+          "کارگر امانی"
+        ],
+        "ar": [
+          "شركة توظيف",
+          "وكالة توظيف",
+          "عمل مؤقت",
+          "عامل مؤقت",
+          "تأجير العمالة",
+          "شركة تشغيل",
+          "عمالة مؤقتة"
         ],
         "sk": [
           "agentúra",
@@ -5728,6 +6534,8 @@
         "sl": "Mini zaposlitev (geringfügig)",
         "de": "Geringfügige Beschäftigung",
         "en": "Marginal employment (geringfügig)",
+        "fa": "استخدام کم‌درآمد (geringfügig)",
+        "ar": "العمل البسيط (geringfügig)",
         "de-simple": "Geringfügige Beschäftigung",
         "sk": "Zamestnanie s nízkym príjmom (geringfügig)",
         "bg": "Минимална заетост (geringfügig)",
@@ -5787,6 +6595,24 @@
           "side job",
           "casual work",
           "small job"
+        ],
+        "fa": [
+          "کار جزئی",
+          "کار کم",
+          "شغل دوم",
+          "کار فرعی",
+          "مینی جاب",
+          "سقف درآمد جزئی",
+          "کار ساعتی"
+        ],
+        "ar": [
+          "عمل بسيط",
+          "شغل جانبي",
+          "عمل جانبي",
+          "دوام بسيط",
+          "حد الدخل البسيط",
+          "عمل بأجر قليل",
+          "وظيفة صغيرة"
         ],
         "sk": [
           "brigáda",
@@ -5861,6 +6687,8 @@
         "sl": "Delo na črno in prijava",
         "de": "Schwarzarbeit und Anmeldung",
         "en": "Undeclared work and registration",
+        "fa": "کار سیاه (بدون ثبت) و ثبت‌نام بیمه",
+        "ar": "العمل غير المصرح به (بالأسود) والتسجيل",
         "de-simple": "Schwarzarbeit und Anmeldung",
         "sk": "Práca načierno a prihlásenie do poistenia",
         "bg": "Работа на черно и регистрация",
@@ -5938,6 +6766,29 @@
           "uninsured",
           "no insurance",
           "working without papers"
+        ],
+        "fa": [
+          "کار سیاه",
+          "کار غیرقانونی",
+          "بدون بیمه",
+          "بیمه نیستم",
+          "کار بدون قرارداد",
+          "ثبت نشده",
+          "پول نقد",
+          "کار قاچاق",
+          "کار بدون ثبت نام"
+        ],
+        "ar": [
+          "عمل غير قانوني",
+          "شغل أسود",
+          "عمل بالأسود",
+          "بدون تسجيل",
+          "بدون تأمين",
+          "مو مسجل",
+          "غير مسجل",
+          "بدون أوراق",
+          "كاش باليد",
+          "عمل بدون عقد"
         ],
         "sk": [
           "práca na čierno",
@@ -6023,6 +6874,8 @@
         "sl": "All-in pogodba",
         "de": "All-in-Vertrag",
         "en": "All-in contract",
+        "fa": "قرارداد All-in",
+        "ar": "عقد All-in",
         "de-simple": "All-in-Vertrag",
         "sk": "All-in zmluva",
         "bg": "All-in договор",
@@ -6076,6 +6929,21 @@
           "all-inclusive salary",
           "flat-rate overtime",
           "lump sum"
+        ],
+        "fa": [
+          "قرارداد آل این",
+          "حقوق مقطوع",
+          "اضافه کاری مقطوع",
+          "مبلغ مقطوع",
+          "حقوق ثابت با اضافه کاری"
+        ],
+        "ar": [
+          "عقد شامل",
+          "راتب شامل",
+          "راتب مقطوع",
+          "مبلغ مقطوع",
+          "ساعات إضافية مقطوعة",
+          "أول إن"
         ],
         "sk": [
           "all-in zmluva",
@@ -6143,6 +7011,8 @@
         "sl": "Napitnina",
         "de": "Trinkgeld",
         "en": "Tips",
+        "fa": "بخشش (انعام)",
+        "ar": "البقشيش",
         "de-simple": "Trinkgeld",
         "sk": "Prepitné",
         "bg": "Бакшиши",
@@ -6190,6 +7060,21 @@
           "gratuity",
           "gratuities",
           "service charge"
+        ],
+        "fa": [
+          "انعام",
+          "بخشش",
+          "تیپ",
+          "پول انعام",
+          "حق سرویس"
+        ],
+        "ar": [
+          "بقشيش",
+          "إكرامية",
+          "تبس",
+          "تيب",
+          "رسوم الخدمة",
+          "بخشيش"
         ],
         "sk": [
           "sprepitné",
@@ -6256,6 +7141,8 @@
         "sl": "Konkurenčna klavzula in povračilo stroškov",
         "de": "Konkurrenzklausel und Ausbildungskosten",
         "en": "Non-compete and training cost clauses",
+        "fa": "بند منع رقابت و بند بازپرداخت هزینهٔ آموزش",
+        "ar": "بنود منع المنافسة وبنود تكاليف التدريب",
         "de-simple": "Konkurrenzklausel und Ausbildungskosten",
         "sk": "Zákaz konkurencie a doložky o nákladoch na vzdelávanie",
         "bg": "Забрана за конкуренция и клаузи за разходи за обучение",
@@ -6315,6 +7202,23 @@
           "training cost repayment",
           "repay training costs",
           "contractual penalty"
+        ],
+        "fa": [
+          "منع رقابت",
+          "شرط عدم رقابت",
+          "بازپرداخت هزینه آموزش",
+          "هزینه آموزش",
+          "جریمه قراردادی",
+          "وجه التزام",
+          "جریمه"
+        ],
+        "ar": [
+          "بند عدم المنافسة",
+          "منع المنافسة",
+          "استرداد تكاليف التدريب",
+          "إرجاع تكاليف الدورة",
+          "غرامة تعاقدية",
+          "شرط جزائي"
         ],
         "sk": [
           "konkurenčná doložka",
@@ -6386,6 +7290,8 @@
         "sl": "Potrdilo o zaposlitvi (Dienstzeugnis)",
         "de": "Dienstzeugnis",
         "en": "Employment certificate (Dienstzeugnis)",
+        "fa": "تصدیق‌نامهٔ کار (Dienstzeugnis)",
+        "ar": "شهادة العمل (Dienstzeugnis)",
         "de-simple": "Dienstzeugnis",
         "sk": "Pracovný posudok (Dienstzeugnis)",
         "bg": "Удостоверение за работа (Dienstzeugnis)",
@@ -6434,6 +7340,22 @@
           "job reference",
           "reference letter",
           "certificate of employment"
+        ],
+        "fa": [
+          "گواهی کار",
+          "تصدیق کار",
+          "معرفی نامه",
+          "توصیه نامه",
+          "گواهی اشتغال",
+          "سابقه کاری"
+        ],
+        "ar": [
+          "شهادة عمل",
+          "شهادة خبرة",
+          "شهادة خدمة",
+          "رسالة توصية",
+          "تزكية",
+          "إفادة عمل"
         ],
         "sk": [
           "pracovný posudok",
@@ -6504,6 +7426,8 @@
         "sl": "Dovoljenje za prebivanje in delo",
         "de": "Aufenthaltstitel und Arbeitserlaubnis",
         "en": "Residence and work permits",
+        "fa": "اجازهٔ اقامت و اجازهٔ کار",
+        "ar": "تصاريح الإقامة والعمل",
         "de-simple": "Aufenthaltstitel und Arbeitserlaubnis",
         "sk": "Povolenie na pobyt a na prácu",
         "bg": "Разрешения за пребиваване и работа",
@@ -6587,6 +7511,30 @@
           "eu blue card",
           "permanent residence",
           "right to work"
+        ],
+        "fa": [
+          "اجازه اقامت",
+          "کارت اقامت",
+          "اقامت",
+          "مجوز کار",
+          "اجازه کار",
+          "ویزا",
+          "کارت سرخ سفید سرخ",
+          "کارت آبی",
+          "جواز کار",
+          "اقامت کاری"
+        ],
+        "ar": [
+          "إقامة",
+          "تصريح إقامة",
+          "تصريح عمل",
+          "فيزا",
+          "تأشيرة",
+          "البطاقة الحمراء البيضاء الحمراء",
+          "البطاقة الزرقاء",
+          "إقامة دائمة",
+          "إذن عمل",
+          "لم الشمل"
         ],
         "sk": [
           "povolenie na pobyt",
@@ -6673,6 +7621,8 @@
         "sl": "Mobing in nadlegovanje",
         "de": "Mobbing und Belästigung",
         "en": "Bullying and harassment",
+        "fa": "آزار و اذیت در محل کار (Mobbing) و مزاحمت",
+        "ar": "التنمر والتحرش",
         "de-simple": "Mobbing und Belästigung",
         "sk": "Šikana a obťažovanie",
         "bg": "Тормоз и малтретиране",
@@ -6746,6 +7696,29 @@
           "mobbing",
           "harassment",
           "sexual harassment"
+        ],
+        "fa": [
+          "آزار",
+          "آزار و اذیت",
+          "مزاحمت",
+          "آزار جنسی",
+          "تهدید",
+          "توهین",
+          "دشنام",
+          "قلدری",
+          "زورگویی",
+          "خشونت در محل کار"
+        ],
+        "ar": [
+          "تنمر",
+          "تحرش",
+          "تحرش جنسي",
+          "مضايقة",
+          "تهديد",
+          "إهانة",
+          "عنف في العمل",
+          "مضايقات في الشغل",
+          "سب وشتم"
         ],
         "sk": [
           "šikana",
@@ -6828,6 +7801,8 @@
         "sl": "Področje uporabe in veljavnost",
         "de": "Geltungsbereich und Laufzeit",
         "en": "Scope and duration",
+        "fa": "دامنهٔ اعتبار و مدت",
+        "ar": "نطاق السريان والمدة",
         "de-simple": "Für wen und wie lange der KV gilt",
         "sk": "Rozsah platnosti a trvanie",
         "bg": "Обхват и срок на действие",
@@ -6892,6 +7867,22 @@
           "coverage",
           "entry into force",
           "duration of the agreement"
+        ],
+        "fa": [
+          "دامنه شمول",
+          "حوزه اعتبار",
+          "کدام قرارداد",
+          "تاریخ اجرا",
+          "مدت اعتبار",
+          "اعتبار قرارداد"
+        ],
+        "ar": [
+          "نطاق التطبيق",
+          "أي اتفاقية تنطبق",
+          "مجال التطبيق",
+          "سريان الاتفاقية",
+          "مدة الاتفاقية",
+          "تاريخ السريان"
         ],
         "sk": [
           "rozsah platnosti",
@@ -6962,6 +7953,8 @@
         "sl": "Akord in plača po učinku",
         "de": "Akkord- und Prämienlohn",
         "en": "Piecework and performance pay",
+        "fa": "کار قطعه‌ای (Akkord) و معاش بر اساس کارکرد",
+        "ar": "العمل بالقطعة والأجر حسب الأداء",
         "de-simple": "Akkordlohn und Prämienlohn",
         "sk": "Úkolová práca a mzda podľa výkonu",
         "bg": "Работа на парче и заплащане според резултата",
@@ -7020,6 +8013,22 @@
           "piece rate",
           "performance pay",
           "bonus pay system"
+        ],
+        "fa": [
+          "کار کنتراتی",
+          "کارمزدی",
+          "مزد کارمزدی",
+          "کار قطعه ای",
+          "پاداش عملکرد",
+          "کار به تعداد"
+        ],
+        "ar": [
+          "عمل بالقطعة",
+          "أجر بالقطعة",
+          "بالقطعة",
+          "أجر حسب الإنتاج",
+          "مكافأة الإنتاج",
+          "نظام الحوافز"
         ],
         "sk": [
           "úkolová mzda",
@@ -7093,6 +8102,8 @@
         "sl": "Nastanitev in prehrana",
         "de": "Kost, Logis und Unterkunft",
         "en": "Board and lodging",
+        "fa": "غذا و جای بود‌وباش",
+        "ar": "الطعام والسكن",
         "de-simple": "Essen, Wohnen und Unterkunft",
         "sk": "Strava a ubytovanie",
         "bg": "Храна и квартира",
@@ -7163,6 +8174,25 @@
           "staff meals",
           "meals",
           "benefits in kind"
+        ],
+        "fa": [
+          "غذا و مسکن",
+          "جای خواب",
+          "خوابگاه",
+          "مسکن کارگری",
+          "غذای کارکنان",
+          "غذای مجانی",
+          "اقامتگاه",
+          "مسکن سازمانی"
+        ],
+        "ar": [
+          "سكن وطعام",
+          "سكن العمال",
+          "سكن الموظفين",
+          "وجبات الموظفين",
+          "أكل الموظفين",
+          "إقامة ومأكل",
+          "مزايا عينية"
         ],
         "sk": [
           "ubytovanie",
@@ -7240,6 +8270,8 @@
         "sl": "Povišanje plač in stavka",
         "de": "KV-Erhöhung und Streik",
         "en": "Pay rises and strikes",
+        "fa": "افزایش معاش و اعتصاب",
+        "ar": "زيادات الأجور والإضرابات",
         "de-simple": "KV-Erhöhung und Streik",
         "sk": "Zvyšovanie miezd a štrajky",
         "bg": "Увеличения на заплатите и стачки",
@@ -7327,6 +8359,26 @@
           "one-off payment",
           "inflation adjustment"
         ],
+        "fa": [
+          "افزایش حقوق",
+          "افزایش معاش",
+          "اضافه شدن معاش",
+          "افزایش دستمزد",
+          "اعتصاب",
+          "مذاکرات دستمزد",
+          "قرارداد جمعی",
+          "پیمان دسته جمعی"
+        ],
+        "ar": [
+          "زيادة الراتب",
+          "زيادة الرواتب",
+          "زيادة الأجور",
+          "إضراب",
+          "اتفاقية جماعية",
+          "مفاوضات الأجور",
+          "دفعة لمرة واحدة",
+          "زيادة سنوية"
+        ],
         "sk": [
           "zvýšenie platu",
           "zvýšenie miezd",
@@ -7403,6 +8455,8 @@
         "sl": "Skrajšani delovni čas in slabo vreme",
         "de": "Kurzarbeit und Schlechtwetter",
         "en": "Short-time work and bad weather pay",
+        "fa": "کار با ساعت کاهش‌یافته (Kurzarbeit) و پول روزهای بد هوا",
+        "ar": "العمل المختصر (Kurzarbeit) وبدل سوء الأحوال الجوية",
         "de-simple": "Kurzarbeit und Schlechtwetter",
         "sk": "Skrátená práca a náhrada za zlé počasie",
         "bg": "Съкратено работно време и заплащане при лошо време",
@@ -7459,6 +8513,22 @@
           "bad weather pay",
           "work stoppage",
           "furlough"
+        ],
+        "fa": [
+          "کار کوتاه مدت",
+          "کاهش ساعات کار",
+          "هوای بد",
+          "توقف کار",
+          "تعطیلی موقت",
+          "حقوق هوای بد"
+        ],
+        "ar": [
+          "عمل بدوام مختصر",
+          "تقليص ساعات العمل",
+          "بدل سوء الأحوال الجوية",
+          "توقف العمل",
+          "إجازة إجبارية",
+          "دوام مخفض"
         ],
         "sk": [
           "skrátená práca",
@@ -7529,6 +8599,8 @@
         "sl": "Obveznosti delavca in disciplina",
         "de": "Pflichten, Disziplin und Haftung",
         "en": "Employee duties, discipline and liability",
+        "fa": "وظایف کارمند، انضباط و مسئولیت",
+        "ar": "واجبات العامل والانضباط والمسؤولية",
         "de-simple": "Pflichten, Disziplin und Haftung",
         "sk": "Povinnosti zamestnanca, disciplína a zodpovednosť",
         "bg": "Задължения на работника, дисциплина и отговорност",
@@ -7605,6 +8677,27 @@
           "liability for damage",
           "confidentiality",
           "secondary job"
+        ],
+        "fa": [
+          "وظایف کارگر",
+          "وظایف",
+          "تعهدات",
+          "اخطار",
+          "اخطار کتبی",
+          "تذکر",
+          "انضباطی",
+          "خسارت",
+          "مسئولیت خسارت"
+        ],
+        "ar": [
+          "واجبات الموظف",
+          "التزامات العامل",
+          "إنذار",
+          "إنذار كتابي",
+          "عقوبة تأديبية",
+          "تعويض الأضرار",
+          "سرية المعلومات",
+          "شغل ثاني"
         ],
         "sk": [
           "povinnosti zamestnanca",
@@ -7688,6 +8781,8 @@
         "sl": "Spori in delovno sodišče",
         "de": "Schlichtung und Arbeitsgericht",
         "en": "Disputes and labour court",
+        "fa": "اختلافات و محکمهٔ کار",
+        "ar": "النزاعات ومحكمة العمل",
         "de-simple": "Schlichtung und Arbeitsgericht",
         "sk": "Spory a pracovný súd",
         "bg": "Спорове и трудов съд",
@@ -7759,6 +8854,28 @@
           "arbitration",
           "mediation",
           "conciliation"
+        ],
+        "fa": [
+          "دادگاه کار",
+          "دادگاه",
+          "محکمه",
+          "شکایت",
+          "شکایت از کارفرما",
+          "دعوا",
+          "داوری",
+          "وکیل",
+          "عارض"
+        ],
+        "ar": [
+          "محكمة العمل",
+          "محكمة",
+          "دعوى",
+          "رفع دعوى",
+          "اشتكي على المعلم",
+          "شكوى على صاحب العمل",
+          "تحكيم",
+          "وساطة",
+          "قضية عمالية"
         ],
         "sk": [
           "pracovný súd",
@@ -7842,6 +8959,8 @@
         "sl": "Sabbatical in časovni račun",
         "de": "Sabbatical, Freizeitoption und Zeitguthaben",
         "en": "Sabbatical and time accounts",
+        "fa": "رخصتی طولانی (Sabbatical) و حساب‌های زمانی",
+        "ar": "إجازة التفرغ وحسابات الوقت",
         "de-simple": "Sabbatical, Freizeitoption und Zeitguthaben",
         "sk": "Sabbatical a časové konto",
         "bg": "Дълъг отпуск (sabbatical) и сметки за време",
@@ -7894,6 +9013,22 @@
           "unpaid leave",
           "time account",
           "time credit"
+        ],
+        "fa": [
+          "فرصت مطالعاتی",
+          "مرخصی بدون حقوق",
+          "وقفه شغلی",
+          "مرخصی طولانی",
+          "ذخیره ساعت",
+          "مرخصی بی معاش"
+        ],
+        "ar": [
+          "إجازة طويلة",
+          "إجازة بدون راتب",
+          "إجازة غير مدفوعة",
+          "استراحة مهنية",
+          "حساب الوقت",
+          "سنة تفرغ"
         ],
         "sk": [
           "sabbatical",
@@ -7962,6 +9097,8 @@
         "sl": "Hoteli in gostinstvo",
         "de": "Hotel und Gastgewerbe",
         "en": "Hotels and hospitality",
+        "fa": "هوتل و رستوران",
+        "ar": "الفنادق والضيافة",
         "de-simple": "Hotel und Gastgewerbe",
         "sk": "Hotely a gastronómia",
         "bg": "Хотели и ресторантьорство",
@@ -8056,6 +9193,27 @@
           "seasonal work",
           "cafe"
         ],
+        "fa": [
+          "هتل",
+          "رستوران",
+          "گارسون",
+          "پیشخدمت",
+          "آشپز",
+          "آشپزخانه",
+          "هوتل",
+          "سرآشپز",
+          "گاستروی"
+        ],
+        "ar": [
+          "فندق",
+          "مطعم",
+          "فنادق ومطاعم",
+          "ضيافة",
+          "قطاع الضيافة",
+          "مطبخ",
+          "كافيه",
+          "تموين"
+        ],
         "sk": [
           "gastro",
           "gastronómia",
@@ -8133,6 +9291,8 @@
         "sl": "Trgovina",
         "de": "Handel",
         "en": "Retail and trade",
+        "fa": "فروشگاه و تجارت",
+        "ar": "تجارة التجزئة والتجارة",
         "de-simple": "Handel",
         "sk": "Obchod",
         "bg": "Търговия",
@@ -8217,6 +9377,27 @@
           "wholesale",
           "shop assistant"
         ],
+        "fa": [
+          "فروشگاه",
+          "مغازه",
+          "دکان",
+          "صندوقدار",
+          "فروشنده",
+          "سوپرمارکت",
+          "خرده فروشی",
+          "تجارت",
+          "فروش"
+        ],
+        "ar": [
+          "تجارة التجزئة",
+          "محل",
+          "متجر",
+          "سوبرماركت",
+          "مبيعات",
+          "تجارة الجملة",
+          "قطاع التجارة",
+          "دكان"
+        ],
         "sk": [
           "obchod",
           "predavačka",
@@ -8293,6 +9474,8 @@
         "sl": "Gradbeništvo",
         "de": "Bau",
         "en": "Construction",
+        "fa": "ساختمان‌سازی",
+        "ar": "البناء",
         "de-simple": "Bau",
         "sk": "Stavebníctvo",
         "bg": "Строителство",
@@ -8384,6 +9567,28 @@
           "painter",
           "carpenter"
         ],
+        "fa": [
+          "ساختمان",
+          "ساختمانی",
+          "کارگر ساختمانی",
+          "ساختمان سازی",
+          "بنا",
+          "بنایی",
+          "گلکار",
+          "ساختمان کاری",
+          "برقکار",
+          "کارگاه ساختمانی"
+        ],
+        "ar": [
+          "بناء",
+          "قطاع البناء",
+          "ورشة بناء",
+          "موقع بناء",
+          "عمار",
+          "شغل عمار",
+          "مقاولات",
+          "ورشة عمار"
+        ],
         "sk": [
           "stavba",
           "stavebníctvo",
@@ -8461,6 +9666,8 @@
         "sl": "Industrija in kovinska industrija",
         "de": "Industrie und Metall",
         "en": "Industry and metal",
+        "fa": "صنعت و فلز",
+        "ar": "الصناعة والمعادن",
         "de-simple": "Industrie und Metall",
         "sk": "Priemysel a kovy",
         "bg": "Промишленост и металообработване",
@@ -8557,6 +9764,28 @@
           "electronics",
           "production"
         ],
+        "fa": [
+          "فلز",
+          "صنعت فلز",
+          "صنعت",
+          "کارخانه",
+          "فابریکه",
+          "تولیدی",
+          "خودروسازی",
+          "صنایع برق",
+          "الکترونیک"
+        ],
+        "ar": [
+          "صناعة",
+          "معادن",
+          "صناعة المعادن",
+          "مصنع",
+          "معمل",
+          "تصنيع",
+          "صناعة السيارات",
+          "تكنولوجيا المعلومات",
+          "برمجة"
+        ],
         "sk": [
           "kovopriemysel",
           "priemysel",
@@ -8631,6 +9860,8 @@
         "sl": "Prevoz in dostava",
         "de": "Transport und Zustellung",
         "en": "Transport and delivery",
+        "fa": "ترانسپورت و توزیع",
+        "ar": "النقل والتوصيل",
         "de-simple": "Transport und Zustellung",
         "sk": "Doprava a doručovanie",
         "bg": "Транспорт и доставки",
@@ -8773,6 +10004,27 @@
           "bike courier",
           "parcel delivery"
         ],
+        "fa": [
+          "حمل و نقل",
+          "ترانسپورت",
+          "راننده",
+          "موتروان",
+          "کامیون",
+          "لاری",
+          "لجستیک",
+          "زمان رانندگی",
+          "باربری"
+        ],
+        "ar": [
+          "نقل",
+          "مواصلات",
+          "لوجستيك",
+          "شاحنة",
+          "ساعات القيادة",
+          "سائق",
+          "شوفير",
+          "قطاع النقل"
+        ],
         "sk": [
           "doprava",
           "vodič",
@@ -8847,6 +10099,8 @@
         "sl": "Nega in socialne storitve",
         "de": "Pflege und Sozialwirtschaft",
         "en": "Care and social services",
+        "fa": "مراقبت و خدمات اجتماعی",
+        "ar": "الرعاية والخدمات الاجتماعية",
         "de-simple": "Pflege und Sozialbereich",
         "sk": "Opatrovanie a sociálne služby",
         "bg": "Грижи и социални услуги",
@@ -8948,6 +10202,27 @@
           "elderly care",
           "kindergarten"
         ],
+        "fa": [
+          "پرستاری",
+          "پرستار",
+          "نرس",
+          "مراقب",
+          "مددکاری اجتماعی",
+          "خدمات اجتماعی",
+          "مراقبت سالمندان",
+          "مراقبت"
+        ],
+        "ar": [
+          "رعاية",
+          "تمريض",
+          "ممرض",
+          "ممرضة",
+          "رعاية المسنين",
+          "مستشفى",
+          "عمل اجتماعي",
+          "خدمات اجتماعية",
+          "دار رعاية"
+        ],
         "sk": [
           "opatrovateľka",
           "24-hodinová starostlivosť",
@@ -9025,6 +10300,8 @@
         "sl": "Čiščenje",
         "de": "Reinigung",
         "en": "Cleaning",
+        "fa": "نظافت",
+        "ar": "التنظيف",
         "de-simple": "Reinigung",
         "sk": "Upratovanie",
         "bg": "Почистване",
@@ -9097,6 +10374,25 @@
           "housekeeping",
           "cleaning services"
         ],
+        "fa": [
+          "نظافت",
+          "نظافتچی",
+          "صفایی",
+          "پاک کاری",
+          "نظافت ساختمان",
+          "خدمات نظافتی",
+          "نظافت اتاق",
+          "شستشو"
+        ],
+        "ar": [
+          "تنظيف",
+          "تنظيفات",
+          "شركة تنظيف",
+          "تنظيف المباني",
+          "خدمات التنظيف",
+          "تنظيف البيوت",
+          "تعزيل"
+        ],
         "sk": [
           "upratovanie",
           "upratovačka",
@@ -9167,6 +10463,8 @@
         "sl": "Obrt",
         "de": "Gewerbe und Handwerk",
         "en": "Crafts and trades",
+        "fa": "پیشه‌ها و حرفه‌ها",
+        "ar": "الحرف والمهن",
         "de-simple": "Gewerbe und Handwerk",
         "sk": "Remeslá a živnosti",
         "bg": "Занаяти",
@@ -9264,6 +10562,27 @@
           "crafts",
           "beautician"
         ],
+        "fa": [
+          "آرایشگر",
+          "نانوا",
+          "قصاب",
+          "نجار",
+          "باغبان",
+          "سلمانی",
+          "کار دستی",
+          "پیشه وری",
+          "صنایع دستی"
+        ],
+        "ar": [
+          "حرف",
+          "حرفي",
+          "مهن يدوية",
+          "صنعة",
+          "أعمال الخشب",
+          "جزار",
+          "لحام",
+          "ميكانيكي سيارات"
+        ],
         "sk": [
           "kaderníčka",
           "pekár",
@@ -9339,6 +10658,8 @@
         "sl": "Kmetijstvo in gozdarstvo",
         "de": "Land- und Forstwirtschaft",
         "en": "Agriculture and forestry",
+        "fa": "زراعت و جنگلداری",
+        "ar": "الزراعة والغابات",
         "de-simple": "Landwirtschaft und Forstwirtschaft",
         "sk": "Poľnohospodárstvo a lesníctvo",
         "bg": "Селско и горско стопанство",
@@ -9417,6 +10738,27 @@
           "seasonal farm work",
           "forestry"
         ],
+        "fa": [
+          "کشاورزی",
+          "زراعت",
+          "کار مزرعه",
+          "کارگر مزرعه",
+          "برداشت محصول",
+          "فصل برداشت",
+          "کارگر فصلی",
+          "دهقان",
+          "جنگلداری"
+        ],
+        "ar": [
+          "زراعة",
+          "فلاحة",
+          "عمل زراعي",
+          "قطاف",
+          "حصاد",
+          "عمل موسمي",
+          "غابات",
+          "مزرعة"
+        ],
         "sk": [
           "poľnohospodárstvo",
           "práca na farme",
@@ -9492,6 +10834,8 @@
         "sl": "Varovanje",
         "de": "Bewachung",
         "en": "Security services",
+        "fa": "خدمات امنیتی",
+        "ar": "خدمات الحراسة والأمن",
         "de-simple": "Bewachung",
         "sk": "Strážna služba",
         "bg": "Охрана",
@@ -9549,6 +10893,24 @@
           "guarding",
           "watchman",
           "bouncer"
+        ],
+        "fa": [
+          "نگهبان",
+          "نگهبانی",
+          "حراست",
+          "امنیت",
+          "محافظ",
+          "چوکیدار",
+          "خدمات امنیتی",
+          "بادیگارد"
+        ],
+        "ar": [
+          "أمن",
+          "حراسة",
+          "شركة أمن",
+          "خدمات الحراسة",
+          "أمن خاص",
+          "حماية المنشآت"
         ],
         "sk": [
           "strážnik",
